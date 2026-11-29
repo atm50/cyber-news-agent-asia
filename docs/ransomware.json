@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-11-29T05:54:35.442934+00:00",
+  "last_updated_utc": "2026-11-29T15:11:42.175158+00:00",
   "victims": [
+    {
+      "victim": "GMG Group",
+      "group": "rhysida",
+      "country": "United Kingdom",
+      "sector": "Other",
+      "discovered": "2026-11-29T10:26:36.356266+00:00",
+      "attack_date": "2026-11-29T10:26:09.824002+00:00",
+      "website": "",
+      "description": "GMG Group Grupo G.M.G. is a diversified Spanish holding based in M�laga, comprising ten companies operating in urban furniture, construction aggregates, IT and GIS, healthcare and telemedicine, waste treatment and renewable energy.    More",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=323",
+      "monitored": true
+    },
     {
       "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
       "group": "rhysida",
@@ -1188,18 +1200,6 @@
       "description": "Pacific & Orient started as a private limited company in 1994. It acquired Pacific & Orient Insurance (P&O Insurance), one of the largest Malaysian general insurers, and then went on to be listed on the Main Market of the Bursa Malaysia Securities Berhad in 1995.",
       "claim_url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/pacific-orient-com",
       "monitored": true
-    },
-    {
-      "victim": "KSI Auto Parts",
-      "group": "aurora",
-      "country": "",
-      "sector": "Manufacturing",
-      "discovered": "2026-11-25T17:35:58.900916+00:00",
-      "attack_date": "2026-11-25T00:00:00+00:00",
-      "website": "",
-      "description": "[distribution] KSI Auto Parts — a PE-backed aftermarket auto body parts distributor with 24 locations across 16 US states, ~$369M annualised revenue, and $307M in TwinBrook Capital PE debt — suffered a data exfiltration from six internal servers totalling approximately 345 GB.\n\nThe exposed material ",
-      "claim_url": "http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/ksi-auto-parts-c2da0514",
-      "monitored": false
     }
   ],
   "groups": [
@@ -3162,7 +3162,7 @@
     {
       "name": "pear",
       "description": "Pure Extraction And Ransom (PEAR) Team is the community of highly responsible and strictly disciplined members. We are a private team and have nothing common with any other threat actors. We've been monitoring this field for a long-long time. So, we understand all the processes and know well how it all works.",
-      "locations": 22,
+      "locations": 25,
       "meta": ""
     },
     {
@@ -3792,18 +3792,18 @@
   ],
   "stats": {
     "total_victims": 100,
-    "monitored_victims": 62,
+    "monitored_victims": 63,
     "unique_groups": 30,
     "unique_countries": 30,
     "by_country": {
       "United States": 36,
-      "Unknown": 15,
+      "Unknown": 14,
       "Canada": 7,
       "Italy": 5,
       "Germany": 5,
       "Indonesia": 4,
+      "United Kingdom": 3,
       "Mexico": 2,
-      "United Kingdom": 2,
       "India": 2,
       "Belgium": 2,
       "AR": 1,
@@ -3829,7 +3829,7 @@
     },
     "by_group": {
       "N0n": 21,
-      "rhysida": 10,
+      "rhysida": 11,
       "iah6477": 6,
       "PixelLeaks": 6,
       "Inception": 6,
@@ -3838,13 +3838,13 @@
       "qilin": 4,
       "Puppeteer": 3,
       "incransom": 3,
-      "aurora": 3,
       "pear": 3,
       "HYFLOCK": 2,
       "SoulGroup": 2,
       "medusalocker": 2,
       "anubis": 2,
       "everest": 2,
+      "aurora": 2,
       "Dark Project": 2,
       "SilentRansomGroup": 2,
       "payload": 1,
@@ -3863,9 +3863,9 @@
       "Not Found": 21,
       "Professional Services": 15,
       "Technology": 11,
-      "Manufacturing": 11,
+      "Manufacturing": 10,
+      "Other": 8,
       "Financial Services": 8,
-      "Other": 7,
       "Healthcare": 6,
       "Retail & E-Commerce": 5,
       "Education": 5,

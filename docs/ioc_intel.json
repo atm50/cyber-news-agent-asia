@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-11-29T05:54:33.776400+00:00",
+  "last_updated_utc": "2026-11-29T15:11:40.634413+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2562,102 +2562,12 @@
       "context": "ntmz2i98.cloudfront.net  \n d35htktbyt7nxc.cloudfront.net  \n 157.20.104.111  \n  \nGitHub page with C2  \n https://github.co"
     },
     {
-      "value": "109.160.32.146",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "ors based on matching high TTL for one specific IP address (109.160.32.146) and what appeared was interesting. Using  ts"
-    },
-    {
-      "value": "109.160.32.12",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": ".04 LTS) \r\n\r\n  Shodan No Open Port for this IP sample  \r\n\r\n 109.160.32.12 \r\n109.160.32.66 \r\n109.160.32.80 \r\n109.160.32.8"
-    },
-    {
-      "value": "109.160.32.66",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "hodan No Open Port for this IP sample  \r\n\r\n 109.160.32.12 \r\n109.160.32.66 \r\n109.160.32.80 \r\n109.160.32.88 \r\n\r\n   Kibana "
-    },
-    {
-      "value": "109.160.32.80",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "rt for this IP sample  \r\n\r\n 109.160.32.12 \r\n109.160.32.66 \r\n109.160.32.80 \r\n109.160.32.88 \r\n\r\n   Kibana Traffic Analysis"
-    },
-    {
-      "value": "109.160.32.0",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "\r\n\r\n { \r\n  \"range\": { \r\n    \"related.ip\": { \r\n      \"gte\": \"109.160.32.0\", \r\n      \"lte\": \"109.160.32.255\" \r\n    } \r\n  }"
-    },
-    {
-      "value": "109.160.32.255",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "lated.ip\": { \r\n      \"gte\": \"109.160.32.0\", \r\n      \"lte\": \"109.160.32.255\" \r\n    } \r\n  } \r\n} \r\n\r\n  DSL Query for IP wit"
-    },
-    {
-      "value": "109.160.32.88",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "h TTL  \r\n\r\n { \r\n  \"terms\": { \r\n    \"related.ip\": [ \r\n      \"109.160.32.88\", \r\n      \"109.160.32.141\", \r\n      \"109.160.3"
-    },
-    {
-      "value": "109.160.32.141",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": ": { \r\n    \"related.ip\": [ \r\n      \"109.160.32.88\", \r\n      \"109.160.32.141\", \r\n      \"109.160.32.147\", \r\n      \"109.160."
-    },
-    {
-      "value": "109.160.32.147",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": ".160.32.141 \r\n[9] https://www.virustotal.com/gui/ip-address/109.160.32.147 \r\n[10] https://www.virustotal.com/gui/ip-addr"
-    },
-    {
-      "value": "109.160.32.150",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33550",
-      "article_date": "Tue, 24 Nov 2026 02:32:00 GMT",
-      "context": "160.32.147 \r\n[10] https://www.virustotal.com/gui/ip-address/109.160.32.150 \r\n\r\n ----------- \r\nGuy Bruneau  IPSS Inc.  \r\n"
-    },
-    {
       "value": "91aca0a9f9bcfac07da4d0e56fba9573c26e89fc418dde1a57051fd56bfb4d43",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-24-ClickFix-campaign-for-ACR-Stealer.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-24-ClickFix-campaign-for-ACR-Stealer.txt",
-      "article_date": "2026-11-29T05:54:31.403342+00:00",
+      "article_date": "2026-11-29T15:11:38.415788+00:00",
       "context": "ion algorithm (DGA).\r\n\r\nINDICATORS:\r\n\r\nSHA-256 hashes:\r\n\r\n- 91aca0a9f9bcfac07da4d0e56fba9573c26e89fc418dde1a57051fd56bfb"
     },
     {
@@ -2666,7 +2576,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-23-OAuth-Misuse.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-23-OAuth-Misuse.txt",
-      "article_date": "2026-11-29T05:54:32.037214+00:00",
+      "article_date": "2026-11-29T15:11:38.975843+00:00",
       "context": "cfIUBgrds3u/index.php\n\nSHA-256 hash for malicious file: \n\n- 45e1792d302e729ad59e37382eedfffd44bd69ca625c396015ac34713919"
     },
     {
@@ -2675,7 +2585,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
-      "article_date": "2026-11-29T05:54:33.273443+00:00",
+      "article_date": "2026-11-29T15:11:40.131676+00:00",
       "context": "s&y=Guest\n\nFile hash (FleetDeck Agent installer):\n\n- SHA256 5393b2ec35dfe452392a60688b941796fddcb14c9b5df2a0db6b726f1bca"
     },
     {
@@ -2684,7 +2594,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
-      "article_date": "2026-11-29T05:54:33.273443+00:00",
+      "article_date": "2026-11-29T15:11:40.131676+00:00",
       "context": "bca074b\n  -- MD5 3735499b797eee6ceaeb07d1e04baf00\n  -- SHA1 f80fb987c4f894e3eb58bdc5b7ddd6bd58e4effc; \n  -- 4,391,192 by"
     },
     {
@@ -2693,7 +2603,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt",
-      "article_date": "2026-11-29T05:54:33.273443+00:00",
+      "article_date": "2026-11-29T15:11:40.131676+00:00",
       "context": "52392a60688b941796fddcb14c9b5df2a0db6b726f1bca074b\n  -- MD5 3735499b797eee6ceaeb07d1e04baf00\n  -- SHA1 f80fb987c4f894e3e"
     }
   ],
@@ -3251,10 +3161,10 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 47,
-    "total": 252,
+    "total_extracted": 37,
+    "total": 242,
     "by_type": {
-      "ip": 220,
+      "ip": 210,
       "cve": 14,
       "md5": 9,
       "sha256": 8,
@@ -3265,7 +3175,6 @@
       "Binary Defense": 100,
       "Unit 42": 17,
       "Cisco Talos": 10,
-      "SANS ISC": 10,
       "Feodo Tracker": 5,
       "Kaspersky Securelist": 5,
       "Unit 42 (GitHub)": 5
