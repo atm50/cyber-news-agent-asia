@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-11-28T23:34:02.693342+00:00",
+  "last_updated_utc": "2026-11-29T05:54:35.442934+00:00",
   "victims": [
+    {
+      "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
+      "group": "rhysida",
+      "country": "United States",
+      "sector": "Professional Services",
+      "discovered": "2026-11-28T22:42:33.417363+00:00",
+      "attack_date": "2026-11-28T22:42:02.457873+00:00",
+      "website": "",
+      "description": "Gibson Hill, P.C. law firm (Houston, Texas) 732,795 files, 1.1 TB- File server of Gibson Hill, P.C. law firm (Houston, Texas).- 557 GB of active client files: medical records, SSN, driver licences, discovery.- 3,615 .msg emails, IT credentials, W-9, insurance, loan documents.- Client SSN scan, $500,",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=322",
+      "monitored": true
+    },
     {
       "victim": "netprevencion.app",
       "group": "Puppeteer",
@@ -1188,18 +1200,6 @@
       "description": "[distribution] KSI Auto Parts — a PE-backed aftermarket auto body parts distributor with 24 locations across 16 US states, ~$369M annualised revenue, and $307M in TwinBrook Capital PE debt — suffered a data exfiltration from six internal servers totalling approximately 345 GB.\n\nThe exposed material ",
       "claim_url": "http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/ksi-auto-parts-c2da0514",
       "monitored": false
-    },
-    {
-      "victim": "Plumbs Limited",
-      "group": "aurora",
-      "country": "United Kingdom",
-      "sector": "Retail & E-Commerce",
-      "discovered": "2026-11-25T15:40:13.048133+00:00",
-      "attack_date": "2026-11-25T00:00:00+00:00",
-      "website": "",
-      "description": "[manufacturer] Plumbs Limited — a family-run soft-furnishings company founded in 1953 and headquartered at Brookhouse Mill, Old Lancaster Lane, Preston, Lancashire PR1 7PZ, UK, trading nationwide through www.plumbs.co.uk with made-to-measure sofa covers, curtains, blinds and reupholstery delivered v",
-      "claim_url": "http://u6lieui2dakbctcjea2bz4r4q32r7t36nwljovqbv7mxs6o2smgxixid.onion/blog/plumbs-limited-5c452d3b",
-      "monitored": true
     }
   ],
   "groups": [
@@ -3796,14 +3796,14 @@
     "unique_groups": 30,
     "unique_countries": 30,
     "by_country": {
-      "United States": 35,
+      "United States": 36,
       "Unknown": 15,
       "Canada": 7,
       "Italy": 5,
       "Germany": 5,
       "Indonesia": 4,
-      "United Kingdom": 3,
       "Mexico": 2,
+      "United Kingdom": 2,
       "India": 2,
       "Belgium": 2,
       "AR": 1,
@@ -3829,16 +3829,16 @@
     },
     "by_group": {
       "N0n": 21,
-      "rhysida": 9,
+      "rhysida": 10,
       "iah6477": 6,
       "PixelLeaks": 6,
       "Inception": 6,
       "spacebears": 5,
       "Orova": 5,
       "qilin": 4,
-      "aurora": 4,
       "Puppeteer": 3,
       "incransom": 3,
+      "aurora": 3,
       "pear": 3,
       "HYFLOCK": 2,
       "SoulGroup": 2,
@@ -3861,13 +3861,13 @@
     },
     "by_sector": {
       "Not Found": 21,
-      "Professional Services": 14,
+      "Professional Services": 15,
       "Technology": 11,
       "Manufacturing": 11,
       "Financial Services": 8,
       "Other": 7,
       "Healthcare": 6,
-      "Retail & E-Commerce": 6,
+      "Retail & E-Commerce": 5,
       "Education": 5,
       "Hospitality": 3,
       "Energy & Utilities": 3,
