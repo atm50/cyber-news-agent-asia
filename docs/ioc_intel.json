@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-04T14:25:01.667207+00:00",
+  "last_updated_utc": "2026-12-04T22:21:48.374470+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -215,17 +215,6 @@
       "first_seen": ""
     },
     {
-      "value": "102.220.161.174",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
       "value": "102.220.161.85",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -414,6 +403,17 @@
     },
     {
       "value": "103.248.120.6",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "103.25.47.94",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -622,17 +622,6 @@
       "first_seen": ""
     },
     {
-      "value": "108.46.229.102",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
       "value": "108.50.136.33",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -799,6 +788,17 @@
     },
     {
       "value": "115.190.110.42",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "115.190.62.199",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -3057,94 +3057,22 @@
       "context": "  Domain associated with the console IP by Microsoft.       78.47.123.137   IP address   Executable-download requests, c"
     },
     {
-      "value": "baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211050d",
-      "type": "sha256",
+      "value": "CVE-2026-114938",
+      "type": "cve",
       "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "222 . The recorded official image was  cowrie/cowrie@sha256:baf351038db967704dfa39f7ce860e8875c9456cdab72a9d3257c4247211"
+      "article_title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33576",
+      "article_date": "Fri, 04 Dec 2026 17:26:31 GMT",
+      "context": "ulnerability was announced and patched (CVE-2026-114938). This memory corruption vulnerability "
     },
     {
-      "value": "a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125",
-      "type": "sha256",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": ".com/docs/miner  \r\n[4]  https://www.virustotal.com/gui/file/a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9"
-    },
-    {
-      "value": "195.178.110.228",
+      "value": "73.148.200.126",
       "type": "ip",
       "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "  \"timestamp\": \"2026-10-27T04:13:12.419101Z\",\r\n  \"src_ip\": \"195.178.110.228\",\r\n  \"session\": \"2df91194d868\",\r\n  \"filename"
-    },
-    {
-      "value": "80.94.92.55",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "  \r\n\t\t\t 75160b122057 \r\n\t\t \r\n\t\t \r\n\t\t\t Oct 25 16:41:28 \r\n\t\t\t  80.94.92.55  \r\n\t\t\t e25c25acee87 \r\n\t\t \r\n\t\t \r\n\t\t\t Oct 27 04:13"
-    },
-    {
-      "value": "195.178.110.0",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "\r\n\r\n RIPE's routing records, checked on October 28, place   195.178.110.0/24   under   AS48090, DMZHOST TECHOFF SRV LIMI"
-    },
-    {
-      "value": "92.118.39.0",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "DMZHOST TECHOFF SRV LIMITED  . The other 2 source ranges,   92.118.39.0/24   and   80.94.92.0/24  , were announced by   "
-    },
-    {
-      "value": "92.118.39.77",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "tps://stat.ripe.net/data/prefix-overview/data.json?resource=92.118.39.77  \r\n[8]  https://stat.ripe.net/data/prefix-overv"
-    },
-    {
-      "value": "195.178.110.227",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "18.39.77  \r\n[13]  https://www.virustotal.com/gui/ip-address/195.178.110.227  \r\n[14]  https://www.virustotal.com/gui/ip-a"
-    },
-    {
-      "value": "80.94.92.234",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": ".110.228  \r\n[16]  https://www.virustotal.com/gui/ip-address/80.94.92.234  \r\n[17]  https://www.virustotal.com/gui/ip-addr"
-    },
-    {
-      "value": "92.118.39.14",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "&#x5b;Guest Diary&#x5d; Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
-      "article_url": "https://isc.sans.edu/diary/rss/33546",
-      "article_date": "Thu, 03 Dec 2026 03:17:01 GMT",
-      "context": "4.92.234  \r\n[17]  https://www.virustotal.com/gui/ip-address/92.118.39.14  \r\n[18]  https://man.openbsd.org/sshd_config  \r"
+      "article_title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33576",
+      "article_date": "Fri, 04 Dec 2026 17:26:31 GMT",
+      "context": " \r\n\r\n \r\n  SETROOTCERTIFICATE /favicon.ico/ HTTP/1.0 \r\nHost: 73.148.200.126 \r\nContent-Length: 935 \r\nConnection: close  \r\n"
     },
     {
       "value": "193.32.204.47",
@@ -3152,7 +3080,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-03-ClickFix-Activity-for-Olympic-RAT.txt",
-      "article_date": "2026-12-04T14:24:58.627817+00:00",
+      "article_date": "2026-12-04T22:21:45.561449+00:00",
       "context": " modules directly into memory.\n\nINDICATORS:\n\nIP Address:\n\n- 193.32.204.47 (Stage 2 Olympic RAT C2) \n\nDomains:\n\n- abgaben"
     },
     {
@@ -3161,7 +3089,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
-      "article_date": "2026-12-04T14:24:59.252287+00:00",
+      "article_date": "2026-12-04T22:21:46.137499+00:00",
       "context": "56 hashes of malicious droppers and side-loaded modules:\n\n- c95704e85c1b079f1b00bb3fd28f1911b627348abf56897cc1fcae1511df"
     },
     {
@@ -3170,7 +3098,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
-      "article_date": "2026-12-04T14:24:59.252287+00:00",
+      "article_date": "2026-12-04T22:21:46.137499+00:00",
       "context": "2.72. Do not block globally by hash without path context)\n- 33a5f646d871624b12833b34a92631788400ba42588abc4835f7f96a705a"
     },
     {
@@ -3179,7 +3107,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
-      "article_date": "2026-12-04T14:24:59.252287+00:00",
+      "article_date": "2026-12-04T22:21:46.137499+00:00",
       "context": "AK) maintained interactive WebSocket C2 to app.probref.com (35.77.228.201:5188) and dropped a secondary side-loading kit"
     },
     {
@@ -3188,7 +3116,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Golden-Gh0st-RAT-and-DLL-Side-Loading-Activity.txt",
-      "article_date": "2026-12-04T14:24:59.252287+00:00",
+      "article_date": "2026-12-04T22:21:46.137499+00:00",
       "context": "e-1.5 Golden Gh0st RAT WebSocket C2)\n- music.qwiktees.com - 110.173.53.98:80 (Secondary C2 contacted by QQMusicSvr.exe /"
     },
     {
@@ -3197,7 +3125,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
-      "article_date": "2026-12-04T14:24:59.873771+00:00",
+      "article_date": "2026-12-04T22:21:46.710420+00:00",
       "context": "d make manual removal harder.\n\nINDICATORS:\n\nFile hashes:\n\n- fc8b511833bbaa038a05c9e3e1029668919ffe689e7538b4202c51481288"
     },
     {
@@ -3206,7 +3134,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
-      "article_date": "2026-12-04T14:24:59.873771+00:00",
+      "article_date": "2026-12-04T22:21:46.710420+00:00",
       "context": "olls into an attacker-controlled Endpoint Central server at 156.234.7.141:8383.\n  -- This gives the attackers remote des"
     },
     {
@@ -3215,7 +3143,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt",
-      "article_date": "2026-12-04T14:24:59.873771+00:00",
+      "article_date": "2026-12-04T22:21:46.710420+00:00",
       "context": "ironment variables, including:\n     --- XISE_SERVER_ADDRESS=202.61.160.251 and XISE_SERVER_PORT=5788\n     --- XISE_CONFI"
     },
     {
@@ -3224,11 +3152,44 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-11-29-Trojanized-applications-in-app-store.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-11-29-Trojanized-applications-in-app-store.txt",
-      "article_date": "2026-12-04T14:25:00.515253+00:00",
+      "article_date": "2026-12-04T22:21:47.284121+00:00",
       "context": "iles/1794578845664_4906ece8_2fa2610GoGit.ps1 │\n   (SHA-256: ab0bf52dd02d0264acd22f7ce916c1d90f7490f09a81bbe81684ca1fe4e4"
     }
   ],
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+      "date_added": "2026-12-04",
+      "due_date": "2026-12-07",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -3745,49 +3706,16 @@
       "due_date": "2026-11-02",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-97229",
-      "vendor": "GitLab",
-      "product": "Community Edition and Enterprise Edition",
-      "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
-      "description": "GitLab Community Edition and Enterprise Edition contain a integer overflow or wraparound vulnerability that could allow an unauthenticated user to execute arbitrary code on the GitLab server via a specially crafted regular expression in a CI/CD configuration, due to insufficient regular expression validation.",
-      "date_added": "2026-10-29",
-      "due_date": "2026-11-01",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-76418",
-      "vendor": "Cisco",
-      "product": "Secure Firewall ASA Software and Cisco Secure FTD Software",
-      "name": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software Unchecked Return Value to NULL Pointer Dereference Vulnerability",
-      "description": "Cisco Secure Firewall ASA Software and Cisco Secure FTD Software contains an unchecked return value to NULL pointer dereference vulnerability that could allow an unauthenticated, remote attacker to cause the device to reload unexpectedly, resulting in a denial of service (DoS) condition.",
-      "date_added": "2026-10-29",
-      "due_date": "2026-11-01",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-41709",
-      "vendor": "Broadcom",
-      "product": "VMware ESX",
-      "name": "Broadcom VMWare ESX Insufficient Logging Vulnerability",
-      "description": "Broadcom VMWare ESX contains an insufficient logging vulnerability that could allow a malicious actor with admin access to perform certain operations without being logged.",
-      "date_added": "2026-10-28",
-      "due_date": "2026-11-11",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
     }
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 106,
-    "total": 311,
+    "total_extracted": 98,
+    "total": 303,
     "by_type": {
-      "ip": 233,
-      "cve": 47,
-      "sha256": 20,
+      "ip": 226,
+      "cve": 48,
+      "sha256": 18,
       "md5": 11
     },
     "by_source": {
@@ -3796,10 +3724,10 @@
       "Kaspersky Securelist": 44,
       "Cisco Talos": 24,
       "Microsoft MSTIC": 13,
-      "SANS ISC": 10,
       "Unit 42 (GitHub)": 9,
       "Unit 42": 6,
-      "Feodo Tracker": 5
+      "Feodo Tracker": 5,
+      "SANS ISC": 2
     }
   },
   "errors": [
