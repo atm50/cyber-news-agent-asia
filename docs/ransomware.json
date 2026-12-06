@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-05T22:11:22.558928+00:00",
+  "last_updated_utc": "2026-12-06T03:43:45.813641+00:00",
   "victims": [
+    {
+      "victim": "Mudajaya Group Berhad",
+      "group": "lamashtu",
+      "country": "Malaysia",
+      "sector": "Manufacturing",
+      "discovered": "2026-12-05T19:40:31.122171+00:00",
+      "attack_date": "2026-12-05T19:40:12.047829+00:00",
+      "website": "",
+      "description": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products.\r\n",
+      "claim_url": "http://lamashtux5j74mcm7lwwgn5yrvuwtrpxjoyendif3v3hrztjesfoyayd.onion/post/bf63a8747f54f7126ff2903995219a6b",
+      "monitored": true
+    },
     {
       "victim": "UNKNOWN - United States",
       "group": "Vexy Ransomware",
@@ -1188,18 +1200,6 @@
       "description": "+64 3 377 1170 , 4Technology Ltd is a manufacturing execution and traceability software vendor founded in 1999 and based in Christchurch, New Zealand. Its platform covers connected factories, connected supply chains, product management, traceability and batch tracking for discrete and process manufa",
       "claim_url": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#4technology.net",
       "monitored": false
-    },
-    {
-      "victim": "cantorrandell.com",
-      "group": "m3rx",
-      "country": "United States",
-      "sector": "Financial Services",
-      "discovered": "2026-12-04T02:22:48.798577+00:00",
-      "attack_date": "2026-12-04T02:22:08.421770+00:00",
-      "website": "",
-      "description": "+34 971 53 05 07 , Can Torrandell is a family hardware and household-goods retailer in Pollença, Mallorca, trading for more than 75 years and operating the OPTIMUS ferreteria and home stores. The business covers tools, kitchenware, garden, pool and DIY products through physical shops and an online c",
-      "claim_url": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#cantorrandell.com",
-      "monitored": true
     }
   ],
   "groups": [
@@ -3830,16 +3830,17 @@
     "total_victims": 100,
     "monitored_victims": 73,
     "unique_groups": 21,
-    "unique_countries": 23,
+    "unique_countries": 24,
     "by_country": {
       "United Kingdom": 42,
-      "United States": 17,
+      "United States": 16,
       "Unknown": 13,
       "Brazil": 4,
       "Germany": 3,
       "Pakistan": 2,
       "Turkey": 2,
       "Australia": 2,
+      "Malaysia": 1,
       "IO": 1,
       "Ireland": 1,
       "India": 1,
@@ -3858,16 +3859,16 @@
     },
     "by_group": {
       "N0n": 41,
-      "m3rx": 19,
+      "m3rx": 18,
       "h4x0r LAaB": 10,
       "thegentlemen": 5,
       "everest": 4,
       "qilin": 3,
+      "lamashtu": 2,
       "Kotik": 2,
       "takahashi": 2,
       "Scarlettgroup": 2,
       "Vexy Ransomware": 1,
-      "lamashtu": 1,
       "Wallstreet": 1,
       "akira": 1,
       "SoulGroup": 1,
@@ -3881,12 +3882,12 @@
     },
     "by_sector": {
       "Not Found": 48,
+      "Manufacturing": 9,
       "Technology": 9,
-      "Manufacturing": 8,
       "Other": 7,
       "Retail & E-Commerce": 7,
-      "Financial Services": 6,
       "Professional Services": 5,
+      "Financial Services": 5,
       "Healthcare": 3,
       "Hospitality": 2,
       "Transportation": 2,
