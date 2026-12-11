@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-10T22:01:30.385675+00:00",
+  "last_updated_utc": "2026-12-11T11:32:12.567781+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -348,17 +348,6 @@
     },
     {
       "value": "102.220.161.171",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "102.220.161.173",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -1018,6 +1007,17 @@
       "first_seen": ""
     },
     {
+      "value": "103.193.179.139",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "103.194.243.199",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -1168,6 +1168,17 @@
       "source_url": "https://rules.emergingthreats.net",
       "tags": [
         "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "1.13.250.55",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
       ],
       "first_seen": ""
     },
@@ -1436,6 +1447,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.57.17.111",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.57.17.129",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -1492,6 +1514,17 @@
     },
     {
       "value": "2.57.17.144",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.57.17.157",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -1745,6 +1778,17 @@
     },
     {
       "value": "2.57.17.244",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.57.17.250",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2226,50 +2270,6 @@
         "blocked"
       ],
       "first_seen": ""
-    },
-    {
-      "value": "4.148.17.60",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "4.148.17.138",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "4.148.17.165",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "4.148.240.217",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
     }
   ],
   "extracted_iocs": [
@@ -2373,6 +2373,33 @@
       "context": "\t\t \n\t\t\t\t\t Containers \n\t\t\t\t \n\t\t\t\t \n\t\t\t\t\t CVE-2026-31431 \n\t\t\t\t \n\t\t\t\t \n\t\t\t\t\t Kubernetes \n\t\t\t\t    "
     },
     {
+      "value": "CVE-2026-105519",
+      "type": "cve",
+      "source_name": "Cisco Talos",
+      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
+      "context": "   Microsoft Releases Update to Address CVE-2026-105519 \n     \n     \n     \n\n     \n     \n\n     \n"
+    },
+    {
+      "value": "CVE-2026-145705",
+      "type": "cve",
+      "source_name": "Cisco Talos",
+      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
+      "context": "         CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) \n                          "
+    },
+    {
+      "value": "CVE-2026-114938",
+      "type": "cve",
+      "source_name": "Cisco Talos",
+      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
+      "context": "                                        CVE-2026-114938: Critical vulnerability in OpenJDK Java"
+    },
+    {
       "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507",
       "type": "sha256",
       "source_name": "Cisco Talos",
@@ -2461,33 +2488,6 @@
       "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
       "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
       "context": "145693 in Microsoft Exchange Server and CVE-2026-139934 in Azure API Management — have already "
-    },
-    {
-      "value": "CVE-2026-145705",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "  A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenti"
-    },
-    {
-      "value": "CVE-2026-114938",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-      "article_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-      "article_date": "Thu, 10 Dec 2026 00:22:19 GMT",
-      "context": "                                        CVE-2026-114938: Critical vulnerability in OpenJDK Java"
-    },
-    {
-      "value": "CVE-2026-20127",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-      "article_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-      "article_date": "Thu, 10 Dec 2026 00:22:19 GMT",
-      "context": "highly sophisticated APT, who exploited CVE-2026-20127, an authentication bypass vulnerability"
     },
     {
       "value": "149.104.83.63",
@@ -2661,1149 +2661,6 @@
       "context": "18/install.ps1\nhttp[://]45.39.198.18:8081/diag.ps1\nhttp[://]91.92.43.233:9091/download/svchost.exe\nhttp[://]ai4education"
     },
     {
-      "value": "CVE-2026-130134",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "llowing vulnerabilities more likely.    CVE-2026-130134   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-116709",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "d vulnerabilities in Windows Hyper-V:   CVE-2026-116709  ,   CVE-2026-118284  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-118284",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Windows Hyper-V:   CVE-2026-116709  ,   CVE-2026-118284  ,   CVE-2026-122203  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122203",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-116709  ,   CVE-2026-118284  ,   CVE-2026-122203  ,   CVE-2026-122272  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122272",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-118284  ,   CVE-2026-122203  ,   CVE-2026-122272  ,   CVE-2026-122200  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122200",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122203  ,   CVE-2026-122272  ,   CVE-2026-122200  ,   CVE-2026-122209  ,   CVE-2026-1282"
-    },
-    {
-      "value": "CVE-2026-122209",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122272  ,   CVE-2026-122200  ,   CVE-2026-122209  ,   CVE-2026-128272  ,   CVE-2026-1256"
-    },
-    {
-      "value": "CVE-2026-128272",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122200  ,   CVE-2026-122209  ,   CVE-2026-128272  ,   CVE-2026-125611  ,   CVE-2026-1443"
-    },
-    {
-      "value": "CVE-2026-125611",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122209  ,   CVE-2026-128272  ,   CVE-2026-125611  ,   CVE-2026-144368   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-144368",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-128272  ,   CVE-2026-125611  ,   CVE-2026-144368   and   CVE-2026-144367  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-144367",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-125611  ,   CVE-2026-144368   and   CVE-2026-144367  .    CVE-2026-116709   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-122215",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ly. It has a CVSS base score of 7.5.    CVE-2026-122215   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-130196",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ities in Microsoft Office SharePoint:   CVE-2026-130196  ,   CVE-2026-136562   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-136562",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "fice SharePoint:   CVE-2026-130196  ,   CVE-2026-136562   and   CVE-2026-136561  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-136561",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-130196  ,   CVE-2026-136562   and   CVE-2026-136561  .    CVE-2026-130196   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-132569",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-132569   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-122273",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-122273   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-135353",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 7.5.    CVE-2026-135353   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-118743",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-118743   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-142731",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "llowing vulnerabilities less likely.    CVE-2026-142731   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-129213",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rabilities in Microsoft Office Visio:   CVE-2026-129213  ,   CVE-2026-130095  ,   CVE-2026-1300"
-    },
-    {
-      "value": "CVE-2026-130095",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ft Office Visio:   CVE-2026-129213  ,   CVE-2026-130095  ,   CVE-2026-130098  ,   CVE-2026-1416"
-    },
-    {
-      "value": "CVE-2026-130098",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129213  ,   CVE-2026-130095  ,   CVE-2026-130098  ,   CVE-2026-141661   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-141661",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-130095  ,   CVE-2026-130098  ,   CVE-2026-141661   and   CVE-2026-122804  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-122804",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-130098  ,   CVE-2026-141661   and   CVE-2026-122804  .    CVE-2026-129213   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-126520",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "d vulnerabilities in Windows Hyper-V:   CVE-2026-126520  ,   CVE-2026-118281  ,   CVE-2026-1199"
-    },
-    {
-      "value": "CVE-2026-118281",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Windows Hyper-V:   CVE-2026-126520  ,   CVE-2026-118281  ,   CVE-2026-119973  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-119973",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-126520  ,   CVE-2026-118281  ,   CVE-2026-119973  ,   CVE-2026-122201  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122201",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-118281  ,   CVE-2026-119973  ,   CVE-2026-122201  ,   CVE-2026-122212  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122212",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-119973  ,   CVE-2026-122201  ,   CVE-2026-122212  ,   CVE-2026-122216  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122216",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122201  ,   CVE-2026-122212  ,   CVE-2026-122216  ,   CVE-2026-122218  ,   CVE-2026-1256"
-    },
-    {
-      "value": "CVE-2026-122218",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122212  ,   CVE-2026-122216  ,   CVE-2026-122218  ,   CVE-2026-125609  ,   CVE-2026-1282"
-    },
-    {
-      "value": "CVE-2026-125609",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122216  ,   CVE-2026-122218  ,   CVE-2026-125609  ,   CVE-2026-128282  ,   CVE-2026-1291"
-    },
-    {
-      "value": "CVE-2026-128282",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122218  ,   CVE-2026-125609  ,   CVE-2026-128282  ,   CVE-2026-129197  ,   CVE-2026-1443"
-    },
-    {
-      "value": "CVE-2026-129197",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-125609  ,   CVE-2026-128282  ,   CVE-2026-129197  ,   CVE-2026-144372  ,   CVE-2026-1181"
-    },
-    {
-      "value": "CVE-2026-144372",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-128282  ,   CVE-2026-129197  ,   CVE-2026-144372  ,   CVE-2026-118121  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-118121",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129197  ,   CVE-2026-144372  ,   CVE-2026-118121  ,   CVE-2026-122217  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122217",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-144372  ,   CVE-2026-118121  ,   CVE-2026-122217  ,   CVE-2026-122214  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122214",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-118121  ,   CVE-2026-122217  ,   CVE-2026-122214  ,   CVE-2026-122277  ,   CVE-2026-1222"
-    },
-    {
-      "value": "CVE-2026-122277",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122217  ,   CVE-2026-122214  ,   CVE-2026-122277  ,   CVE-2026-122275  ,   CVE-2026-1265"
-    },
-    {
-      "value": "CVE-2026-122275",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122214  ,   CVE-2026-122277  ,   CVE-2026-122275  ,   CVE-2026-126507  ,   CVE-2026-1291"
-    },
-    {
-      "value": "CVE-2026-126507",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122277  ,   CVE-2026-122275  ,   CVE-2026-126507  ,   CVE-2026-129199  ,   CVE-2026-1256"
-    },
-    {
-      "value": "CVE-2026-129199",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122275  ,   CVE-2026-126507  ,   CVE-2026-129199  ,   CVE-2026-125605  ,   CVE-2026-1256"
-    },
-    {
-      "value": "CVE-2026-125605",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-126507  ,   CVE-2026-129199  ,   CVE-2026-125605  ,   CVE-2026-125610  ,   CVE-2026-1265"
-    },
-    {
-      "value": "CVE-2026-125610",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129199  ,   CVE-2026-125605  ,   CVE-2026-125610  ,   CVE-2026-126517  ,   CVE-2026-1256"
-    },
-    {
-      "value": "CVE-2026-126517",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-125605  ,   CVE-2026-125610  ,   CVE-2026-126517  ,   CVE-2026-125601  ,   CVE-2026-1167"
-    },
-    {
-      "value": "CVE-2026-125601",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-125610  ,   CVE-2026-126517  ,   CVE-2026-125601  ,   CVE-2026-116713  ,   CVE-2026-1167"
-    },
-    {
-      "value": "CVE-2026-116713",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-126517  ,   CVE-2026-125601  ,   CVE-2026-116713  ,   CVE-2026-116711  ,   CVE-2026-1453"
-    },
-    {
-      "value": "CVE-2026-116711",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-125601  ,   CVE-2026-116713  ,   CVE-2026-116711  ,   CVE-2026-145330  ,   CVE-2026-1443"
-    },
-    {
-      "value": "CVE-2026-145330",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-116713  ,   CVE-2026-116711  ,   CVE-2026-145330  ,   CVE-2026-144369  ,   CVE-2026-1443"
-    },
-    {
-      "value": "CVE-2026-144369",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-116711  ,   CVE-2026-145330  ,   CVE-2026-144369  ,   CVE-2026-144371   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-144371",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-145330  ,   CVE-2026-144369  ,   CVE-2026-144371   and   CVE-2026-135327  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-135327",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-144369  ,   CVE-2026-144371   and   CVE-2026-135327  .    CVE-2026-126520   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-130143",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ly. It has a CVSS base score of 7.8.    CVE-2026-130143   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-130228",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 7.5.    CVE-2026-130228   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-130210",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rabilities in Microsoft Office Excel:   CVE-2026-130210  ,   CVE-2026-122940  ,   CVE-2026-1292"
-    },
-    {
-      "value": "CVE-2026-122940",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ft Office Excel:   CVE-2026-130210  ,   CVE-2026-122940  ,   CVE-2026-129208  ,   CVE-2026-1292"
-    },
-    {
-      "value": "CVE-2026-129208",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-130210  ,   CVE-2026-122940  ,   CVE-2026-129208  ,   CVE-2026-129209  ,   CVE-2026-1292"
-    },
-    {
-      "value": "CVE-2026-129209",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-122940  ,   CVE-2026-129208  ,   CVE-2026-129209  ,   CVE-2026-129210  ,   CVE-2026-1292"
-    },
-    {
-      "value": "CVE-2026-129210",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129208  ,   CVE-2026-129209  ,   CVE-2026-129210  ,   CVE-2026-129212  ,   CVE-2026-1301"
-    },
-    {
-      "value": "CVE-2026-129212",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129209  ,   CVE-2026-129210  ,   CVE-2026-129212  ,   CVE-2026-130146  ,   CVE-2026-1301"
-    },
-    {
-      "value": "CVE-2026-130146",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129210  ,   CVE-2026-129212  ,   CVE-2026-130146  ,   CVE-2026-130183  ,   CVE-2026-1301"
-    },
-    {
-      "value": "CVE-2026-130183",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-129212  ,   CVE-2026-130146  ,   CVE-2026-130183  ,   CVE-2026-130198  ,   CVE-2026-1302"
-    },
-    {
-      "value": "CVE-2026-130198",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-130146  ,   CVE-2026-130183  ,   CVE-2026-130198  ,   CVE-2026-130217   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-130217",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "E-2026-130183  ,   CVE-2026-130198  ,   CVE-2026-130217   and   CVE-2026-133375  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-133375",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-130198  ,   CVE-2026-130217   and   CVE-2026-133375  .    CVE-2026-130210   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-130273",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.8.    CVE-2026-130273   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-131664",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ilities in Microsoft Exchange Online:   CVE-2026-131664   and   CVE-2026-128173  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-128173",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "hange Online:   CVE-2026-131664   and   CVE-2026-128173  .    CVE-2026-131664   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-132566",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-132566   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-135332",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-135332   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-122206",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ified vulnerabilities in Windows DNS:   CVE-2026-122206   and   CVE-2026-142747  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-142747",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": " Windows DNS:   CVE-2026-122206   and   CVE-2026-142747  .    CVE-2026-122206   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-124096",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.1.    CVE-2026-124096   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-125604",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.1.    CVE-2026-125604   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-128283",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 7.5.    CVE-2026-128283   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-129192",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.8.    CVE-2026-129192   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-129200",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.1.    CVE-2026-129200   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-141671",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ly. It has a CVSS base score of 8.8.    CVE-2026-141671   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-142730",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": " in Microsoft Windows Codecs Library:   CVE-2026-142730   and   CVE-2026-122205  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-122205",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "decs Library:   CVE-2026-142730   and   CVE-2026-122205  .    CVE-2026-142730   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-45477",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 8.8.    CVE-2026-45477   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-132572",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ilities in Microsoft Exchange Server:   CVE-2026-132572  ,   CVE-2026-132575   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-132575",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Exchange Server:   CVE-2026-132572  ,   CVE-2026-132575   and   CVE-2026-118158  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-118158",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-132572  ,   CVE-2026-132575   and   CVE-2026-118158  .    CVE-2026-132572   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-122219",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-122219   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-122202",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 7.5.    CVE-2026-122202   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-122213",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ndows App Client for Windows Desktop:   CVE-2026-122213  ,   CVE-2026-122208   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-122208",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Windows Desktop:   CVE-2026-122213  ,   CVE-2026-122208   and   CVE-2026-129196  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-129196",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-122213  ,   CVE-2026-122208   and   CVE-2026-129196  .    CVE-2026-122213   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-122199",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ing and Remote Access Service (RRAS):   CVE-2026-122199   and   CVE-2026-125602  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-125602",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rvice (RRAS):   CVE-2026-122199   and   CVE-2026-125602  .    CVE-2026-122199   is a Remote Cod"
-    },
-    {
-      "value": "CVE-2026-129198",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ee. It has a CVSS base score of 8.1.    CVE-2026-129198   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-128287",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ly. It has a CVSS base score of 7.5.    CVE-2026-128287   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-126515",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ilities in Windows Imaging Component:   CVE-2026-126515  ,   CVE-2026-141670   and   CVE-2026-1"
-    },
-    {
-      "value": "CVE-2026-141670",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "aging Component:   CVE-2026-126515  ,   CVE-2026-141670   and   CVE-2026-141666  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-141666",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "026-126515  ,   CVE-2026-141670   and   CVE-2026-141666  .    CVE-2026-126515   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-130297",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-130297   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-145700",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "'). It has a CVSS base score of 7.5.    CVE-2026-145700   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-130298",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 9.8.    CVE-2026-130298   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-145328",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "rk. It has a CVSS base score of 7.6.    CVE-2026-145328   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-135352",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "ed vulnerabilities in Microsoft QUIC:   CVE-2026-135352   and   CVE-2026-139922  .    CVE-2026-"
-    },
-    {
-      "value": "CVE-2026-139922",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "crosoft QUIC:   CVE-2026-135352   and   CVE-2026-139922  .    CVE-2026-135352   is a remote cod"
-    },
-    {
-      "value": "CVE-2026-133300",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "8.1.  Other critical vulnerabilities    CVE-2026-133300   is a remote code execution vulnerabil"
-    },
-    {
-      "value": "CVE-2026-69515",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "k. It has a CVSS base score of 10.0.    CVE-2026-69515   is an elevation of privilege vulnerab"
-    },
-    {
-      "value": "CVE-2026-125494",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "their exploitation is \"more likely:\"    CVE-2026-125494  : Windows AppX Deployment Service Elev"
-    },
-    {
-      "value": "CVE-2026-128000",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-128000  : Windows Kernel Elevation of Privileg"
-    },
-    {
-      "value": "CVE-2026-122514",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122514  : Windows Kernel Elevation of Privileg"
-    },
-    {
-      "value": "CVE-2026-122819",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122819  : Servicing Stack Updates Elevation of"
-    },
-    {
-      "value": "CVE-2026-122904",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122904  : HTTP.sys Information Disclosure Vuln"
-    },
-    {
-      "value": "CVE-2026-125152",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Information Disclosure Vulnerability    CVE-2026-125152  : Windows CoreShell Elevation of Privi"
-    },
-    {
-      "value": "CVE-2026-125524",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-125524  : Microsoft OneDrive Elevation of Priv"
-    },
-    {
-      "value": "CVE-2026-127936",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-127936  : Windows NTFS Elevation of Privilege "
-    },
-    {
-      "value": "CVE-2026-127956",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-127956  : Windows TCP/IP Elevation of Privileg"
-    },
-    {
-      "value": "CVE-2026-130243",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-130243  : Microsoft Authenticator Elevation of"
-    },
-    {
-      "value": "CVE-2026-122920",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122920  : Windows Kernel Elevation of Privileg"
-    },
-    {
-      "value": "CVE-2026-136582",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-136582  : Windows Installer Elevation of Privi"
-    },
-    {
-      "value": "CVE-2026-122916",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122916  : Windows Narrator Elevation of Privil"
-    },
-    {
-      "value": "CVE-2026-122849",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122849  : Windows Kernel Elevation of Privileg"
-    },
-    {
-      "value": "CVE-2026-122284",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-122284  : Windows Update Stack Elevation of Pr"
-    },
-    {
-      "value": "CVE-2026-137217",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-137217  : Servicing Stack Updates Elevation of"
-    },
-    {
-      "value": "CVE-2026-128276",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-128276  : Servicing Stack Updates Elevation of"
-    },
-    {
-      "value": "CVE-2026-125557",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-125557  : Windows Installer Elevation of Privi"
-    },
-    {
-      "value": "CVE-2026-125526",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-125526  : Windows Shell Elevation of Privilege"
-    },
-    {
-      "value": "CVE-2026-144365",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Elevation of Privilege Vulnerability    CVE-2026-144365  : Windows Hyper-V Information Disclosu"
-    },
-    {
-      "value": "CVE-2026-144366",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Information Disclosure Vulnerability    CVE-2026-144366  : Windows Hyper-V Information Disclosu"
-    },
-    {
-      "value": "CVE-2026-145321",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-      "article_url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-      "article_date": "Tue, 08 Dec 2026 21:47:53 GMT",
-      "context": "Information Disclosure Vulnerability    CVE-2026-145321  : Windows WinHTTP Spoofing Vulnerabili"
-    },
-    {
       "value": "CVE-2024-38475",
       "type": "cve",
       "source_name": "Kaspersky Securelist",
@@ -3820,123 +2677,6 @@
       "article_url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/",
       "article_date": "Thu, 10 Dec 2026 14:00:31 +0000",
       "context": "8475.HTTP.C&C  \n  WebShell.HTTP.C&C  \n  CVE-2026-41948.HTTP.C&C  \n \n     Detection of NemesIIS"
-    },
-    {
-      "value": "c12f657efa3fa47e43e2b313a4e28d27",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "  and  May 2025 , the earliest known EAGERBEE sample (MD5:  C12F657EFA3FA47E43E2B313A4E28D27 ) was deployed by the attac"
-    },
-    {
-      "value": "9466aa6a33ee07d0b3cb4189d439a3ca",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "Net campaign \n We found a ShadowRelay backdoor sample (MD5: 9466AA6A33EE07D0B3CB4189D439A3CA) that was used from January"
-    },
-    {
-      "value": "d7078d00009d85cc42aa367635d4ddc4",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "ompromised system at  C:\\Windows\\System32\\zomnet.dll  (MD5: D7078D00009D85CC42AA367635D4DDC4) and registered it as a ser"
-    },
-    {
-      "value": "1bfe2b9493128574907a8279256a8bcc",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "ogram Files (x86)\\InfoTeCS\\ViPNet CSP\\Rngsdkcfg.Exe ,  MD5: 1BFE2B9493128574907A8279256A8BCC ) on the system, which the "
-    },
-    {
-      "value": "6001829a128fe264b4403138700c11a8",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "equired files to the victim’s host and used  puh.exe  (MD5: 6001829A128FE264B4403138700C11A8) to add the  autoit3.exe  i"
-    },
-    {
-      "value": "05f52c204d17e8e77c49307b20ed51f0",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": " attackers launched an unknown malware,  vmtools.exe  (MD5: 05F52C204D17E8E77C49307B20ED51F0):  \r\n\n\t\t \n\t\t\n\t\t\t   \n\t\t\t    "
-    },
-    {
-      "value": "6a63d036581e091260e959f2821a7baf",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "loyed a previously undocumented loader,  tsvipsrv.dll (MD5: 6A63D036581E091260E959F2821A7BAF) , which we named Typhoon L"
-    },
-    {
-      "value": "5.39.253.206",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "\t\t\t \n\t\t \r\n \r\n The C2 server specified in the configuration, 5.39.253.206, had already appeared in our earlier investigat"
-    },
-    {
-      "value": "107.148.37.48",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "\n  <renamed plink> -C -N -R 8291:<local_ip>:8291 <username>@107.148.37.48 -P 58311 -pw <password>  \n Lateral movement \n "
-    },
-    {
-      "value": "176.32.39.195",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "  C:\\Windows\\Fonts\\HOTTOWER.TTF : the port, the IP address  176.32.39.195 , and API function hashes calculated with a mo"
-    },
-    {
-      "value": "45.89.229.19",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "onfiguration field  \n  Value  \n  Description  \n \n \n host1 \n 45.89.229.19 \n C2 server IP address \n \n \n port1 \n 80 \n C2 se"
-    },
-    {
-      "value": "82.25.35.104",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "etwork \n Typhoon Loader C2 \n 176.32.39.195  \n EAGERBEE C2 \n 82.25.35.104  \n top.argshipgis.com  \n top.glongtim.com  \n se"
-    },
-    {
-      "value": "38.180.38.218",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
-      "article_url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/",
-      "article_date": "Thu, 03 Dec 2026 07:00:00 +0000",
-      "context": "omNet C2 \n 45.89.229.19  \n ShadowRelay C2 \n 5.39.253.206  \n 38.180.38.218  \n Plink SSH Servers \n 5.39.253.206  \n 107.148"
     },
     {
       "value": "2.2.2.6",
@@ -3993,13 +2733,49 @@
       "context": "7  SHA-256  Analyzed extension content/inject-runner.js.    0D0EC67EE49D35E22089EC55ABFFB62ED4A86EF2D2941A87AF5A315E2A58"
     },
     {
-      "value": "CVE-2026-105519",
+      "value": "CVE-2024-12847",
       "type": "cve",
       "source_name": "SANS ISC",
-      "article_title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33600",
-      "article_date": "Thu, 10 Dec 2026 20:25:34 GMT",
-      "context": "a new vulnerability with new CVE number CVE-2026-105519. \r\n\r\n We will stay \"yellow\" until at le"
+      "article_title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33604",
+      "article_date": "Fri, 11 Dec 2026 00:05:04 GMT",
+      "context": "sclosed in May 2013, but its CVE entry (CVE-2024-12847, CVSS 3.1 score 9.8) was formally assig"
+    },
+    {
+      "value": "CVE-2023-41345",
+      "type": "cve",
+      "source_name": "SANS ISC",
+      "article_title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33604",
+      "article_date": "Fri, 11 Dec 2026 00:05:04 GMT",
+      "context": " chained six known vulnerabilities, the CVE-2023-41345 to -41348 command injection flaws, CVE-"
+    },
+    {
+      "value": "CVE-2024-12912",
+      "type": "cve",
+      "source_name": "SANS ISC",
+      "article_title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33604",
+      "article_date": "Fri, 11 Dec 2026 00:05:04 GMT",
+      "context": "1345 to -41348 command injection flaws, CVE-2024-12912 and CVE-2025-2492, via the ASUS AiCloud"
+    },
+    {
+      "value": "CVE-2025-2492",
+      "type": "cve",
+      "source_name": "SANS ISC",
+      "article_title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33604",
+      "article_date": "Fri, 11 Dec 2026 00:05:04 GMT",
+      "context": "and injection flaws, CVE-2024-12912 and CVE-2025-2492, via the ASUS AiCloud service [2, 4]. A"
+    },
+    {
+      "value": "143.246.211.95",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33602",
+      "article_date": "Fri, 11 Dec 2026 00:04:25 GMT",
+      "context": "hursday's earlier diary .  \r\n\r\n The request originated from 143.246.211.95, an IP address associated with a data center "
     },
     {
       "value": "ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f1518516f0",
@@ -4007,7 +2783,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "v1/pods - Full Stage-2 C2 Beacon & Multiplexed Stream URI\n- ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f15185"
     },
     {
@@ -4016,7 +2792,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "f0 - Stage-1 Rust Loader ('cellbudget.exe', SHA-256 hash)\n- 896689365589de4b65c11ceb1519fcc47dea3618b26d60f8e9da062e9306"
     },
     {
@@ -4025,7 +2801,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "tart kernel service.\n-- The decrypted kernel driver hash is e72acc0ac8ae5a23c1420031e20470ead4f285c3c4f5bdc9556a75d3adeb"
     },
     {
@@ -4034,7 +2810,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "zz.ps1 with XOR key 93 producing a MZ file with SHA256 hash 9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc777635"
     },
     {
@@ -4043,7 +2819,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "e q-15b4ea.b64 contains base64-encoded binary whose hash is 95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4b"
     },
     {
@@ -4052,7 +2828,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "6d60f8e9da062e9306a4f2 - Stage-2 shellcode (SHA-256 hash)\n- 2800f914a7a4ba98aa9df62d316a460c - Stage-2 C2 TLS Client Fin"
     },
     {
@@ -4061,7 +2837,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "2026-12-10 (Thursday): Exploitation of CVE-2026-140097 Delivers Steganographic Rust Shellcode "
     },
     {
@@ -4070,7 +2846,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "ing RCE for host discovery.\n-- Test outbound HTTP access to 167.254.242.39:80 using curl and PowerShell Net.WebClient.\n-"
     },
     {
@@ -4079,7 +2855,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-10T22:01:27.535517+00:00",
+      "article_date": "2026-12-11T11:32:09.645994+00:00",
       "context": "voc\n- https://github.com/wh0amitz/GodPotato\n\nINDICATORS:\n\n- 185.189.160.75 - Attacker Source IP (GHSA-p4f5-76q4-ffq7 Exp"
     },
     {
@@ -4088,7 +2864,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "sed Mister Shell FastAPI OpenAPI schema)\n\nSHA256 HASHES:\n\n- 9968294eed98a669e0c989e14f7584998ce59e01167aba76ccce1bc145b2"
     },
     {
@@ -4097,7 +2873,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "7ddeb87a60495f291d (nv26.msi - JS/EtherRAT.A MSI dropper)\n- 33e6a15c27348a42cc7fc97d67a866a96a84e8686c363193dc8807801987"
     },
     {
@@ -4106,7 +2882,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "ished user-level persistence and beaconed to a C2 server at 89.124.72.122.\n- Follow-on analysis of the Mister Shell C2 i"
     },
     {
@@ -4115,7 +2891,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": " 6jjrkyXPyeh90gsyqQ5LUc1wMeicLAJk; live as of 2026-12-02)\n- 31.77.14.189 (Mister Shell C2 web panel; port 80; Apache/2.4"
     },
     {
@@ -4124,7 +2900,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "nel; port 80; Apache/2.4.66 Ubuntu; last seen 2026-10-25)\n- 46.149.73.84 (Mister Shell C2 web panel; port 80; Apache/2.4"
     },
     {
@@ -4133,7 +2909,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "t build with executeMassPowerShell; last seen 2026-08-25)\n- 2.26.53.194 (Mister Shell C2 web panel; port 80; Apache/2.4."
     },
     {
@@ -4142,7 +2918,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-10T22:01:28.120296+00:00",
+      "article_date": "2026-12-11T11:32:10.259160+00:00",
       "context": "he/2.4.58 Ubuntu; earlier UI build; last seen 2026-08-04)\n- 45.61.130.32 (Mister Shell C2 web panel; port 80; Apache/2.4"
     },
     {
@@ -4151,7 +2927,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-08-Farfli-RAT.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-08-Farfli-RAT.txt",
-      "article_date": "2026-12-10T22:01:29.302244+00:00",
+      "article_date": "2026-12-11T11:32:11.467853+00:00",
       "context": "\\<C2_IP>).\n\nINDICATORS:\n\nSHA-256 hashes of ZIP archives:\n\n- 241803f9a35f79636bc90c652578d39a440a0b82d4d2562717e3ed51c82f"
     },
     {
@@ -4160,7 +2936,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-08-Farfli-RAT.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-08-Farfli-RAT.txt",
-      "article_date": "2026-12-10T22:01:29.302244+00:00",
+      "article_date": "2026-12-11T11:32:11.467853+00:00",
       "context": "7e3ed51c82fdc51 - Rekap_Mutasi_Akun_20261201 (2)_4700.zip\n- 2bb216d4c5fffd89163f054f5b78d321318bb8622f927e2fbc0c7f3cef63"
     },
     {
@@ -4169,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-08-Farfli-RAT.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-08-Farfli-RAT.txt",
-      "article_date": "2026-12-10T22:01:29.302244+00:00",
+      "article_date": "2026-12-11T11:32:11.467853+00:00",
       "context": " --> sets UserInitMprLogonScript persistence --> beacons to 154.211.92.187:8083 and 206.238.114.134:8083\n\nTIMELINE (UTC)"
     },
     {
@@ -4178,7 +2954,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-08-Farfli-RAT.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-08-Farfli-RAT.txt",
-      "article_date": "2026-12-10T22:01:29.302244+00:00",
+      "article_date": "2026-12-11T11:32:11.467853+00:00",
       "context": "onScript persistence --> beacons to 154.211.92.187:8083 and 206.238.114.134:8083\n\nTIMELINE (UTC):\n\n- 2026-11-19: Early w"
     },
     {
@@ -4187,7 +2963,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-07-Rust-LLM-Agent-Stealer-with-Telegram-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-07-Rust-LLM-Agent-Stealer-with-Telegram-Exfiltration.txt",
-      "article_date": "2026-12-10T22:01:29.884311+00:00",
+      "article_date": "2026-12-11T11:32:12.066471+00:00",
       "context": "ot just a single fixed call.\n\nINDICATORS:\n\nSHA-256 HASH:\n\n- 0af1f8785ef9b6b8b9a8d94101a966c3a688736431a3663b674f24709c27"
     }
   ],
@@ -4745,24 +3521,24 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 213,
-    "total": 418,
+    "total_extracted": 77,
+    "total": 282,
     "by_type": {
-      "ip": 240,
-      "cve": 147,
+      "ip": 235,
+      "cve": 23,
       "sha256": 19,
-      "md5": 12
+      "md5": 5
     },
     "by_source": {
-      "Cisco Talos": 159,
       "Emerging Threats": 100,
       "Binary Defense": 100,
+      "Cisco Talos": 32,
       "Unit 42 (GitHub)": 21,
-      "Kaspersky Securelist": 15,
       "Unit 42": 11,
       "Microsoft MSTIC": 6,
       "Feodo Tracker": 5,
-      "SANS ISC": 1
+      "SANS ISC": 5,
+      "Kaspersky Securelist": 2
     }
   },
   "errors": [
