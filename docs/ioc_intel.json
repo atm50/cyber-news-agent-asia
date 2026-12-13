@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-12T21:40:52.047201+00:00",
+  "last_updated_utc": "2026-12-13T09:28:30.262247+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -1876,6 +1876,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.57.122.103",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.57.122.111",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -1965,6 +1976,17 @@
     },
     {
       "value": "2.87.46.215",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.88.130.192",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2248,28 +2270,6 @@
         "blocked"
       ],
       "first_seen": ""
-    },
-    {
-      "value": "3.148.205.186",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "3.218.102.231",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
     }
   ],
   "extracted_iocs": [
@@ -2277,7 +2277,7 @@
       "value": "CVE-2026-142748",
       "type": "cve",
       "source_name": "Unit 42",
-      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "article_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "article_date": "Fri, 11 Dec 2026 18:38:29 +0000",
       "context": " Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed)"
@@ -2286,7 +2286,7 @@
       "value": "CVE-2026-145705",
       "type": "cve",
       "source_name": "Unit 42",
-      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "article_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "article_date": "Fri, 11 Dec 2026 18:38:29 +0000",
       "context": "t IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read t"
@@ -2295,7 +2295,7 @@
       "value": "CVE-2026-105519",
       "type": "cve",
       "source_name": "Unit 42",
-      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "article_title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)",
       "article_url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
       "article_date": "Fri, 11 Dec 2026 18:38:29 +0000",
       "context": "esIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidanc"
@@ -2666,7 +2666,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-11-TonRAT-campaign.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-11-TonRAT-campaign.txt",
-      "article_date": "2026-12-12T21:40:49.277346+00:00",
+      "article_date": "2026-12-13T09:28:27.268917+00:00",
       "context": "ers with renamed editor and opengl32sw.dll.\n\nINDICATORS:\n\n- 46ff4ae57c826c7a374ab2c172c61191ff6e54a045df741cdd15f3c1fba1"
     },
     {
@@ -2675,7 +2675,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
-      "article_date": "2026-12-12T21:40:49.844479+00:00",
+      "article_date": "2026-12-13T09:28:27.890011+00:00",
       "context": "bf84686a0a68bb9754862b088ec602742418b - 942,529,098 bytes\n- f7c489a5dfff2c13abdc6fd5db64d448f1ae2fdc986a70d8fbd30f26d4ab"
     },
     {
@@ -2684,7 +2684,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
-      "article_date": "2026-12-12T21:40:49.844479+00:00",
+      "article_date": "2026-12-13T09:28:27.890011+00:00",
       "context": "f65f95a94cebf3879bacd81232bb27f6061ccca25 - groploseo.exe\n- bc95869c0f213be9814914e9481507106e6600f6b22ed676f073679a963a"
     },
     {
@@ -2693,7 +2693,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-11-Malware-from-ZIP-archives-impersonating-cracked-software.txt",
-      "article_date": "2026-12-12T21:40:49.844479+00:00",
+      "article_date": "2026-12-13T09:28:27.890011+00:00",
       "context": "\nSHA-256 hashes of 319,480-byte injected memory buffers:\n\n- ecfac26a45470ebb7f2b09ab251b39ed0e4a804274202525d5968ac1bdce"
     },
     {
@@ -2702,7 +2702,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "v1/pods - Full Stage-2 C2 Beacon & Multiplexed Stream URI\n- ed8381e7d14b8df61dc73133c030d1cce3e51c867853f192792cf5f15185"
     },
     {
@@ -2711,7 +2711,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "f0 - Stage-1 Rust Loader ('cellbudget.exe', SHA-256 hash)\n- 896689365589de4b65c11ceb1519fcc47dea3618b26d60f8e9da062e9306"
     },
     {
@@ -2720,7 +2720,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "tart kernel service.\n-- The decrypted kernel driver hash is e72acc0ac8ae5a23c1420031e20470ead4f285c3c4f5bdc9556a75d3adeb"
     },
     {
@@ -2729,7 +2729,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "zz.ps1 with XOR key 93 producing a MZ file with SHA256 hash 9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc777635"
     },
     {
@@ -2738,7 +2738,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "e q-15b4ea.b64 contains base64-encoded binary whose hash is 95b115038debcff42c6fe6cf1a89e4072b3e03f360ef62460cffcf7f5f4b"
     },
     {
@@ -2747,7 +2747,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "6d60f8e9da062e9306a4f2 - Stage-2 shellcode (SHA-256 hash)\n- 2800f914a7a4ba98aa9df62d316a460c - Stage-2 C2 TLS Client Fin"
     },
     {
@@ -2756,7 +2756,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "2026-12-10 (Thursday): Exploitation of CVE-2026-140097 Delivers Steganographic Rust Shellcode "
     },
     {
@@ -2765,7 +2765,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "ing RCE for host discovery.\n-- Test outbound HTTP access to 167.254.242.39:80 using curl and PowerShell Net.WebClient.\n-"
     },
     {
@@ -2774,7 +2774,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-10-in-the-wild-exploitation-of-CVE-2026-140097.txt",
-      "article_date": "2026-12-12T21:40:50.412491+00:00",
+      "article_date": "2026-12-13T09:28:28.521220+00:00",
       "context": "voc\n- https://github.com/wh0amitz/GodPotato\n\nINDICATORS:\n\n- 185.189.160.75 - Attacker Source IP (GHSA-p4f5-76q4-ffq7 Exp"
     },
     {
@@ -2783,7 +2783,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "sed Mister Shell FastAPI OpenAPI schema)\n\nSHA256 HASHES:\n\n- 9968294eed98a669e0c989e14f7584998ce59e01167aba76ccce1bc145b2"
     },
     {
@@ -2792,7 +2792,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "7ddeb87a60495f291d (nv26.msi - JS/EtherRAT.A MSI dropper)\n- 33e6a15c27348a42cc7fc97d67a866a96a84e8686c363193dc8807801987"
     },
     {
@@ -2801,7 +2801,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "ished user-level persistence and beaconed to a C2 server at 89.124.72.122.\n- Follow-on analysis of the Mister Shell C2 i"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": " 6jjrkyXPyeh90gsyqQ5LUc1wMeicLAJk; live as of 2026-12-02)\n- 31.77.14.189 (Mister Shell C2 web panel; port 80; Apache/2.4"
     },
     {
@@ -2819,7 +2819,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "nel; port 80; Apache/2.4.66 Ubuntu; last seen 2026-10-25)\n- 46.149.73.84 (Mister Shell C2 web panel; port 80; Apache/2.4"
     },
     {
@@ -2828,7 +2828,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "t build with executeMassPowerShell; last seen 2026-08-25)\n- 2.26.53.194 (Mister Shell C2 web panel; port 80; Apache/2.4."
     },
     {
@@ -2837,7 +2837,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-09-Fake-IT-Support-for-Mister-Shell-RAT-and-EtherRAT-Dropper.txt",
-      "article_date": "2026-12-12T21:40:50.978439+00:00",
+      "article_date": "2026-12-13T09:28:29.145980+00:00",
       "context": "he/2.4.58 Ubuntu; earlier UI build; last seen 2026-08-04)\n- 45.61.130.32 (Mister Shell C2 web panel; port 80; Apache/2.4"
     }
   ],
