@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-17T17:43:15.574008+00:00",
+  "last_updated_utc": "2026-12-17T21:50:54.590349+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2400,31 +2400,130 @@
       "context": "7.9.155  \n  C2 IP  \n \n \n  216.126.231.122  \n  C2 IP  \n \n \n  158.173.51.187  \n  C2 IP  \n \n \n  vault88x.secure-efficient2."
     },
     {
+      "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507",
+      "type": "sha256",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "re files from Talos telemetry over the past week    SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffc"
+    },
+    {
+      "value": "d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2",
+      "type": "sha256",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "exe  Detection Name: W32.9F1F11A708-100.SBX.TG**    SHA256: d0f39bbf31e91e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb1"
+    },
+    {
+      "value": "fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f",
+      "type": "sha256",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "m.exe  Detection Name: W32.Attribute.29nb.1201    SHA256:   fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509"
+    },
+    {
+      "value": "9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f",
+      "type": "sha256",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": ".exe  Detection Name: W32.FED979F93B-95.SBX.TG**    SHA256: 9896a6fcb9bb5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a"
+    },
+    {
+      "value": "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681",
+      "type": "sha256",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": ".exe  Detection Name: W32.9896A6FCB9-95.SBX.TG    SHA256:   58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b71"
+    },
+    {
+      "value": "2915b3f8b703eb744fc54c81f4a9c67f",
+      "type": "md5",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "93e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507   MD5: 2915b3f8b703eb744fc54c81f4a9c67f   Talos Rep:   https://talo"
+    },
+    {
+      "value": "76edd44575108623a4c445c03f8c8786",
+      "type": "md5",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "1e718f7aa5dd6faa7b346e79efe3fe430c0ac434bd715cb199b2   MD5: 76edd44575108623a4c445c03f8c8786  Talos Rep:   https://talos"
+    },
+    {
+      "value": "207d9d891ac756b2bfad88aba5682c65",
+      "type": "md5",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "f4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f   MD5: 207d9d891ac756b2bfad88aba5682c65  Talos Rep:   https://talos"
+    },
+    {
+      "value": "38de5b216c33833af710e88f7f64fc98",
+      "type": "md5",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "5ac1ec5297b4a65be3f647589adf7c37b45f3f7466decd6a4a7f   MD5: 38de5b216c33833af710e88f7f64fc98  Talos Rep:   https://talos"
+    },
+    {
+      "value": "f1fe671bcefd4630e5ed8b87c9283534",
+      "type": "md5",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681   MD5: f1fe671bcefd4630e5ed8b87c9283534  Talos Rep:   https://talos"
+    },
+    {
+      "value": "CVE-2023-20867",
+      "type": "cve",
+      "source_name": "Cisco Talos",
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "ng VMware auth bypass flaw   Tracked as CVE-2023-20867, this flaw was found in the vgauth modu"
+    },
+    {
       "value": "CVE-2026-105519",
       "type": "cve",
       "source_name": "Cisco Talos",
-      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
-      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
-      "context": "   Microsoft Releases Update to Address CVE-2026-105519 \n     \n     \n     \n\n     \n     \n\n     \n"
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "   Microsoft releases update to address CVE-2026-105519     Cisco Talos is tracking the out-of-"
     },
     {
       "value": "CVE-2026-142748",
       "type": "cve",
       "source_name": "Cisco Talos",
-      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
-      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
-      "context": " host. This vulnerability is related to CVE-2026-142748 (NemesIIS) and the out of band patch is"
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "6-105519, affecting Microsoft IIS.      CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Ble"
     },
     {
       "value": "CVE-2026-145705",
       "type": "cve",
       "source_name": "Cisco Talos",
-      "article_title": "Microsoft Releases Update to Address CVE-2026-105519",
-      "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
-      "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
-      "context": "         CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed) \n                          "
+      "article_title": "Pour one out for our incident response friends",
+      "article_url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+      "article_date": "Thu, 17 Dec 2026 19:00:00 GMT",
+      "context": "IS.      CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)     Talos is tracking two o"
     },
     {
       "value": "CVE-2026-114938",
@@ -2434,96 +2533,6 @@
       "article_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
       "article_date": "Fri, 11 Dec 2026 01:30:30 GMT",
       "context": "                                        CVE-2026-114938: Critical vulnerability in OpenJDK Java"
-    },
-    {
-      "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507",
-      "type": "sha256",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "re files from Talos telemetry over the past week    SHA256: 9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffc"
-    },
-    {
-      "value": "a31f222fc283227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308dbf91",
-      "type": "sha256",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "xe   Detection Name: W32.9F1F11A708-100.SBX.TG**    SHA256: a31f222fc283227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308d"
-    },
-    {
-      "value": "f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85",
-      "type": "sha256",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "  Detection Name: Win.Dropper.Miner::95.sbx.tg**    SHA256: f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81"
-    },
-    {
-      "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1",
-      "type": "sha256",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "bh3.js  Detection Name: W32.F4B1F888F2-95.SBX.TG    SHA256: d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e"
-    },
-    {
-      "value": "2915b3f8b703eb744fc54c81f4a9c67f",
-      "type": "md5",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "93e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507   MD5: 2915b3f8b703eb744fc54c81f4a9c67f   Talos Rep:   https://talo"
-    },
-    {
-      "value": "7bdbd180c081fa63ca94f9c22c457376",
-      "type": "md5",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308dbf91   MD5: 7bdbd180c081fa63ca94f9c22c457376  Talos Rep:   https://talos"
-    },
-    {
-      "value": "95a6a4b638cfdfbe3afc883d593a1f87",
-      "type": "md5",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "aa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85   MD5: 95a6a4b638cfdfbe3afc883d593a1f87  Talos Rep:   https://talos"
-    },
-    {
-      "value": "55e7909c346b43870512988da1c3a911",
-      "type": "md5",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "6dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1   MD5: 55e7909c346b43870512988da1c3a911  Talos Rep:   https://talos"
-    },
-    {
-      "value": "CVE-2026-145693",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "osoft warned that two vulnerabilities — CVE-2026-145693 in Microsoft Exchange Server and CVE-20"
-    },
-    {
-      "value": "CVE-2026-139934",
-      "type": "cve",
-      "source_name": "Cisco Talos",
-      "article_title": "Planning for the holidays, and your next cybersecurity event",
-      "article_url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-      "article_date": "Thu, 10 Dec 2026 19:00:00 GMT",
-      "context": "145693 in Microsoft Exchange Server and CVE-2026-139934 in Azure API Management — have already "
     },
     {
       "value": "24299f5060a6236ff88ab2057f37ccae",
@@ -2841,12 +2850,39 @@
       "context": " \r\n[16] URLhaus host report - https://urlhaus.abuse.ch/host/192.227.210.190/ \r\n[17] ISC Web Application Logs - URL Histo"
     },
     {
+      "value": "a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e2152bd",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
+      "article_date": "2026-12-17T21:50:51.552114+00:00",
+      "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
+    },
+    {
+      "value": "4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab3418383",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
+      "article_date": "2026-12-17T21:50:51.552114+00:00",
+      "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
+    },
+    {
+      "value": "a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e726fd1",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
+      "article_date": "2026-12-17T21:50:52.166240+00:00",
+      "context": "6 hash of observed initial JScript dropper (2026-12-08):\n\n- a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e72"
+    },
+    {
       "value": "a356ef7c53182d9ef970488c0b599c195fdccb91f31ad16d0e24841e01f3c49c",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "1.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n- A356EF7C53182D9EF970488C0B599C195FDCCB91F31AD16D0E24841E01F3"
     },
     {
@@ -2855,7 +2891,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": " bip-39.top, bip-39.xyz)\n\nKit files, SHA-256 hashes (5):\n\n- 08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f"
     },
     {
@@ -2864,7 +2900,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "y E page on an own domain)\n\nKit files, SHA-256 hash (1):\n\n- 369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8be"
     },
     {
@@ -2873,7 +2909,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": ".\n- Three pages (families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unr"
     },
     {
@@ -2882,7 +2918,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unrelated to wallet "
     },
     {
@@ -2891,7 +2927,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "ty update' and compromise-check pages (2 URLs):\n\n- http[://]109.107.177.85/ (bare IP; phrase form posts to /capture)\n- h"
     },
     {
@@ -2900,7 +2936,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "trezorstart.com\n\nNetwork, themed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109."
     },
     {
@@ -2909,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "emed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109.107.177.85 (family F bare-IP"
     },
     {
@@ -2918,7 +2954,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "amily A)\n- 109.107.177.85 (family F bare-IP address page)\n- 201.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n"
     },
     {
@@ -2927,7 +2963,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-17T17:43:12.566768+00:00",
+      "article_date": "2026-12-17T21:50:52.784430+00:00",
       "context": "g5DBxd9h6 (Tron)\n\nNetwork, related pages (1 IP address):\n\n- 94.26.90.233 (family E page on an own domain)\n\nKit files, SH"
     },
     {
@@ -2936,7 +2972,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-AutoHotkey-Polling-Backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-AutoHotkey-Polling-Backdoor.txt",
-      "article_date": "2026-12-17T17:43:13.179217+00:00",
+      "article_date": "2026-12-17T21:50:53.408651+00:00",
       "context": "6 hashes of Trojanized installers, archives, and script:\n\n- bf080587742f9226464d1778eb7a32a44e636a5a8d8778447d743396a054"
     },
     {
@@ -2945,7 +2981,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-AutoHotkey-Polling-Backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-AutoHotkey-Polling-Backdoor.txt",
-      "article_date": "2026-12-17T17:43:13.179217+00:00",
+      "article_date": "2026-12-17T21:50:53.408651+00:00",
       "context": "enamed SpecterPoll.exe)\n\nCommand and control server info:\n- 173.0.62.242 (primary HTTP/80 C2; host and sandbox)\n- http:/"
     },
     {
@@ -2954,7 +2990,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-AutoHotkey-Polling-Backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-AutoHotkey-Polling-Backdoor.txt",
-      "article_date": "2026-12-17T17:43:13.179217+00:00",
+      "article_date": "2026-12-17T21:50:53.408651+00:00",
       "context": "/passwords/<drive-serial> (sandbox credential upload URI)\n- 168.119.5.122 (related HTTP/80 C2; Nov 2025 sandbox)\n- http:"
     },
     {
@@ -2963,7 +2999,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": " VSPMsg.dll loaders:\n\n(Read: SHA-256 hash - description)\n\n- b2d2d07556b38e5154d8d09cfb92f288eb8ae97a4c85a5ff879a04d46c2a"
     },
     {
@@ -2972,7 +3008,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": "00a46dc6e3 - VSPMsg.dll (Dec. 9; no Polygon RPC observed)\n- 23458ca4c2aa49bbfc8a41bb88c8693fcd07a780a83f17c3000b2d13d407"
     },
     {
@@ -2981,7 +3017,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": " ISO delivery lures:\n\n(Read: SHA-256 hash - description)\n\n- e20f48e098984796ce4d28c1f77a18ac4af50413d7e4ba5dd4aa8d2bc7f7"
     },
     {
@@ -2990,7 +3026,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": "icious on its own - hunt by path, do not block by hash):\n\n- a150614db8802e3700db945c42f7e9c2fb03cfdcbea7854b0b072a2e35a1"
     },
     {
@@ -2999,7 +3035,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": "ogramData\\EdgeUpdate\\)\n\nCommand and control server info:\n\n- 8.218.74.86:443 (TCP/443 C2 contacted by RuntimeBroker.exe a"
     },
     {
@@ -3008,20 +3044,44 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-Side-loading-activity-for-blockchain-staged-loader.txt",
-      "article_date": "2026-12-17T17:43:13.801142+00:00",
+      "article_date": "2026-12-17T21:50:54.088080+00:00",
       "context": " contacted by RuntimeBroker.exe and explorer.exe, Dec. 8)\n- 47.84.27.47:443 (TCP/443 C2 contacted by explorer.exe, Dec. "
-    },
-    {
-      "value": "66aec91111de8f31eba670863adc7e98deaf449499943450a25d2571d287aeee",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-14-Evolution-of-LLM-driven-agent-named-Spectral.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-14-Evolution-of-LLM-driven-agent-named-Spectral.txt",
-      "article_date": "2026-12-17T17:43:15.072367+00:00",
-      "context": "tbound LLM API calls.\n\n\nINDICATORS:\n\n- SHA-256 HASHES:\n  -- 66aec91111de8f31eba670863adc7e98deaf449499943450a25d2571d287"
     }
   ],
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "description": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "description": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "description": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+      "date_added": "2026-12-17",
+      "due_date": "2026-12-20",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2022-32793",
       "vendor": "Apple",
@@ -3538,58 +3598,25 @@
       "due_date": "2026-11-28",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2025-41450",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "name": "Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "description": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an attacker to generate a web report exposing sensitive information, including internal IP addresses, usernames, and store names.",
-      "date_added": "2026-11-25",
-      "due_date": "2026-12-09",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2023-25914",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "name": "Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "description": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to access and read underlying server system files via the XML interface.",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2023-25915",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "description": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a remote attacker to run arbitrary commands on the affected system.",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
     }
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 83,
-    "total": 288,
+    "total_extracted": 86,
+    "total": 291,
     "by_type": {
       "ip": 244,
-      "sha256": 21,
-      "md5": 15,
-      "cve": 8
+      "sha256": 24,
+      "md5": 16,
+      "cve": 7
     },
     "by_source": {
       "Emerging Threats": 100,
       "Binary Defense": 100,
-      "Unit 42 (GitHub)": 20,
+      "Unit 42 (GitHub)": 22,
       "Kaspersky Securelist": 19,
+      "Cisco Talos": 15,
       "Unit 42": 14,
-      "Cisco Talos": 14,
       "SANS ISC": 14,
       "Feodo Tracker": 5,
       "Microsoft MSTIC": 2
