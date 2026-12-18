@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-18T19:32:02.364786+00:00",
+  "last_updated_utc": "2026-12-18T23:23:40.322837+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -70,6 +70,17 @@
       "first_seen": "2026-03-04 14:28:39",
       "last_seen": "",
       "country": "JP"
+    },
+    {
+      "value": "101.32.189.19",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
     },
     {
       "value": "101.32.240.31",
@@ -435,6 +446,17 @@
       "first_seen": ""
     },
     {
+      "value": "103.121.20.18",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "103.123.53.42",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -667,6 +689,17 @@
     },
     {
       "value": "103.163.118.115",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "103.164.174.93",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -1117,51 +1150,18 @@
       "first_seen": ""
     },
     {
+      "value": "103.214.74.137",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "103.224.243.145",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "103.241.43.193",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "103.243.25.44",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "103.243.27.155",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "103.244.245.254",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -2837,7 +2837,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-18T19:31:59.329749+00:00",
+      "article_date": "2026-12-18T23:23:37.546146+00:00",
       "context": "NDICATORS:\n\nSHA-256 hashes of malicious JSCeal payloads:\n\n- fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd3"
     },
     {
@@ -2846,7 +2846,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-18T19:31:59.329749+00:00",
+      "article_date": "2026-12-18T23:23:37.546146+00:00",
       "context": "d control IP addresses (directly observed in telemetry):\n\n- 80.240.26.214 (api.qorvex17.net, api.sunroom6collective.name"
     },
     {
@@ -2855,7 +2855,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-18T19:31:59.329749+00:00",
+      "article_date": "2026-12-18T23:23:37.546146+00:00",
       "context": "40.26.214 (api.qorvex17.net, api.sunroom6collective.name)\n- 68.164.17.31 (api.mistrune4-6.net)\n\nCommand and control IP a"
     },
     {
@@ -2864,7 +2864,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-18T19:31:59.329749+00:00",
+      "article_date": "2026-12-18T23:23:37.546146+00:00",
       "context": "P addresses (passive DNS for observed campaign domains):\n\n- 80.240.26.142 (api.wild0-fern.name)\n- 31.57.201.169 (api.29s"
     },
     {
@@ -2873,7 +2873,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-18T19:31:59.963860+00:00",
+      "article_date": "2026-12-18T23:23:38.105960+00:00",
       "context": "e.exe connected over TCP/443 to C2 domain fltrecorscs.help (96.62.217.74).\n  -- 19:01:01 UTC: node.exe rewrote HostRunti"
     },
     {
@@ -2882,7 +2882,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-18T19:31:59.963860+00:00",
+      "article_date": "2026-12-18T23:23:38.105960+00:00",
       "context": "lp/ms-conditions (payload unrecovered).\n  -- Dedicated host 96.62.217.75 (default cert CN=fitrecorscs.help) also hosts o"
     },
     {
@@ -2891,7 +2891,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-18T19:32:00.614295+00:00",
+      "article_date": "2026-12-18T23:23:38.683984+00:00",
       "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
     },
     {
@@ -2900,7 +2900,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-18T19:32:00.614295+00:00",
+      "article_date": "2026-12-18T23:23:38.683984+00:00",
       "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
     },
     {
@@ -2909,7 +2909,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
-      "article_date": "2026-12-18T19:32:01.231837+00:00",
+      "article_date": "2026-12-18T23:23:39.253180+00:00",
       "context": "6 hash of observed initial JScript dropper (2026-12-08):\n\n- a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e72"
     },
     {
@@ -2918,7 +2918,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "1.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n- A356EF7C53182D9EF970488C0B599C195FDCCB91F31AD16D0E24841E01F3"
     },
     {
@@ -2927,7 +2927,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": " bip-39.top, bip-39.xyz)\n\nKit files, SHA-256 hashes (5):\n\n- 08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f"
     },
     {
@@ -2936,7 +2936,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "y E page on an own domain)\n\nKit files, SHA-256 hash (1):\n\n- 369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8be"
     },
     {
@@ -2945,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": ".\n- Three pages (families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unr"
     },
     {
@@ -2954,7 +2954,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unrelated to wallet "
     },
     {
@@ -2963,7 +2963,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "ty update' and compromise-check pages (2 URLs):\n\n- http[://]109.107.177.85/ (bare IP; phrase form posts to /capture)\n- h"
     },
     {
@@ -2972,7 +2972,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "trezorstart.com\n\nNetwork, themed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109."
     },
     {
@@ -2981,7 +2981,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "emed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109.107.177.85 (family F bare-IP"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "amily A)\n- 109.107.177.85 (family F bare-IP address page)\n- 201.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n"
     },
     {
@@ -2999,11 +2999,121 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-18T19:32:01.862510+00:00",
+      "article_date": "2026-12-18T23:23:39.820274+00:00",
       "context": "g5DBxd9h6 (Tron)\n\nNetwork, related pages (1 IP address):\n\n- 94.26.90.233 (family E page on an own domain)\n\nKit files, SH"
     }
   ],
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "description": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+      "date_added": "2026-12-18",
+      "due_date": "2027-01-01",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "description": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "description": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "description": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "description": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "description": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "description": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+      "date_added": "2026-12-18",
+      "due_date": "2026-12-21",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-151754",
       "vendor": "Barracuda Networks",
@@ -3441,116 +3551,6 @@
       "description": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management operations.",
       "date_added": "2026-12-04",
       "due_date": "2026-12-07",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-      "description": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-      "description": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-      "date_added": "2026-12-04",
-      "due_date": "2026-12-07",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
-      "description": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "date_added": "2026-12-03",
-      "due_date": "2026-12-17",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-125160",
-      "vendor": "TYPO3",
-      "product": "TYPO3 CMS",
-      "name": "TYPO3 CMS Information Disclosure Vulnerability",
-      "description": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-14",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-61500",
-      "vendor": "Rejetto",
-      "product": "HTTP File Server (HFS)",
-      "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "description": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
-      "date_added": "2026-11-30",
-      "due_date": "2026-12-03",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-120705",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "name": "OSGeo GeoServer XML Injection Vulnerability",
-      "description": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-129243",
-      "vendor": "OSGeo",
-      "product": "GeoServer",
-      "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "description": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-136716",
-      "vendor": "Drupal",
-      "product": "Core",
-      "name": "Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "description": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "date_added": "2026-11-27",
-      "due_date": "2026-11-30",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-103406",
-      "vendor": "Hewlett Packard Enterprise (HPE)",
-      "product": "Juniper Session Smart Conductor and Session Smart Router",
-      "name": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-      "description": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an OS command injection vulnerability that could allow a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-133469",
-      "vendor": "Vates",
-      "product": "Xen Orchestra",
-      "name": "Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "description": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-      "date_added": "2026-11-25",
-      "due_date": "2026-11-28",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware": "Unknown"
     }

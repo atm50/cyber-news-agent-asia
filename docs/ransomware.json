@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-18T19:32:04.529559+00:00",
+  "last_updated_utc": "2026-12-18T23:23:41.806559+00:00",
   "victims": [
+    {
+      "victim": "City And County Of Honolulu",
+      "group": "Shiba",
+      "country": "United States",
+      "sector": "Government & Defense",
+      "discovered": "2026-12-18T17:15:38.086881+00:00",
+      "attack_date": "2026-12-18T17:15:37.029648+00:00",
+      "website": "",
+      "description": "City & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, plannin",
+      "claim_url": "https://www.ransomware.live/id/Q2l0eSBBbmQgQ291bnR5IE9mIEhvbm9sdWx1QFNoaWJh",
+      "monitored": true
+    },
     {
       "victim": "iqvia.com",
       "group": "2027 Dataleaks",
@@ -1187,18 +1199,6 @@
       "website": "",
       "description": "Warrigal’s 15,349 files expose aged-care operations down to residents’ names, dates of birth, accommodation histories and village addresses. One register holds 3,851 accommodation rows, while a separate village report adds another 406 rows covering units, garages and personal details across multiple",
       "claim_url": "https://2027-dataleaks.at/leak/warrigal/",
-      "monitored": true
-    },
-    {
-      "victim": "wilhitelawfirm.com",
-      "group": "2027 Dataleaks",
-      "country": "United States",
-      "sector": "Professional Services",
-      "discovered": "2026-12-16T19:24:56.761781+00:00",
-      "attack_date": "2026-12-16T19:24:42.301859+00:00",
-      "website": "",
-      "description": "The Wilhite Law Firm’s files lay open personal-injury practice at case level. A trust workbook contains 3,550 named matter rows with clients, opposing parties, staff handling assignments, trust balances and case costs. Separate litigation and settlement spreadsheets track clients, disbursements and ",
-      "claim_url": "https://2027-dataleaks.at/leak/wilhitelawfirm/",
       "monitored": true
     }
   ],
@@ -3901,7 +3901,7 @@
   "stats": {
     "total_victims": 100,
     "monitored_victims": 65,
-    "unique_groups": 29,
+    "unique_groups": 30,
     "unique_countries": 25,
     "by_country": {
       "United States": 37,
@@ -3931,7 +3931,7 @@
       "France": 1
     },
     "by_group": {
-      "2027 Dataleaks": 34,
+      "2027 Dataleaks": 33,
       "medusalocker": 14,
       "play": 5,
       "rhysida": 4,
@@ -3944,6 +3944,7 @@
       "Sub-Rosa": 2,
       "AiLock": 2,
       "EndZone": 2,
+      "Shiba": 1,
       "Handsome Boy Hacking Club": 1,
       "incransom": 1,
       "HYFLOCK": 1,
@@ -3962,12 +3963,12 @@
       "TakeOver": 1
     },
     "by_sector": {
-      "Professional Services": 22,
+      "Professional Services": 21,
       "Healthcare": 14,
       "Technology": 12,
       "Not Found": 12,
+      "Government & Defense": 10,
       "Financial Services": 10,
-      "Government & Defense": 9,
       "Retail & E-Commerce": 7,
       "Manufacturing": 4,
       "Education": 3,
