@@ -1,6 +1,30 @@
 {
-  "last_updated_utc": "2026-12-19T10:29:48.271985+00:00",
+  "last_updated_utc": "2026-12-19T15:43:28.199143+00:00",
   "victims": [
+    {
+      "victim": "Hilcorp Energy Company",
+      "group": "Falcon",
+      "country": "United States",
+      "sector": "Energy & Utilities",
+      "discovered": "2026-12-19T09:24:47.005951+00:00",
+      "attack_date": "2026-12-19T09:24:14.957885+00:00",
+      "website": "",
+      "description": "Energy",
+      "claim_url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "monitored": true
+    },
+    {
+      "victim": "Transocean Ltd",
+      "group": "Falcon",
+      "country": "Switzerland",
+      "sector": "Energy & Utilities",
+      "discovered": "2026-12-19T09:23:55.975138+00:00",
+      "attack_date": "2026-12-19T09:23:23.880553+00:00",
+      "website": "",
+      "description": "Energy - (NYSE: RIG)",
+      "claim_url": "http://i7loab6thvz4lb7jdr3qoeumbvilwhbgnwsctnlfmvsv7g5s3vsiw6yd.onion/companies",
+      "monitored": false
+    },
     {
       "victim": "Banlaw.com",
       "group": "EndZone",
@@ -1175,30 +1199,6 @@
       "website": "",
       "description": "quadient.com Revenue $1.1 Billion Quadient S.A. (Euronext Paris: QDT), the Bagneux automation group formerly Neopost, ended fiscal 2025 with revenue of €1,036m, EBITDA of €230m and a €68m net loss after a €124m Mail goodwill write-down. CEO Geoffrey Godet, since 2018, now runs Digital directly; Laur",
       "claim_url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4=",
-      "monitored": true
-    },
-    {
-      "victim": "R. S. & Associates, CPA-PSC",
-      "group": "anubis",
-      "country": "United States",
-      "sector": "Professional Services",
-      "discovered": "2026-12-16T19:39:47.867453+00:00",
-      "attack_date": "2026-12-16T19:39:09.873601+00:00",
-      "website": "",
-      "description": "Weak passwords, serious financial data.",
-      "claim_url": "http://anubisyfkh5rixydjpoo3jqucauajz2juybrbtuglcppjj2y3eg3y6ad.onion/r/M0CiHDXjASPVWm80G89Fo2UdA1jTuM3oqJrdky4rUml4rlf4uq9hXmwlexr4QO89WlNGLZD3t826IKg4sZHW1Tc3I1bHFm",
-      "monitored": true
-    },
-    {
-      "victim": "R. S. & Associates, CPA-PSC.",
-      "group": "anubis",
-      "country": "United States",
-      "sector": "Professional Services",
-      "discovered": "2026-12-16T19:38:51.355714+00:00",
-      "attack_date": "2026-12-16T19:38:14.950400+00:00",
-      "website": "",
-      "description": "Weak passwords, serious financial data.",
-      "claim_url": "http://om6q4a6cyipxvt7ioudxt24cw4oqu4yodmqzl25mqd2hgllymrgu4aqd.onion/r/r+ziktZ7bs5DEeZHTNKDHHh+YolRcGeNeWCC3G7Y7M7xqDG9KyEQ9OYrKOAlARZ4U1l3WEVa1Ddm+pgvwyOFk2Q05jQndr",
       "monitored": true
     }
   ],
@@ -3005,7 +3005,7 @@
     },
     {
       "name": "medusalocker",
-      "description": "Medusa is a DDoS bot written in .NET 2.0. In its current incarnation its C&C protocol is based on HTTP, while its predecessor made use of IRC.\n",
+      "description": "MedusaLocker is a ransomware family active since 2019. It is operated as a RaaS and mostly gets in through exposed RDP.<br><br>Note from Ransomware.live (December 19, 2026): MedusaLocker has posted 223 victims on its leak site in the last 7 days. Because of this unusually high volume, we keep collecting and recording the new victims, but we are not showing them on the site for now.",
       "locations": 5,
       "meta": ""
     },
@@ -3900,17 +3900,18 @@
   ],
   "stats": {
     "total_victims": 100,
-    "monitored_victims": 63,
+    "monitored_victims": 62,
     "unique_groups": 33,
     "unique_countries": 26,
     "by_country": {
-      "United States": 34,
+      "United States": 33,
       "Unknown": 21,
       "United Kingdom": 6,
       "Brazil": 5,
       "Australia": 4,
       "Philippines": 3,
       "Spain": 3,
+      "Switzerland": 2,
       "Canada": 2,
       "Italy": 2,
       "Israel": 2,
@@ -3919,7 +3920,6 @@
       "Belgium": 1,
       "Poland": 1,
       "Singapore": 1,
-      "Switzerland": 1,
       "New Zealand": 1,
       "Russia": 1,
       "CY": 1,
@@ -3941,11 +3941,11 @@
       "emperador": 4,
       "qilin": 4,
       "lockbit5": 3,
+      "Falcon": 2,
       "Handsome Boy Hacking Club": 2,
       "Sub-Rosa": 2,
       "AiLock": 2,
       "thegentlemen": 2,
-      "anubis": 2,
       "TheCabal": 1,
       "Tempest": 1,
       "Shiba": 1,
@@ -3967,7 +3967,7 @@
       "TakeOver": 1
     },
     "by_sector": {
-      "Professional Services": 23,
+      "Professional Services": 21,
       "Not Found": 12,
       "Financial Services": 11,
       "Government & Defense": 11,
@@ -3975,10 +3975,10 @@
       "Technology": 9,
       "Retail & E-Commerce": 8,
       "Manufacturing": 5,
+      "Energy & Utilities": 4,
       "Education": 2,
       "Agriculture and Food Production": 2,
       "Other": 2,
-      "Energy & Utilities": 2,
       "Hospitality": 1,
       "Transportation": 1
     }
