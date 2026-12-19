@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-19T15:43:26.902221+00:00",
+  "last_updated_utc": "2026-12-19T19:33:47.017672+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2706,175 +2706,130 @@
       "context": " use-after-free. The public record for  CVE-2026-89788  describes this lifetime issue. \n\n\n\n Th"
     },
     {
-      "value": "fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd38d71",
+      "value": "a37649842a47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e180cda",
       "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-JSCeal-loader-activity.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-19T15:43:24.215694+00:00",
-      "context": "NDICATORS:\n\nSHA-256 hashes of malicious JSCeal payloads:\n\n- fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd3"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "\n  Indicators   \r\n\r\n • http://192.227.210.190/dred, SHA-256 a37649842a47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e18"
     },
     {
-      "value": "80.240.26.214",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-JSCeal-loader-activity.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-19T15:43:24.215694+00:00",
-      "context": "d control IP addresses (directly observed in telemetry):\n\n- 80.240.26.214 (api.qorvex17.net, api.sunroom6collective.name"
-    },
-    {
-      "value": "68.164.17.31",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-JSCeal-loader-activity.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-19T15:43:24.215694+00:00",
-      "context": "40.26.214 (api.qorvex17.net, api.sunroom6collective.name)\n- 68.164.17.31 (api.mistrune4-6.net)\n\nCommand and control IP a"
-    },
-    {
-      "value": "80.240.26.142",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-JSCeal-loader-activity.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-19T15:43:24.215694+00:00",
-      "context": "P addresses (passive DNS for observed campaign domains):\n\n- 80.240.26.142 (api.wild0-fern.name)\n- 31.57.201.169 (api.29s"
-    },
-    {
-      "value": "96.62.217.74",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-19T15:43:24.776145+00:00",
-      "context": "e.exe connected over TCP/443 to C2 domain fltrecorscs.help (96.62.217.74).\n  -- 19:01:01 UTC: node.exe rewrote HostRunti"
-    },
-    {
-      "value": "96.62.217.75",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-19T15:43:24.776145+00:00",
-      "context": "lp/ms-conditions (payload unrecovered).\n  -- Dedicated host 96.62.217.75 (default cert CN=fitrecorscs.help) also hosts o"
-    },
-    {
-      "value": "a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e2152bd",
+      "value": "a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669f8f2",
       "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-19T15:43:25.333871+00:00",
-      "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "ddd8d9b63ecd42b \r\n• \"mdrfckr\" authorized_keys file, SHA-256 a8460f446be540410004b1a8db4083773fa46f7fe76fa84219c93daa1669"
     },
     {
-      "value": "4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab3418383",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-19T15:43:25.333871+00:00",
-      "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
+      "value": "10e92cfb8e3bd97b7386e1a5e6f7dfb3",
+      "type": "md5",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "47b8456a763c1b4878d08ea7ecee0ea861db2d7588f99f7e180cda, MD5 10e92cfb8e3bd97b7386e1a5e6f7dfb3 \r\n• IRC server 23.95.235.10"
     },
     {
-      "value": "a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e726fd1",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
-      "article_date": "2026-12-19T15:43:25.881979+00:00",
-      "context": "6 hash of observed initial JScript dropper (2026-12-08):\n\n- a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e72"
-    },
-    {
-      "value": "a356ef7c53182d9ef970488c0b599c195fdccb91f31ad16d0e24841e01f3c49c",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "1.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n- A356EF7C53182D9EF970488C0B599C195FDCCB91F31AD16D0E24841E01F3"
-    },
-    {
-      "value": "08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f85f0",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": " bip-39.top, bip-39.xyz)\n\nKit files, SHA-256 hashes (5):\n\n- 08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f"
-    },
-    {
-      "value": "369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8beb4e4",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "y E page on an own domain)\n\nKit files, SHA-256 hash (1):\n\n- 369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8be"
-    },
-    {
-      "value": "CVE-2026-3184",
-      "type": "cve",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": ".\n- Three pages (families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unr"
-    },
-    {
-      "value": "CVE-2026-5104",
-      "type": "cve",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unrelated to wallet "
-    },
-    {
-      "value": "109.107.177.85",
+      "value": "69.5.169.0",
       "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "ty update' and compromise-check pages (2 URLs):\n\n- http[://]109.107.177.85/ (bare IP; phrase form posts to /capture)\n- h"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "dresses. At 23:36:43 UTC on 12th of October, four hosts in  69.5.169.0/24  each asked for one of the four paths within t"
     },
     {
-      "value": "95.135.181.159",
+      "value": "45.138.12.0",
       "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "trezorstart.com\n\nNetwork, themed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109."
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": " address space of two large cloud providers, and the six in 45.138.12.0/24 were in neither. The lookup named the provide"
     },
     {
-      "value": "102.220.161.21",
+      "value": "109.160.32.0",
       "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "emed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109.107.177.85 (family F bare-IP"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": " 73 /24 networks, and five /24 networks sent 94.8% of them: 109.160.32.0/24 (3,017 attempts from 110 addresses), 77.239."
     },
     {
-      "value": "201.58.151.47",
+      "value": "77.239.124.0",
       "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "amily A)\n- 109.107.177.85 (family F bare-IP address page)\n- 201.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": " them: 109.160.32.0/24 (3,017 attempts from 110 addresses), 77.239.124.0/24 (936 from 46), 195.178.110.0/24 (212 from 1)"
     },
     {
-      "value": "94.26.90.233",
+      "value": "195.178.110.0",
       "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-19T15:43:26.400346+00:00",
-      "context": "g5DBxd9h6 (Tron)\n\nNetwork, related pages (1 IP address):\n\n- 94.26.90.233 (family E page on an own domain)\n\nKit files, SH"
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "ttempts from 110 addresses), 77.239.124.0/24 (936 from 46), 195.178.110.0/24 (212 from 1), 91.92.47.0/24 (120 from 6) an"
+    },
+    {
+      "value": "45.148.10.0",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "5.178.110.0/24 (212 from 1), 91.92.47.0/24 (120 from 6) and 45.148.10.0/24 (57 from 3). None of the 239 addresses was am"
+    },
+    {
+      "value": "91.92.47.0",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "he nine addresses I checked in the two busiest networks and 91.92.47.0/24, which together sent 89% of these attempts, wh"
+    },
+    {
+      "value": "23.95.235.108",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "180cda, MD5 10e92cfb8e3bd97b7386e1a5e6f7dfb3 \r\n• IRC server 23.95.235.108, port 6667 \r\n• 109.122.254.169, SSH client fin"
+    },
+    {
+      "value": "109.122.254.169",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "386e1a5e6f7dfb3 \r\n• IRC server 23.95.235.108, port 6667 \r\n• 109.122.254.169, SSH client fingerprint (HASSH) 92674389fa1e"
+    },
+    {
+      "value": "185.180.141.13",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": "k-exposure-of-external-assets/ \r\n[5] ISC IP information for 185.180.141.13 - https://isc.sans.edu/ipinfo/185.180.141.13 "
+    },
+    {
+      "value": "192.227.210.190",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "article_url": "https://isc.sans.edu/diary/rss/33596",
+      "article_date": "Thu, 17 Dec 2026 11:41:08 GMT",
+      "context": " \r\n[16] URLhaus host report - https://urlhaus.abuse.ch/host/192.227.210.190/ \r\n[17] ISC Web Application Logs - URL Histo"
     }
   ],
   "cisa_kev": [
@@ -3431,22 +3386,22 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 67,
-    "total": 272,
+    "total_extracted": 62,
+    "total": 267,
     "by_type": {
-      "ip": 232,
-      "sha256": 17,
-      "md5": 13,
-      "cve": 8,
+      "ip": 233,
+      "md5": 14,
+      "sha256": 12,
+      "cve": 6,
       "sha1": 2
     },
     "by_source": {
       "Emerging Threats": 100,
       "Binary Defense": 100,
-      "Unit 42 (GitHub)": 19,
       "Unit 42": 17,
       "Cisco Talos": 15,
       "Kaspersky Securelist": 15,
+      "SANS ISC": 14,
       "Feodo Tracker": 5,
       "Microsoft MSTIC": 1
     }
@@ -3458,9 +3413,8 @@
     "[c2tracker/Sliver C2]: HTTP Error 404: Not Found",
     "[c2tracker/Metasploit C2]: HTTP Error 404: Not Found",
     "[c2tracker/Brute Ratel C4]: HTTP Error 404: Not Found",
-    "[blog_article/SANS ISC]: The read operation timed out",
-    "[blog_article/SANS ISC]: The read operation timed out",
     "[blog_rss/Google TAG]: HTTP Error 404: Not Found",
-    "[blog_rss/FortiGuard]: HTTP Error 404: Not Found"
+    "[blog_rss/FortiGuard]: HTTP Error 404: Not Found",
+    "[unit42_github]: HTTP Error 403: rate limit exceeded"
   ]
 }
