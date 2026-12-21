@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-20T23:07:46.990604+00:00",
+  "last_updated_utc": "2026-12-21T04:15:41.707626+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -1480,6 +1480,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.57.17.86",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.57.17.87",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -1514,6 +1525,17 @@
     },
     {
       "value": "2.57.17.97",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.57.17.98",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2248,28 +2270,6 @@
         "blocked"
       ],
       "first_seen": ""
-    },
-    {
-      "value": "3.82.150.219",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "3.82.152.46",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
     }
   ],
   "extracted_iocs": [
@@ -2711,7 +2711,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-20T23:07:44.235556+00:00",
+      "article_date": "2026-12-21T04:15:38.519450+00:00",
       "context": "NDICATORS:\n\nSHA-256 hashes of malicious JSCeal payloads:\n\n- fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd3"
     },
     {
@@ -2720,7 +2720,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-20T23:07:44.235556+00:00",
+      "article_date": "2026-12-21T04:15:38.519450+00:00",
       "context": "d control IP addresses (directly observed in telemetry):\n\n- 80.240.26.214 (api.qorvex17.net, api.sunroom6collective.name"
     },
     {
@@ -2729,7 +2729,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-20T23:07:44.235556+00:00",
+      "article_date": "2026-12-21T04:15:38.519450+00:00",
       "context": "40.26.214 (api.qorvex17.net, api.sunroom6collective.name)\n- 68.164.17.31 (api.mistrune4-6.net)\n\nCommand and control IP a"
     },
     {
@@ -2738,7 +2738,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-20T23:07:44.235556+00:00",
+      "article_date": "2026-12-21T04:15:38.519450+00:00",
       "context": "P addresses (passive DNS for observed campaign domains):\n\n- 80.240.26.142 (api.wild0-fern.name)\n- 31.57.201.169 (api.29s"
     },
     {
@@ -2747,7 +2747,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-20T23:07:44.800803+00:00",
+      "article_date": "2026-12-21T04:15:39.175008+00:00",
       "context": "e.exe connected over TCP/443 to C2 domain fltrecorscs.help (96.62.217.74).\n  -- 19:01:01 UTC: node.exe rewrote HostRunti"
     },
     {
@@ -2756,7 +2756,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-20T23:07:44.800803+00:00",
+      "article_date": "2026-12-21T04:15:39.175008+00:00",
       "context": "lp/ms-conditions (payload unrecovered).\n  -- Dedicated host 96.62.217.75 (default cert CN=fitrecorscs.help) also hosts o"
     },
     {
@@ -2765,7 +2765,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-20T23:07:45.356621+00:00",
+      "article_date": "2026-12-21T04:15:39.812658+00:00",
       "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
     },
     {
@@ -2774,7 +2774,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-20T23:07:45.356621+00:00",
+      "article_date": "2026-12-21T04:15:39.812658+00:00",
       "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
     },
     {
@@ -2783,7 +2783,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
-      "article_date": "2026-12-20T23:07:45.918803+00:00",
+      "article_date": "2026-12-21T04:15:40.453758+00:00",
       "context": "6 hash of observed initial JScript dropper (2026-12-08):\n\n- a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e72"
     },
     {
@@ -2792,7 +2792,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "1.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n- A356EF7C53182D9EF970488C0B599C195FDCCB91F31AD16D0E24841E01F3"
     },
     {
@@ -2801,7 +2801,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": " bip-39.top, bip-39.xyz)\n\nKit files, SHA-256 hashes (5):\n\n- 08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "y E page on an own domain)\n\nKit files, SHA-256 hash (1):\n\n- 369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8be"
     },
     {
@@ -2819,7 +2819,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": ".\n- Three pages (families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unr"
     },
     {
@@ -2828,7 +2828,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unrelated to wallet "
     },
     {
@@ -2837,7 +2837,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "ty update' and compromise-check pages (2 URLs):\n\n- http[://]109.107.177.85/ (bare IP; phrase form posts to /capture)\n- h"
     },
     {
@@ -2846,7 +2846,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "trezorstart.com\n\nNetwork, themed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109."
     },
     {
@@ -2855,7 +2855,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "emed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109.107.177.85 (family F bare-IP"
     },
     {
@@ -2864,7 +2864,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "amily A)\n- 109.107.177.85 (family F bare-IP address page)\n- 201.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n"
     },
     {
@@ -2873,7 +2873,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-20T23:07:46.488112+00:00",
+      "article_date": "2026-12-21T04:15:41.205878+00:00",
       "context": "g5DBxd9h6 (Tron)\n\nNetwork, related pages (1 IP address):\n\n- 94.26.90.233 (family E page on an own domain)\n\nKit files, SH"
     }
   ],
@@ -3458,7 +3458,6 @@
     "[c2tracker/Sliver C2]: HTTP Error 404: Not Found",
     "[c2tracker/Metasploit C2]: HTTP Error 404: Not Found",
     "[c2tracker/Brute Ratel C4]: HTTP Error 404: Not Found",
-    "[blog_article/SANS ISC]: The read operation timed out",
     "[blog_rss/Google TAG]: HTTP Error 404: Not Found",
     "[blog_rss/FortiGuard]: HTTP Error 404: Not Found"
   ]

@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-20T23:07:48.339607+00:00",
+  "last_updated_utc": "2026-12-21T04:15:43.845190+00:00",
   "victims": [
+    {
+      "victim": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
+      "group": "rhysida",
+      "country": "United States",
+      "sector": "Education",
+      "discovered": "2026-12-20T21:55:06.947750+00:00",
+      "attack_date": "2026-12-20T21:54:24.632270+00:00",
+      "website": "",
+      "description": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The net",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=351",
+      "monitored": true
+    },
     {
       "victim": "QSR24h",
       "group": "Wallstreet",
@@ -1188,18 +1200,6 @@
       "description": "Deadline: 2026-12-20T02:00:06Z",
       "claim_url": "http://zyz6phauvraxghujxmecpwzlg34gtogybb4wzcmw6pvps5m2nzvsriid.onion/c/62",
       "monitored": false
-    },
-    {
-      "victim": "Zalutsky & Pinski, Ltd",
-      "group": "pear",
-      "country": "United States",
-      "sector": "Not Found",
-      "discovered": "2026-12-20T11:14:37.894827+00:00",
-      "attack_date": "2026-12-17T00:00:00+00:00",
-      "website": "",
-      "description": "Leading law firm with over 50 years of experience in bankruptcy law",
-      "claim_url": "http://peargxn3oki34c4savcbcfqofjjwjnnyrlrbszfv6ujlx36mhrh57did.onion/Companies/zapbillsnow",
-      "monitored": true
     }
   ],
   "groups": [
@@ -3901,7 +3901,7 @@
   "stats": {
     "total_victims": 100,
     "monitored_victims": 51,
-    "unique_groups": 40,
+    "unique_groups": 39,
     "unique_countries": 23,
     "by_country": {
       "United States": 27,
@@ -3930,7 +3930,7 @@
     },
     "by_group": {
       "medusalocker": 14,
-      "rhysida": 8,
+      "rhysida": 9,
       "ven0m": 6,
       "Barracuda": 4,
       "lockbit5": 4,
@@ -3967,19 +3967,18 @@
       "m3rx": 1,
       "Redwire": 1,
       "SilentRansomGroup": 1,
-      "Gorgona": 1,
-      "pear": 1
+      "Gorgona": 1
     },
     "by_sector": {
-      "Not Found": 14,
+      "Not Found": 13,
       "Professional Services": 13,
       "Technology": 11,
       "Financial Services": 10,
       "Government & Defense": 10,
       "Manufacturing": 8,
+      "Education": 6,
       "Other": 6,
       "Energy & Utilities": 5,
-      "Education": 5,
       "Healthcare": 5,
       "Hospitality": 4,
       "Retail & E-Commerce": 4,
