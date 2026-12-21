@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-21T04:15:41.707626+00:00",
+  "last_updated_utc": "2026-12-21T12:39:59.618227+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2580,123 +2580,6 @@
       "context": "  Hashes  \n \n  b1862e1f31e79fa2388da314f50146761e3a7b64  \n  95cac022787ff610c593d4cf5f903e49f3e4d1da  \n  284e8a0b6b8d5bd"
     },
     {
-      "value": "24299f5060a6236ff88ab2057f37ccae",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "d spying. \n One example is an infected model we found (MD5: 24299F5060A6236FF88AB2057F37CCAE, archive name:  star23-ball"
-    },
-    {
-      "value": "78aed7b0705ee345f927d96f0e2c6f81",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "d source may turn out to be infected, like the sample (MD5: 78AED7B0705EE345F927D96F0E2C6F81) which we’ll examine next. "
-    },
-    {
-      "value": "ae1b5a9a2ab8ee6cdd4c6f24f1f4105f",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "s that download it from external servers (for example, MD5: AE1B5A9A2AB8EE6CDD4C6F24F1F4105F). \n     Code from the sampl"
-    },
-    {
-      "value": "ed16139dace781005041578ae0d760ef",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "at to Windows systems. \n One example is a pickle file (MD5: ED16139DACE781005041578AE0D760EF) that can download a shell "
-    },
-    {
-      "value": "f874aa1036dfe0cf6d9968e11943b012",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": " of the attack from the network. \n The sample with MD5 hash F874AA1036DFE0CF6D9968E11943B012 downloads a malicious Pytho"
-    },
-    {
-      "value": "07b9e2b8be3bd690683ef0647c3b2034",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": " the payload download code  \n Another sample, with MD5 hash 07B9E2B8BE3BD690683EF0647C3B2034, runs Python code downloade"
-    },
-    {
-      "value": "024165b73797e5231a8802bb3cb96175",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": " \n     Bytecode for this sample  \n The sample with MD5 hash 024165B73797E5231A8802BB3CB96175 downloads an executable (.e"
-    },
-    {
-      "value": "46d511a60a1877e1a26684338cf6a3d1",
-      "type": "md5",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "  Code for this sample  \n Finally, the sample with MD5 hash 46D511A60A1877E1A26684338CF6A3D1 runs Python code downloaded"
-    },
-    {
-      "value": "136.243.156.120",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "the malicious string, we found that the script connects to  136.243.156.120:53252  and passes any commands it receives f"
-    },
-    {
-      "value": "125.34.198.147",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "r script  \n The shellcode downloads the payload from http://125.34.198.147/XYFf and executes it. \n In addition to sample"
-    },
-    {
-      "value": "136.243.156.104",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "  136.243.156.120:53252 \n 991B5A9910DD0897672F677135A9EE6E  136.243.156.104:24829 \n 129D8504B6C2DCACC2D58AD24183F28E  13"
-    },
-    {
-      "value": "114.116.227.194",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "xternal servers \n  AE1B5A9A2AB8EE6CDD4C6F24F1F4105F  http://114.116.227.194:10000/1.txt \n ACB196B12DA39568E5260B54AA9844"
-    },
-    {
-      "value": "155.94.155.111",
-      "type": "ip",
-      "source_name": "Kaspersky Securelist",
-      "article_title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
-      "article_url": "https://securelist.com/python-pickle-exploitation/122317/",
-      "article_date": "Wed, 16 Dec 2026 08:00:30 +0000",
-      "context": "/private/manager \n 23304394A31721B54DB7265C5C53E75F  http://155.94.155.111:81/private/manager \n C2B8A998030188C68CBD3DA2"
-    },
-    {
       "value": "CVE-2026-89788",
       "type": "cve",
       "source_name": "Microsoft MSTIC",
@@ -2706,12 +2589,39 @@
       "context": " use-after-free. The public record for  CVE-2026-89788  describes this lifetime issue. \n\n\n\n Th"
     },
     {
+      "value": "CVE-2025-55182",
+      "type": "cve",
+      "source_name": "SANS ISC",
+      "article_title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "article_url": "https://isc.sans.edu/diary/rss/33644",
+      "article_date": "Mon, 21 Dec 2026 12:07:47 GMT",
+      "context": "erences   \r\n\r\n \r\n\t React2Shell \r\n\t NVD, CVE-2025-55182: https://nvd.nist.gov/vuln/detail/CVE-2"
+    },
+    {
+      "value": "CVE-2018-14714",
+      "type": "cve",
+      "source_name": "SANS ISC",
+      "article_title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "article_url": "https://isc.sans.edu/diary/rss/33644",
+      "article_date": "Mon, 21 Dec 2026 12:07:47 GMT",
+      "context": "6727183/fulltext20210802-2.pdf \r\n\t NVD, CVE-2018-14714 (ASUS appGet.cgi hook injection): https"
+    },
+    {
+      "value": "91.92.40.12",
+      "type": "ip",
+      "source_name": "SANS ISC",
+      "article_title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
+      "article_url": "https://isc.sans.edu/diary/rss/33644",
+      "article_date": "Mon, 21 Dec 2026 12:07:47 GMT",
+      "context": "he full body revealed a reverse shell back to the same IP,  91.92.40.12 , on TCP 12323.  \r\nStep 2.1, the summary for  91"
+    },
+    {
       "value": "fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd38d71",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T04:15:38.519450+00:00",
+      "article_date": "2026-12-21T12:39:56.525176+00:00",
       "context": "NDICATORS:\n\nSHA-256 hashes of malicious JSCeal payloads:\n\n- fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd3"
     },
     {
@@ -2720,7 +2630,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T04:15:38.519450+00:00",
+      "article_date": "2026-12-21T12:39:56.525176+00:00",
       "context": "d control IP addresses (directly observed in telemetry):\n\n- 80.240.26.214 (api.qorvex17.net, api.sunroom6collective.name"
     },
     {
@@ -2729,7 +2639,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T04:15:38.519450+00:00",
+      "article_date": "2026-12-21T12:39:56.525176+00:00",
       "context": "40.26.214 (api.qorvex17.net, api.sunroom6collective.name)\n- 68.164.17.31 (api.mistrune4-6.net)\n\nCommand and control IP a"
     },
     {
@@ -2738,7 +2648,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T04:15:38.519450+00:00",
+      "article_date": "2026-12-21T12:39:56.525176+00:00",
       "context": "P addresses (passive DNS for observed campaign domains):\n\n- 80.240.26.142 (api.wild0-fern.name)\n- 31.57.201.169 (api.29s"
     },
     {
@@ -2747,7 +2657,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-21T04:15:39.175008+00:00",
+      "article_date": "2026-12-21T12:39:57.159454+00:00",
       "context": "e.exe connected over TCP/443 to C2 domain fltrecorscs.help (96.62.217.74).\n  -- 19:01:01 UTC: node.exe rewrote HostRunti"
     },
     {
@@ -2756,7 +2666,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-21T04:15:39.175008+00:00",
+      "article_date": "2026-12-21T12:39:57.159454+00:00",
       "context": "lp/ms-conditions (payload unrecovered).\n  -- Dedicated host 96.62.217.75 (default cert CN=fitrecorscs.help) also hosts o"
     },
     {
@@ -2765,7 +2675,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-21T04:15:39.812658+00:00",
+      "article_date": "2026-12-21T12:39:57.807756+00:00",
       "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
     },
     {
@@ -2774,7 +2684,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-21T04:15:39.812658+00:00",
+      "article_date": "2026-12-21T12:39:57.807756+00:00",
       "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
     },
     {
@@ -2783,7 +2693,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-JScript-dropper-leads-to-RMM-software.txt",
-      "article_date": "2026-12-21T04:15:40.453758+00:00",
+      "article_date": "2026-12-21T12:39:58.472679+00:00",
       "context": "6 hash of observed initial JScript dropper (2026-12-08):\n\n- a88d95f92ab0507ff9d83eb12ae8af0fc4d602ce150200d3849f52c55e72"
     },
     {
@@ -2792,7 +2702,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "1.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n- A356EF7C53182D9EF970488C0B599C195FDCCB91F31AD16D0E24841E01F3"
     },
     {
@@ -2801,7 +2711,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": " bip-39.top, bip-39.xyz)\n\nKit files, SHA-256 hashes (5):\n\n- 08b2e8bcf17591dca074c5f287fdd61b2e4230acb28cc552b81e95550d8f"
     },
     {
@@ -2810,7 +2720,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "y E page on an own domain)\n\nKit files, SHA-256 hash (1):\n\n- 369382323c1e6ce65fd016b51863bdd667edfa41c8ec8b21874a6b43b8be"
     },
     {
@@ -2819,7 +2729,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": ".\n- Three pages (families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unr"
     },
     {
@@ -2828,7 +2738,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "families A and D) cite CVE-2026-3184 or CVE-2026-5104. Both are real but unrelated to wallet "
     },
     {
@@ -2837,7 +2747,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "ty update' and compromise-check pages (2 URLs):\n\n- http[://]109.107.177.85/ (bare IP; phrase form posts to /capture)\n- h"
     },
     {
@@ -2846,7 +2756,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "trezorstart.com\n\nNetwork, themed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109."
     },
     {
@@ -2855,7 +2765,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "emed pages (4 IP addresses):\n\n- 95.135.181.159 (family C)\n- 102.220.161.21 (family A)\n- 109.107.177.85 (family F bare-IP"
     },
     {
@@ -2864,7 +2774,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "amily A)\n- 109.107.177.85 (family F bare-IP address page)\n- 201.58.151.47 (family F verify page)\n\nTLS certificate (1):\n\n"
     },
     {
@@ -2873,7 +2783,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-16-Wallet-Vulnerability-Fix-Themed-Phishing.txt",
-      "article_date": "2026-12-21T04:15:41.205878+00:00",
+      "article_date": "2026-12-21T12:39:59.116009+00:00",
       "context": "g5DBxd9h6 (Tron)\n\nNetwork, related pages (1 IP address):\n\n- 94.26.90.233 (family E page on an own domain)\n\nKit files, SH"
     }
   ],
@@ -3431,13 +3341,13 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 67,
-    "total": 272,
+    "total_extracted": 57,
+    "total": 262,
     "by_type": {
-      "ip": 232,
+      "ip": 228,
       "sha256": 17,
-      "md5": 13,
-      "cve": 8,
+      "cve": 10,
+      "md5": 5,
       "sha1": 2
     },
     "by_source": {
@@ -3446,8 +3356,9 @@
       "Unit 42 (GitHub)": 19,
       "Unit 42": 17,
       "Cisco Talos": 15,
-      "Kaspersky Securelist": 15,
       "Feodo Tracker": 5,
+      "SANS ISC": 3,
+      "Kaspersky Securelist": 2,
       "Microsoft MSTIC": 1
     }
   },
