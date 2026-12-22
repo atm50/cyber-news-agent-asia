@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-21T21:29:32.999282+00:00",
+  "last_updated_utc": "2026-12-22T03:03:01.118749+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -105,7 +105,7 @@
       "first_seen": ""
     },
     {
-      "value": "101.33.81.189",
+      "value": "101.33.81.242",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -248,17 +248,6 @@
       "first_seen": ""
     },
     {
-      "value": "101.79.167.183",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
       "value": "101.91.126.150",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -381,6 +370,17 @@
     },
     {
       "value": "102.23.122.235",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "102.244.149.213",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -908,6 +908,17 @@
       "first_seen": ""
     },
     {
+      "value": "103.182.223.198",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "103.182.235.156",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -1062,6 +1073,17 @@
       "first_seen": ""
     },
     {
+      "value": "103.199.18.15",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "103.200.25.198",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -1150,24 +1172,13 @@
       "first_seen": ""
     },
     {
-      "value": "103.214.74.137",
+      "value": "1.15.14.29",
       "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
       "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "103.224.243.145",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
+        "blocked"
       ],
       "first_seen": ""
     },
@@ -1283,6 +1294,17 @@
     },
     {
       "value": "2.26.64.183",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.27.12.86",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2173,6 +2195,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.181.179.70",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.184.187.248",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -2237,39 +2270,6 @@
         "blocked"
       ],
       "first_seen": ""
-    },
-    {
-      "value": "3.15.191.216",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "3.19.255.227",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "3.82.119.56",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
     }
   ],
   "extracted_iocs": [
@@ -2299,132 +2299,6 @@
       "article_url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/",
       "article_date": "Fri, 18 Dec 2026 15:00:21 +0000",
       "context": "s  HTTP client and routed traffic through proxy IP address  213.210.58.97  to register attacker-controlled Microsoft Aut"
-    },
-    {
-      "value": "c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e",
-      "type": "sha256",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "ract  \n \n \n \n   File Indicators \n   SHA-256 Hashes \n Hash:  c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a"
-    },
-    {
-      "value": "60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defdef11",
-      "type": "sha256",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": " extracted from MSI_121350.png \nFile size: 11.8 MB \n Hash:  60d54e63622e49921750f1720ed2e1ab52fe12e37412b5a4bf8e7d85defd"
-    },
-    {
-      "value": "80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d250f",
-      "type": "sha256",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": ": JPEG-embedded payload carrying Fiber.Program.dll \n Hash:  80d2672e2599732d3c0ae2a4cd0d1e3fe4d555a60273ce33feb99db3f34d"
-    },
-    {
-      "value": "b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565",
-      "type": "sha256",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "e name: darwin_arm64 \nFile description: Go implant \n Hash:  b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbc"
-    },
-    {
-      "value": "9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696",
-      "type": "sha256",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "le name: linux_arm64 \nFile description: Go implant \n Hash:  9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d"
-    },
-    {
-      "value": "91.108.240.156",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "twork Indicators \n \n \n \n  Indicator  \n  Description  \n \n \n  91.108.240.156  \n  C2 IP (at the time of the investigation) "
-    },
-    {
-      "value": "107.189.16.215",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "40.156  \n  C2 IP (at the time of the investigation)  \n \n \n  107.189.16.215  \n  C2 IP   \n \n \n  107.189.27.46  \n  C2 IP  \n"
-    },
-    {
-      "value": "107.189.27.46",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "he investigation)  \n \n \n  107.189.16.215  \n  C2 IP   \n \n \n  107.189.27.46  \n  C2 IP  \n \n \n  107.189.27.233  \n  C2 IP  \n "
-    },
-    {
-      "value": "107.189.27.233",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "9.16.215  \n  C2 IP   \n \n \n  107.189.27.46  \n  C2 IP  \n \n \n  107.189.27.233  \n  C2 IP  \n \n \n  178.16.54.222  \n  C2 IP  \n "
-    },
-    {
-      "value": "178.16.54.222",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "89.27.46  \n  C2 IP  \n \n \n  107.189.27.233  \n  C2 IP  \n \n \n  178.16.54.222  \n  C2 IP  \n \n \n  193.57.9.17  \n  C2 IP  \n \n \n"
-    },
-    {
-      "value": "193.57.9.17",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "89.27.233  \n  C2 IP  \n \n \n  178.16.54.222  \n  C2 IP  \n \n \n  193.57.9.17  \n  C2 IP  \n \n \n  193.57.9.155  \n  C2 IP  \n \n \n "
-    },
-    {
-      "value": "193.57.9.155",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "8.16.54.222  \n  C2 IP  \n \n \n  193.57.9.17  \n  C2 IP  \n \n \n  193.57.9.155  \n  C2 IP  \n \n \n  216.126.231.122  \n  C2 IP  \n "
-    },
-    {
-      "value": "216.126.231.122",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "93.57.9.17  \n  C2 IP  \n \n \n  193.57.9.155  \n  C2 IP  \n \n \n  216.126.231.122  \n  C2 IP  \n \n \n  158.173.51.187  \n  C2 IP  "
-    },
-    {
-      "value": "158.173.51.187",
-      "type": "ip",
-      "source_name": "Unit 42",
-      "article_title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "article_url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "article_date": "Tue, 15 Dec 2026 15:00:08 +0000",
-      "context": "7.9.155  \n  C2 IP  \n \n \n  216.126.231.122  \n  C2 IP  \n \n \n  158.173.51.187  \n  C2 IP  \n \n \n  vault88x.secure-efficient2."
     },
     {
       "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507",
@@ -2612,7 +2486,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "rivers (entry 1bab0fae-7908-4fae-9db7-73562c7d92cd, SHA-256 eee1fb0995f1916820e25d6b4ee03ed7276ab66894f9654d30e6c33e759a"
     },
     {
@@ -2621,7 +2495,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": " second AMD driver (77,240 bytes, built 2022-06-22, SHA-256 891007bc9f3b55ae168fa60ccbb831ccdb5dce4da4a591d000806d5a2c61"
     },
     {
@@ -2630,7 +2504,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": " do not block parent domain)\n\nPayloads (SHA-256 hashes):\n\n- 7952da743b84edaeb7e87ac57a8d0d01697f0ac660b86dd4f54fcdf57bf7"
     },
     {
@@ -2639,7 +2513,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "mmons-codec-ext-1.15.jar, Java WebSocket PTY remote shell\n- 4eb2a328bbcdcba9c34478b888b9e7b10e8313ca7bb816ed716b0ee33d23"
     },
     {
@@ -2648,7 +2522,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "hanged), signed, used in this intrusion (c:\\Nu0wg2fv.sys)\n- bdd32639b270383821fff606b4e5398f0ea09c0e5bd623b8a858693c4ac2"
     },
     {
@@ -2657,7 +2531,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "hanged), signed, same Authentihash, first seen 2026-11-18\n- e4b417e4e725954802104e3ebdd0893b57939c3514d90f24cf61b4e7de4e"
     },
     {
@@ -2666,7 +2540,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": " Authentihash, first seen 2026-10-26\n\nOther information:\n\n- 6d450227f24c6f9025655c21fe63623cbf8dae6a86a30ad212208de1530c"
     },
     {
@@ -2675,7 +2549,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": " the implant\n\nAdditional Related Samples\n\nSHA-256 Hashes\n\n- 06bffe7ae1021be0a1e20d3d3442eafcd5b2598eff5826adb6bdcaebb1d0"
     },
     {
@@ -2684,7 +2558,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "cidental.\n  --- The C2 subdomain resolved to Cloudflare IPs 104.21.85.167 and 172.67.207.168 (TTL 300; shared infrastruc"
     },
     {
@@ -2693,7 +2567,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "e C2 subdomain resolved to Cloudflare IPs 104.21.85.167 and 172.67.207.168 (TTL 300; shared infrastructure, not listed a"
     },
     {
@@ -2702,7 +2576,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "mpressed, RSA/AES-encrypted data. Holds three embedded IPs (23.133.2.1, 23.133.2.2, 23.133.2.3; HostUS AS7489) reference"
     },
     {
@@ -2711,7 +2585,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "A/AES-encrypted data. Holds three embedded IPs (23.133.2.1, 23.133.2.2, 23.133.2.3; HostUS AS7489) referenced by ~200 VT"
     },
     {
@@ -2720,7 +2594,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-21-Custom-Domino-Implant.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-21-Custom-Domino-Implant.txt",
-      "article_date": "2026-12-21T21:29:29.780100+00:00",
+      "article_date": "2026-12-22T03:02:58.108656+00:00",
       "context": "ted data. Holds three embedded IPs (23.133.2.1, 23.133.2.2, 23.133.2.3; HostUS AS7489) referenced by ~200 VT files (incl"
     },
     {
@@ -2729,7 +2603,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T21:29:31.073318+00:00",
+      "article_date": "2026-12-22T03:02:59.349770+00:00",
       "context": "NDICATORS:\n\nSHA-256 hashes of malicious JSCeal payloads:\n\n- fcee140138131a221b8364a336550808df8deed0cb4e82c9421b4111ecd3"
     },
     {
@@ -2738,7 +2612,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T21:29:31.073318+00:00",
+      "article_date": "2026-12-22T03:02:59.349770+00:00",
       "context": "d control IP addresses (directly observed in telemetry):\n\n- 80.240.26.214 (api.qorvex17.net, api.sunroom6collective.name"
     },
     {
@@ -2747,7 +2621,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T21:29:31.073318+00:00",
+      "article_date": "2026-12-22T03:02:59.349770+00:00",
       "context": "40.26.214 (api.qorvex17.net, api.sunroom6collective.name)\n- 68.164.17.31 (api.mistrune4-6.net)\n\nCommand and control IP a"
     },
     {
@@ -2756,7 +2630,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-JSCeal-loader-activity.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-JSCeal-loader-activity.txt",
-      "article_date": "2026-12-21T21:29:31.073318+00:00",
+      "article_date": "2026-12-22T03:02:59.349770+00:00",
       "context": "P addresses (passive DNS for observed campaign domains):\n\n- 80.240.26.142 (api.wild0-fern.name)\n- 31.57.201.169 (api.29s"
     },
     {
@@ -2765,7 +2639,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-21T21:29:31.848163+00:00",
+      "article_date": "2026-12-22T03:02:59.981773+00:00",
       "context": "e.exe connected over TCP/443 to C2 domain fltrecorscs.help (96.62.217.74).\n  -- 19:01:01 UTC: node.exe rewrote HostRunti"
     },
     {
@@ -2774,7 +2648,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-18-ClickFix-pushes-malicious-MSI-for-Node_js-backdoor.txt",
-      "article_date": "2026-12-21T21:29:31.848163+00:00",
+      "article_date": "2026-12-22T03:02:59.981773+00:00",
       "context": "lp/ms-conditions (payload unrecovered).\n  -- Dedicated host 96.62.217.75 (default cert CN=fitrecorscs.help) also hosts o"
     },
     {
@@ -2783,7 +2657,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-21T21:29:32.497159+00:00",
+      "article_date": "2026-12-22T03:03:00.617012+00:00",
       "context": "ount.\n\nINDICATORS:\n\nSHA-256 hashes of Wave 2/3 binaries:\n\n- a2061c349aab6cc6d48f11548ec78621772420d64959f06040634ff46e21"
     },
     {
@@ -2792,7 +2666,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-17-attack-on-exposed-MSSQL-server.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-17-attack-on-exposed-MSSQL-server.txt",
-      "article_date": "2026-12-21T21:29:32.497159+00:00",
+      "article_date": "2026-12-22T03:03:00.617012+00:00",
       "context": "0634ff46e2152bd (jvk2.exe - companion process terminator)\n- 4cb0f5f5d1187319da491c4f1efb6b835057c2dda416f033d87d233ab341"
     }
   ],
@@ -3350,11 +3224,11 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 58,
-    "total": 263,
+    "total_extracted": 44,
+    "total": 249,
     "by_type": {
-      "ip": 228,
-      "sha256": 21,
+      "ip": 219,
+      "sha256": 16,
       "cve": 7,
       "md5": 5,
       "sha1": 2
@@ -3363,9 +3237,9 @@
       "Emerging Threats": 100,
       "Binary Defense": 100,
       "Unit 42 (GitHub)": 21,
-      "Unit 42": 17,
       "Cisco Talos": 15,
       "Feodo Tracker": 5,
+      "Unit 42": 3,
       "SANS ISC": 3,
       "Kaspersky Securelist": 2
     }
