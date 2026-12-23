@@ -1,6 +1,30 @@
 {
-  "last_updated_utc": "2026-12-23T04:58:57.771258+00:00",
+  "last_updated_utc": "2026-12-23T12:06:18.394785+00:00",
   "victims": [
+    {
+      "victim": "MDFlow Systems",
+      "group": "Spirals",
+      "country": "",
+      "sector": "Technology",
+      "discovered": "2026-12-23T04:54:01.471558+00:00",
+      "attack_date": "2026-12-23T04:54:00.460304+00:00",
+      "website": "",
+      "description": "MDFlow systems empower healthcare providers, payers and care partners to work and communicate more efficiently and collaboratively.",
+      "claim_url": "https://www.ransomware.live/id/TURGbG93IFN5c3RlbXNAU3BpcmFscw==",
+      "monitored": false
+    },
+    {
+      "victim": "Bridgeway, Inc. Data Breach",
+      "group": "HYFLOCK",
+      "country": "United States",
+      "sector": "Financial Services",
+      "discovered": "2026-12-23T04:22:54.103761+00:00",
+      "attack_date": "2026-12-23T04:14:43+00:00",
+      "website": "",
+      "description": "Bridgeway, Inc. (Galesburg, IL) is a behavioral health, medical, and social services provider offering mental health, behavioral health, housing (FHA), and residential services in Illinois. Over 500 GB of data was obtained; below are the high-value files (Medical PHI + Core Financial Data) 1. **gbfs",
+      "claim_url": "http://yhgphvfgaecacgtlbn67u7yfhafe6evnj4gs4s2oyb3hzjnlhq45azqd.onion/blog/view/1797999283176812913_4DrmqGpu",
+      "monitored": true
+    },
     {
       "victim": "Little Otter Health",
       "group": "Redwire",
@@ -1175,30 +1199,6 @@
       "website": "",
       "description": "[AI generated] N/A\n\nI don't have reliable, verified information about a specific company called \"m5 Marketing Communications\" in my knowledge base. There may be multiple small or regional companies using similar names, and I don't want to provide fabricated or unreliable details about ownership, ope",
       "claim_url": "http://blogvl7tjyjvsfthobttze52w36wwiz34hrfcmorgvdzb6hikucb7aqd.onion/news.php?id=1",
-      "monitored": false
-    },
-    {
-      "victim": "Running Creek Casino",
-      "group": "rhysida",
-      "country": "",
-      "sector": "Hospitality",
-      "discovered": "2026-12-21T09:44:45.851961+00:00",
-      "attack_date": "2026-12-21T09:44:16.469558+00:00",
-      "website": "",
-      "description": "Running Creek Casino 249,507 files, 1.20 TB33,502 scanned identity documents of players: California driver licences, state and tribalID cards, passports. Each scan shows the face, full name, address, date of birth, documentnumber and expiry date.7,419 IRS Form W-2G jackpot forms (winnings of $1,200 ",
-      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=343",
-      "monitored": false
-    },
-    {
-      "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
-      "group": "spacebears",
-      "country": "Netherlands",
-      "sector": "Transportation",
-      "discovered": "2026-12-21T08:45:37.113242+00:00",
-      "attack_date": "2026-12-21T07:45:13.447840+00:00",
-      "website": "",
-      "description": "Boskalis is a Dutch global leader in dredging and marine services, headquartered in Papendrecht. Founded in 1910, it employs ~11,000 people and operates a fleet of ~400 vessels in 70 countries. Activities: dredging and port construction, land reclamation and coastal protection, offshore energy (wind",
-      "claim_url": "http://5butbkrljkaorg5maepuca25oma7eiwo6a2rlhvkblb4v6mf3ki2ovid.onion/companies/97/royal-boskalis-bv-origin-sdj-design-engineering-limited",
       "monitored": false
     }
   ],
@@ -3912,11 +3912,11 @@
   ],
   "stats": {
     "total_victims": 100,
-    "monitored_victims": 70,
-    "unique_groups": 21,
-    "unique_countries": 27,
+    "monitored_victims": 71,
+    "unique_groups": 22,
+    "unique_countries": 26,
     "by_country": {
-      "United States": 42,
+      "United States": 43,
       "Unknown": 9,
       "Germany": 8,
       "Australia": 5,
@@ -3941,28 +3941,28 @@
       "LK": 1,
       "EC": 1,
       "Belgium": 1,
-      "CR": 1,
-      "Netherlands": 1
+      "CR": 1
     },
     "by_group": {
       "2027 Dataleaks": 29,
       "Redwire": 15,
       "safepay": 9,
       "Global Secret Group": 6,
-      "spacebears": 6,
+      "spacebears": 5,
       "Dark Project": 5,
       "BrainCipher": 4,
       "Aoqin": 4,
       "play": 3,
       "incransom": 3,
-      "rhysida": 3,
+      "Spirals": 2,
       "Whitearmor": 2,
+      "rhysida": 2,
       "Vortex": 2,
       "moneymessage": 2,
+      "HYFLOCK": 1,
       "netrunner": 1,
       "morpheus": 1,
       "RunSomeWares": 1,
-      "Spirals": 1,
       "OBSOFT": 1,
       "Eclipse": 1,
       "interlock": 1
@@ -3971,16 +3971,16 @@
       "Healthcare": 21,
       "Professional Services": 18,
       "Manufacturing": 12,
-      "Technology": 9,
+      "Technology": 10,
       "Other": 7,
       "Not Found": 7,
-      "Transportation": 6,
-      "Financial Services": 5,
+      "Financial Services": 6,
+      "Transportation": 5,
       "Energy & Utilities": 4,
       "Agriculture and Food Production": 3,
-      "Hospitality": 3,
       "Retail & E-Commerce": 2,
       "Education": 2,
+      "Hospitality": 2,
       "Government & Defense": 1
     }
   },
