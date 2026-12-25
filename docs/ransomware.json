@@ -1,6 +1,30 @@
 {
-  "last_updated_utc": "2026-12-25T04:56:55.100938+00:00",
+  "last_updated_utc": "2026-12-25T11:59:08.328605+00:00",
   "victims": [
+    {
+      "victim": "Instacart",
+      "group": "emperador",
+      "country": "United States",
+      "sector": "Retail & E-Commerce",
+      "discovered": "2026-12-25T07:22:10.174301+00:00",
+      "attack_date": "2026-12-25T06:56:00+00:00",
+      "website": "",
+      "description": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada.\n\nWe hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog dat",
+      "claim_url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/instacart/",
+      "monitored": true
+    },
+    {
+      "victim": "CSX Group",
+      "group": "Whitearmor",
+      "country": "United States",
+      "sector": "Transportation",
+      "discovered": "2026-12-25T04:29:26.445410+00:00",
+      "attack_date": "2026-12-25T01:34:00+00:00",
+      "website": "",
+      "description": "CSX Corporation is one of North America's largest Class I railroads, running\nsome 20,000 route miles across 23 states, the District of Columbia and two\nCanadian provinces, ...\n\nThe following data was compromised : \n\nRoughly about 180,154 rows containing employee, visitor, vendor, fleet and\npayroll r",
+      "claim_url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
+      "monitored": true
+    },
     {
       "victim": "AAR CORP",
       "group": "Falcon",
@@ -1176,30 +1200,6 @@
       "description": "Founded in 1976 and headquartered in Atlanta, Georgia, United States, the organization operates through a global network of national organizations, …",
       "claim_url": "http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/blog/post/habitatorg/",
       "monitored": true
-    },
-    {
-      "victim": "grobotics.eu",
-      "group": "safepay",
-      "country": "GR",
-      "sector": "Manufacturing",
-      "discovered": "2026-12-22T20:08:14.293142+00:00",
-      "attack_date": "2026-12-22T19:08:34.919374+00:00",
-      "website": "",
-      "description": "Founded in 2018, the company is headquartered in Schimatari, Viotia, Greece, and operates as part of the broader Gizelis Group, …",
-      "claim_url": "http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/blog/post/groboticseu/",
-      "monitored": false
-    },
-    {
-      "victim": "comarcadelaranda.com",
-      "group": "safepay",
-      "country": "Spain",
-      "sector": "Agriculture and Food Production",
-      "discovered": "2026-12-22T20:08:47.255002+00:00",
-      "attack_date": "2026-12-22T19:05:55.509963+00:00",
-      "website": "",
-      "description": "Its administrative headquarters are located in Illueca. The organization operates as an intermediate level of local government between individual municipalities …",
-      "claim_url": "http://safepaypfxntwixwjrlcscft433ggemlhgkkdupi2ynhtcmvdgubmoyd.onion/blog/post/comarcadelarandacom/",
-      "monitored": false
     }
   ],
   "groups": [
@@ -3930,17 +3930,17 @@
   ],
   "stats": {
     "total_victims": 100,
-    "monitored_victims": 64,
-    "unique_groups": 30,
-    "unique_countries": 21,
+    "monitored_victims": 66,
+    "unique_groups": 31,
+    "unique_countries": 20,
     "by_country": {
-      "United States": 38,
+      "United States": 40,
       "Unknown": 22,
       "Canada": 6,
       "Germany": 5,
       "Netherlands": 4,
-      "Spain": 4,
       "France": 3,
+      "Spain": 3,
       "Indonesia": 2,
       "United Kingdom": 2,
       "China": 2,
@@ -3953,26 +3953,26 @@
       "Switzerland": 1,
       "Australia": 1,
       "Singapore": 1,
-      "CO": 1,
-      "GR": 1
+      "CO": 1
     },
     "by_group": {
       "Redwire": 16,
       "everest": 16,
-      "safepay": 7,
       "qilin": 6,
       "Vexy Ransomware": 5,
       "Eclipse": 5,
       "BrainCipher": 5,
+      "safepay": 5,
       "Falcon": 4,
       "Booba Project": 4,
       "play": 4,
+      "Whitearmor": 3,
       "interlock": 3,
       "rhysida": 3,
-      "Whitearmor": 2,
       "N0n": 2,
       "Global Secret Group": 2,
       "aurora": 2,
+      "emperador": 1,
       "SilentRansomGroup": 1,
       "incransom": 1,
       "lockbit5": 1,
@@ -3991,16 +3991,16 @@
     "by_sector": {
       "Professional Services": 19,
       "Healthcare": 15,
-      "Manufacturing": 13,
+      "Manufacturing": 12,
       "Financial Services": 11,
       "Not Found": 9,
+      "Transportation": 6,
       "Other": 6,
       "Technology": 6,
-      "Transportation": 5,
-      "Retail & E-Commerce": 4,
+      "Retail & E-Commerce": 5,
       "Government & Defense": 3,
       "Education": 3,
-      "Agriculture and Food Production": 3,
+      "Agriculture and Food Production": 2,
       "Energy & Utilities": 2,
       "Hospitality": 1
     }
