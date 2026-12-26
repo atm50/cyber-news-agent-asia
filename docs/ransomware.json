@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T23:20:45.073567+00:00",
+  "last_updated_utc": "2026-12-26T04:48:59.272514+00:00",
   "victims": [
     {
       "victim": "Krypton Chemists",
@@ -108,6 +108,18 @@
       "description": "CSX Corporation is one of North America's largest Class I railroads, running\nsome 20,000 route miles across 23 states, the District of Columbia and two\nCanadian provinces, ...\n\nThe following data was compromised : \n\nRoughly about 180,154 rows containing employee, visitor, vendor, fleet and\npayroll r",
       "claim_url": "http://whitearz6uvtfdefgsc4r3mzmyswtte65k5umcmv6cu6zhi4l5k4irad.onion",
       "monitored": true
+    },
+    {
+      "victim": "ESMT (https://www.esmt.com.tw/en)",
+      "group": "qilin",
+      "country": "Taiwan",
+      "sector": "Education",
+      "discovered": "2026-12-25T21:08:02.943816+00:00",
+      "attack_date": "2026-12-25T00:00:00+00:00",
+      "website": "",
+      "description": "N/A",
+      "claim_url": "http://ijzn3sicrcy7guixkzjkib4ukbiilwc3xhnmby4mcbccnsd7j2rekvqd.onion/site/blog?uuid=2e202879-635d-43c7-9d92-dcb1cadb49ed",
+      "monitored": false
     },
     {
       "victim": "PSALM Corporation",
@@ -1188,18 +1200,6 @@
       "description": "miriam.com.br Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Rob",
       "claim_url": "https://www.ransomware.live/id/TWlyaWFtIE1pbmFzIE1lcmNlZGVzIEJlbnpAdGhlZ2VudGxlbWVu",
       "monitored": true
-    },
-    {
-      "victim": "Sunay Yildirim",
-      "group": "thegentlemen",
-      "country": "Turkey",
-      "sector": "Financial Services",
-      "discovered": "2026-12-25T14:04:23.517402+00:00",
-      "attack_date": "2026-12-22T22:27:22+00:00",
-      "website": "",
-      "description": "sunayyildirim.com.tr Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company-owned office in Nurol Park, Bağcılar, Istanbul since 2018. TOBB registry T08519-EATC dates from 4 M",
-      "claim_url": "https://www.ransomware.live/id/U3VuYXkgWWlsZGlyaW1AdGhlZ2VudGxlbWVu",
-      "monitored": false
     }
   ],
   "groups": [
@@ -3932,13 +3932,13 @@
     "total_victims": 100,
     "monitored_victims": 64,
     "unique_groups": 33,
-    "unique_countries": 24,
+    "unique_countries": 23,
     "by_country": {
       "United States": 36,
       "Unknown": 23,
       "Germany": 7,
       "Canada": 5,
-      "Taiwan": 3,
+      "Taiwan": 4,
       "United Kingdom": 3,
       "Netherlands": 3,
       "Australia": 2,
@@ -3956,13 +3956,12 @@
       "JO": 1,
       "Switzerland": 1,
       "Singapore": 1,
-      "Brazil": 1,
-      "Turkey": 1
+      "Brazil": 1
     },
     "by_group": {
       "everest": 16,
-      "thegentlemen": 13,
-      "qilin": 11,
+      "qilin": 12,
+      "thegentlemen": 12,
       "rhysida": 6,
       "Eclipse": 5,
       "incransom": 4,
@@ -3998,14 +3997,14 @@
       "Professional Services": 18,
       "Healthcare": 16,
       "Manufacturing": 14,
-      "Financial Services": 11,
+      "Financial Services": 10,
       "Not Found": 9,
       "Other": 6,
       "Retail & E-Commerce": 5,
       "Technology": 5,
       "Transportation": 4,
+      "Education": 4,
       "Government & Defense": 4,
-      "Education": 3,
       "Hospitality": 2,
       "Agriculture and Food Production": 2,
       "Energy & Utilities": 1
