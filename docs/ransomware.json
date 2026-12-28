@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-27T20:25:52.126720+00:00",
+  "last_updated_utc": "2026-12-28T00:39:49.918744+00:00",
   "victims": [
+    {
+      "victim": "All K Dental Group of Menifee",
+      "group": "bravox",
+      "country": "United States",
+      "sector": "Healthcare",
+      "discovered": "2026-12-27T18:45:00.817977+00:00",
+      "attack_date": "2026-12-27T18:44:46.056190+00:00",
+      "website": "",
+      "description": "Dentistry, Orthodontics and Preventive Dental Care Services.",
+      "claim_url": "http://bravoxxwcfz5qk43ychgveprpd5mw5hvxfs4a2uz2okx7mumiht4fzyd.onion/blog/1acf9cd7-91ef-4f6c-b519-b15ba3141a2d",
+      "monitored": true
+    },
     {
       "victim": "Bedford Swan Hotel and Thermal Spa",
       "group": "rhysida",
@@ -1188,18 +1200,6 @@
       "description": "Indonesian private internet service provider and IT infrastructure company offering connectivity, fiber, data center, cybersecurity, and hosting services",
       "claim_url": "https://www.ransomware.live/id/VFVTIE5ldHdvcmtAVmV4eSBSYW5zb213YXJl",
       "monitored": true
-    },
-    {
-      "victim": "Event USA",
-      "group": "incransom",
-      "country": "United States",
-      "sector": "Hospitality",
-      "discovered": "2026-12-24T15:09:50.246565+00:00",
-      "attack_date": "2026-12-24T13:00:00+00:00",
-      "website": "",
-      "description": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\r\n\r\nOne thing to keep in mind, though: custo",
-      "claim_url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ==",
-      "monitored": true
     }
   ],
   "groups": [
@@ -1973,6 +1973,12 @@
     },
     {
       "name": "Warden",
+      "description": "",
+      "locations": 1,
+      "meta": ""
+    },
+    {
+      "name": "Wasp",
       "description": "",
       "locations": 1,
       "meta": ""
@@ -3973,7 +3979,7 @@
   "stats": {
     "total_victims": 100,
     "monitored_victims": 72,
-    "unique_groups": 32,
+    "unique_groups": 33,
     "unique_countries": 30,
     "by_country": {
       "United States": 40,
@@ -4015,11 +4021,11 @@
       "lockbit5": 7,
       "Redwire": 6,
       "Team13": 4,
-      "incransom": 4,
       "Booba Project": 4,
       "EXFS": 3,
       "payload": 3,
       "Whitearmor": 3,
+      "incransom": 3,
       "emperador": 2,
       "anubis": 2,
       "takahashi": 2,
@@ -4027,6 +4033,7 @@
       "Falcon": 2,
       "interlock": 2,
       "Vexy Ransomware": 2,
+      "bravox": 1,
       "m3rx": 1,
       "everstake": 1,
       "Ammit": 1,
@@ -4042,14 +4049,14 @@
       "SilentRansomGroup": 1
     },
     "by_sector": {
-      "Healthcare": 20,
+      "Healthcare": 21,
       "Manufacturing": 19,
       "Professional Services": 11,
       "Education": 10,
       "Technology": 9,
       "Retail & E-Commerce": 6,
-      "Hospitality": 5,
       "Financial Services": 5,
+      "Hospitality": 4,
       "Transportation": 4,
       "Not Found": 4,
       "Energy & Utilities": 3,
