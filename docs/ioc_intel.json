@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T07:40:10.258570+00:00",
+  "last_updated_utc": "2026-12-30T15:49:22.587850+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2886,12 +2886,57 @@
       "context": "/www.onyphe.io/about.html \r\n[9] https://isc.sans.edu/api/ip/195.184.76.41?json \r\n[10] https://www.netify.ai/resources/ap"
     },
     {
+      "value": "b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a5332704",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "context": "s and loader modules (Read: SHA-256 hash - description):\n\n- b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a533"
+    },
+    {
+      "value": "7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb9148c21",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "context": " downstream payloads (Read: SHA-256 hash - description):\n\n- 7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb914"
+    },
+    {
+      "value": "202.170.75.118",
+      "type": "ip",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "context": "2fe81 - Decrypted .NET loader (Okiyx.exe)\n\nIP Addresses:\n\n- 202.170.75.118 (port 56001 TCP/TLS C2 contacted by decrypted"
+    },
+    {
+      "value": "202.170.75.108",
+      "type": "ip",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "context": "8 (port 56001 TCP/TLS C2 contacted by decrypted .NET RAT)\n- 202.170.75.108 (hosting server for rojotoolss.lol and heistg"
+    },
+    {
+      "value": "216.107.137.77",
+      "type": "ip",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
+      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "context": "08 (hosting server for rojotoolss.lol and heistgames.org)\n- 216.107.137.77 (port 56001 prior C2 contacted by pxbbzofiaRd"
+    },
+    {
       "value": "e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68244e",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-30T07:40:07.588922+00:00",
+      "article_date": "2026-12-30T15:49:20.290485+00:00",
       "context": "ow.\n\nINDICATORS:\n\nSHA-256 hashes of SynkLoader droppers:\n\n- e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68"
     },
     {
@@ -2900,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-30T07:40:07.588922+00:00",
+      "article_date": "2026-12-30T15:49:20.290485+00:00",
       "context": "cloud IP addresses or parent domains):\n\n- servpackage.com - 216.245.184.11\n- updateng.southcentralus.cloudapp.azure.com\n"
     },
     {
@@ -2909,7 +2954,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "e-1 HTA lures (Read: SHA-256 hash - role and file name):\n\n- a91391e3d642c590d07ad50818ef212fe30df5ac6769275baf415b39d219"
     },
     {
@@ -2918,7 +2963,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "re: arq-cvt-pdf-xls0351-v62100-1634.hta (SysCore v2.0.19)\n- 56ede3b8dc33aaa28a444bf45f52cdec7233f43a31f085dec8ab8a2336a9"
     },
     {
@@ -2927,7 +2972,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": " - HTA lure: unnamed HTA sample (SysCore v2.0.18-v2.0.19)\n- a06b15f8ec4a5c38c201347a29d36749b9dd97ca607f3b7727fa410016d0"
     },
     {
@@ -2936,7 +2981,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "staging files (Read: SHA-256 hash - role and file name):\n\n- a066c6dad3a1d679053b245984d5e1296e7e09d3be89aa9152f6b3dcd80e"
     },
     {
@@ -2945,7 +2990,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "ap installers (Read: SHA-256 hash - role and file name):\n\n- 96d5ab1bd49191a9b36fd1127af4eba0c287cd0e587781cbadbd3b4378c0"
     },
     {
@@ -2954,7 +2999,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "d OTA updater (Read: SHA-256 hash - role and file name):\n\n- e88e0a1c6aaf3bf6a32a159b1038417e26a41d737eb981ea6250467601dd"
     },
     {
@@ -2963,7 +3008,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "mand and control IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128"
     },
     {
@@ -2972,7 +3017,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": " IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128.178\n- 165.232.1"
     },
     {
@@ -2981,7 +3026,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "247.250\n- 152.42.128.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and comman"
     },
     {
@@ -2990,7 +3035,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T07:40:08.104357+00:00",
+      "article_date": "2026-12-30T15:49:20.935439+00:00",
       "context": "28.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and command and control URLs"
     },
     {
@@ -2999,62 +3044,8 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-28-Trojanized-gaming-console-emulators.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-28-Trojanized-gaming-console-emulators.txt",
-      "article_date": "2026-12-30T07:40:08.645508+00:00",
+      "article_date": "2026-12-30T15:49:21.513402+00:00",
       "context": "s.xyz\n- www.revictory.org.waterseas.xyz\n\nSHA-256 hashes:\n\n- 0aa11cb39ceab525d460298752bc30db72f9f1d9fbd8701cca70e90bd5ed"
-    },
-    {
-      "value": "aa2601dadeb10bd6bb8f8c4cf6b74ec00a7ee33f285ab6885bafb4ba058b3f16",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "hashes of observed reflective .NET loaders (2026-11-30):\n\n- aa2601dadeb10bd6bb8f8c4cf6b74ec00a7ee33f285ab6885bafb4ba058b"
-    },
-    {
-      "value": "5a43f3ce9d1f46d6d251c2ee4fe8597b99afa3981db1295688316ad22945db1a",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "fb4ba058b3f16 (Loader 1, loader.exe; fetches /we/wev.enc)\n- 5a43f3ce9d1f46d6d251c2ee4fe8597b99afa3981db1295688316ad22945"
-    },
-    {
-      "value": "48d9187b6ec3245482c7e96bc5b0b8802c04a11a92f9cb8791813621ed5b690f",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "gle-loader samples tied to 185.141.216.219 (2026-11-23):\n\n- 48d9187b6ec3245482c7e96bc5b0b8802c04a11a92f9cb8791813621ed5b"
-    },
-    {
-      "value": "185.141.216.219",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "m cradles.\n- In observed activity, a PowerShell script from 185.141.216.219 loaded two builds of a .NET loader.\n- Both l"
-    },
-    {
-      "value": "185.141.216.42",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "(irm offshoreboards.com).\n  -- Child powershell.exe fetched 185.141.216.42:80 and a PowerShell loader script from 185.14"
-    },
-    {
-      "value": "62.238.87.24",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-23-ClickFix-wave-uses-dual-loaders.txt",
-      "article_date": "2026-12-30T07:40:09.756291+00:00",
-      "context": "r C2.\n  -- Public single-loader analysis (2026-12-11) links 62.238.87.24:443 and TS_<8-hex> to a Vidar-class stealer.\n\n-"
     }
   ],
   "cisa_kev": [
@@ -3611,11 +3602,11 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 87,
-    "total": 292,
+    "total_extracted": 86,
+    "total": 291,
     "by_type": {
       "ip": 243,
-      "sha256": 30,
+      "sha256": 29,
       "cve": 14,
       "md5": 5
     },
@@ -3624,7 +3615,7 @@
       "Binary Defense": 100,
       "Microsoft MSTIC": 25,
       "Unit 42": 22,
-      "Unit 42 (GitHub)": 19,
+      "Unit 42 (GitHub)": 18,
       "Cisco Talos": 15,
       "Feodo Tracker": 5,
       "SANS ISC": 5,
