@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-30T15:49:22.587850+00:00",
+  "last_updated_utc": "2026-12-30T21:51:18.553281+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -754,17 +754,6 @@
       "first_seen": ""
     },
     {
-      "value": "103.170.22.249",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
       "value": "103.170.22.251",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -1162,6 +1151,17 @@
     },
     {
       "value": "103.224.243.145",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "103.236.108.213",
       "type": "ip",
       "threat": "Compromised/Malicious",
       "source": "Emerging Threats",
@@ -2445,33 +2445,6 @@
       "context": "CL-CRI-1313 Activity \n  51.146.240.110  \n 62.171.140.208  \n 192.142.52.64  — Operator server hosting  crystal-diskinfo.n"
     },
     {
-      "value": "CVE-2026-11721",
-      "type": "cve",
-      "source_name": "Unit 42",
-      "article_title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "article_url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "article_date": "Tue, 22 Dec 2026 23:00:48 +0000",
-      "context": "The advisories list the following: \n \n  CVE-2026-11721  for BIND \n  CVE-2026-44690  for Unboun"
-    },
-    {
-      "value": "CVE-2026-44690",
-      "type": "cve",
-      "source_name": "Unit 42",
-      "article_title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "article_url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "article_date": "Tue, 22 Dec 2026 23:00:48 +0000",
-      "context": "owing: \n \n  CVE-2026-11721  for BIND \n  CVE-2026-44690  for Unbound \n  CVE-2026-52688  for Pow"
-    },
-    {
-      "value": "CVE-2026-52688",
-      "type": "cve",
-      "source_name": "Unit 42",
-      "article_title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-      "article_url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
-      "article_date": "Tue, 22 Dec 2026 23:00:48 +0000",
-      "context": " BIND \n  CVE-2026-44690  for Unbound \n  CVE-2026-52688  for PowerDNS Recursor \n The Knot Resol"
-    },
-    {
       "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507",
       "type": "sha256",
       "source_name": "Cisco Talos",
@@ -2619,10 +2592,10 @@
       "value": "CVE-2026-143945",
       "type": "cve",
       "source_name": "Microsoft MSTIC",
-      "article_title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-      "article_date": "Wed, 23 Dec 2026 22:22:29 +0000",
-      "context": "\t\t\t  \t\t\t\t\t \n\t\t\t\t\t\t\t \n\n\t\t\t\n\t\t\t\t\t\t\t \n\t\t\t\t\tCVE-2026-143945 lets unauthenticated attackers crash No"
+      "article_title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+      "article_date": "Wed, 30 Dec 2026 21:00:00 +0000",
+      "context": "ember 17, the Node.js project disclosed CVE-2026-143945, which affects how Node.js 26 parses JS"
     },
     {
       "value": "43.162.217.241",
@@ -2886,12 +2859,30 @@
       "context": "/www.onyphe.io/about.html \r\n[9] https://isc.sans.edu/api/ip/195.184.76.41?json \r\n[10] https://www.netify.ai/resources/ap"
     },
     {
+      "value": "dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acba3f5",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
+      "article_date": "2026-12-30T21:51:15.582482+00:00",
+      "context": "al in the 44 versions that use it:\n\n- pyproject.toml sha256 dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acb"
+    },
+    {
+      "value": "0e9c96a998ee122f80abc98e14280a7f2496cfac6f6b4d6e6cf806eeba569310",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
+      "article_date": "2026-12-30T21:51:15.582482+00:00",
+      "context": "h).\n\nsdist SHA-256 hashes (71 versions):\n\n- fixall211 1.0.0 0e9c96a998ee122f80abc98e14280a7f2496cfac6f6b4d6e6cf806eeba56"
+    },
+    {
       "value": "b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a5332704",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "article_date": "2026-12-30T21:51:16.223221+00:00",
       "context": "s and loader modules (Read: SHA-256 hash - description):\n\n- b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a533"
     },
     {
@@ -2900,7 +2891,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "article_date": "2026-12-30T21:51:16.223221+00:00",
       "context": " downstream payloads (Read: SHA-256 hash - description):\n\n- 7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb914"
     },
     {
@@ -2909,7 +2900,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "article_date": "2026-12-30T21:51:16.223221+00:00",
       "context": "2fe81 - Decrypted .NET loader (Okiyx.exe)\n\nIP Addresses:\n\n- 202.170.75.118 (port 56001 TCP/TLS C2 contacted by decrypted"
     },
     {
@@ -2918,7 +2909,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "article_date": "2026-12-30T21:51:16.223221+00:00",
       "context": "8 (port 56001 TCP/TLS C2 contacted by decrypted .NET RAT)\n- 202.170.75.108 (hosting server for rojotoolss.lol and heistg"
     },
     {
@@ -2927,7 +2918,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-30T15:49:19.705648+00:00",
+      "article_date": "2026-12-30T21:51:16.223221+00:00",
       "context": "08 (hosting server for rojotoolss.lol and heistgames.org)\n- 216.107.137.77 (port 56001 prior C2 contacted by pxbbzofiaRd"
     },
     {
@@ -2936,7 +2927,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-30T15:49:20.290485+00:00",
+      "article_date": "2026-12-30T21:51:16.821808+00:00",
       "context": "ow.\n\nINDICATORS:\n\nSHA-256 hashes of SynkLoader droppers:\n\n- e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68"
     },
     {
@@ -2945,7 +2936,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-30T15:49:20.290485+00:00",
+      "article_date": "2026-12-30T21:51:16.821808+00:00",
       "context": "cloud IP addresses or parent domains):\n\n- servpackage.com - 216.245.184.11\n- updateng.southcentralus.cloudapp.azure.com\n"
     },
     {
@@ -2954,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "e-1 HTA lures (Read: SHA-256 hash - role and file name):\n\n- a91391e3d642c590d07ad50818ef212fe30df5ac6769275baf415b39d219"
     },
     {
@@ -2963,7 +2954,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "re: arq-cvt-pdf-xls0351-v62100-1634.hta (SysCore v2.0.19)\n- 56ede3b8dc33aaa28a444bf45f52cdec7233f43a31f085dec8ab8a2336a9"
     },
     {
@@ -2972,7 +2963,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": " - HTA lure: unnamed HTA sample (SysCore v2.0.18-v2.0.19)\n- a06b15f8ec4a5c38c201347a29d36749b9dd97ca607f3b7727fa410016d0"
     },
     {
@@ -2981,7 +2972,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "staging files (Read: SHA-256 hash - role and file name):\n\n- a066c6dad3a1d679053b245984d5e1296e7e09d3be89aa9152f6b3dcd80e"
     },
     {
@@ -2990,7 +2981,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "ap installers (Read: SHA-256 hash - role and file name):\n\n- 96d5ab1bd49191a9b36fd1127af4eba0c287cd0e587781cbadbd3b4378c0"
     },
     {
@@ -2999,7 +2990,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "d OTA updater (Read: SHA-256 hash - role and file name):\n\n- e88e0a1c6aaf3bf6a32a159b1038417e26a41d737eb981ea6250467601dd"
     },
     {
@@ -3008,7 +2999,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "mand and control IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128"
     },
     {
@@ -3017,7 +3008,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": " IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128.178\n- 165.232.1"
     },
     {
@@ -3026,7 +3017,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "247.250\n- 152.42.128.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and comman"
     },
     {
@@ -3035,7 +3026,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-30T15:49:20.935439+00:00",
+      "article_date": "2026-12-30T21:51:17.444529+00:00",
       "context": "28.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and command and control URLs"
     },
     {
@@ -3044,11 +3035,99 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-28-Trojanized-gaming-console-emulators.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-28-Trojanized-gaming-console-emulators.txt",
-      "article_date": "2026-12-30T15:49:21.513402+00:00",
+      "article_date": "2026-12-30T21:51:18.051419+00:00",
       "context": "s.xyz\n- www.revictory.org.waterseas.xyz\n\nSHA-256 hashes:\n\n- 0aa11cb39ceab525d460298752bc30db72f9f1d9fbd8701cca70e90bd5ed"
     }
   ],
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "description": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "description": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "description": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "description": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "description": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "description": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-13",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
+    {
+      "cve_id": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "description": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+      "date_added": "2026-12-30",
+      "due_date": "2027-01-02",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-161211",
       "vendor": "Validator",
@@ -3510,112 +3589,24 @@
       "due_date": "2026-12-30",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2024-37152",
-      "vendor": "Argo Project",
-      "product": "Argo CD",
-      "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-      "description": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2023-45648",
-      "vendor": "Apache",
-      "product": "Tomcat",
-      "name": "Apache Tomcat Improper Input Validation Vulnerability",
-      "description": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2022-0342",
-      "vendor": "Zyxel",
-      "product": "Multiple Firewalls",
-      "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-      "description": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-142383",
-      "vendor": "Fortinet",
-      "product": "FortiWeb",
-      "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-      "description": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-131524",
-      "vendor": "Cisco",
-      "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-      "description": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-145705",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-      "description": "Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-19",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "description": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-      "date_added": "2026-12-15",
-      "due_date": "2026-12-18",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "description": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information.",
-      "date_added": "2026-12-15",
-      "due_date": "2026-12-18",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
     }
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 86,
-    "total": 291,
+    "total_extracted": 85,
+    "total": 290,
     "by_type": {
       "ip": 243,
-      "sha256": 29,
-      "cve": 14,
+      "sha256": 31,
+      "cve": 11,
       "md5": 5
     },
     "by_source": {
       "Emerging Threats": 100,
       "Binary Defense": 100,
       "Microsoft MSTIC": 25,
-      "Unit 42": 22,
-      "Unit 42 (GitHub)": 18,
+      "Unit 42 (GitHub)": 20,
+      "Unit 42": 19,
       "Cisco Talos": 15,
       "Feodo Tracker": 5,
       "SANS ISC": 5,

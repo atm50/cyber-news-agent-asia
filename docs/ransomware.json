@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-30T15:49:24.131747+00:00",
+  "last_updated_utc": "2026-12-30T21:51:20.332961+00:00",
   "victims": [
+    {
+      "victim": "Waller County Sheriff Office",
+      "group": "rhysida",
+      "country": "United States",
+      "sector": "Government & Defense",
+      "discovered": "2026-12-30T15:03:25.426975+00:00",
+      "attack_date": "2026-12-30T15:03:02.058530+00:00",
+      "website": "",
+      "description": "Waller County Sheriff Office 7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 c",
+      "claim_url": "http://rhysidafohrhyy2aszi7bm32tnjat5xri65fopcxkdfxhi4tidsg7cad.onion/archive.php?company=367",
+      "monitored": true
+    },
     {
       "victim": "MIBA College",
       "group": "Nothing",
@@ -1188,18 +1200,6 @@
       "description": "Deep Blue Energy Services Limited (DBESL) \nNigeria, Lagos\n\nThe company declares the following areas of activity: \n- Engineering services for the oil and gas industry. \n- Project management. \n- Equipment supply and procurement. \n- Selection and provision of technical personnel. \n- IT and data managem",
       "claim_url": "http://emprdr4p7iwlhpky33tswt3k2qdeljyjcdpoysabudmmrz4z32laexad.onion/post/dbesl/",
       "monitored": false
-    },
-    {
-      "victim": "aeonsemi.com",
-      "group": "m3rx",
-      "country": "United States",
-      "sector": "Technology",
-      "discovered": "2026-12-27T14:08:10.397244+00:00",
-      "attack_date": "2026-12-27T14:07:28.121005+00:00",
-      "website": "",
-      "description": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking ",
-      "claim_url": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#aeonsemi.com",
-      "monitored": true
     }
   ],
   "groups": [
@@ -1529,7 +1529,7 @@
     },
     {
       "name": "HYFLOCK",
-      "description": "Hyflock is a ransomware-as-a-service (RaaS) operation first advertised on 29 March 2026 on T1erOne, a Russian-language cybercrime forum. Affiliates keep 80% of each ransom by default, and only the core operator can release a decryptor. The group claims past work with LockBit and Qilin; this is not verified.\n\nAccording to Ransom-ISAC, the brand presents itself as Russian-speaking, but the evidence ",
+      "description": "Hyflock is a ransomware-as-a-service (RaaS) operation first advertised on 29 March 2026 on T1erOne, a Russian-language cybercrime forum. Affiliates keep 80% of each ransom by default, and only the core operator can release a decryptor. The group claims past work with LockBit and Qilin; this is not verified.",
       "locations": 1,
       "meta": ""
     },
@@ -4050,12 +4050,11 @@
       "Wasp": 7,
       "Booba Project": 6,
       "qilin": 6,
+      "rhysida": 5,
       "play": 5,
       "payload": 5,
-      "rhysida": 4,
       "Kodot": 3,
       "2027 Dataleaks": 2,
-      "m3rx": 2,
       "Dark Project": 2,
       "Falcon": 2,
       "emperador": 2,
@@ -4063,6 +4062,7 @@
       "Sub-Rosa": 1,
       "Exodus": 1,
       "lockbit5": 1,
+      "m3rx": 1,
       "OBSOFT": 1,
       "Shiba": 1,
       "Sanguis": 1,
@@ -4079,11 +4079,11 @@
       "Healthcare": 21,
       "Professional Services": 13,
       "Manufacturing": 11,
-      "Technology": 9,
+      "Technology": 8,
       "Other": 8,
       "Financial Services": 8,
+      "Government & Defense": 7,
       "Not Found": 7,
-      "Government & Defense": 6,
       "Retail & E-Commerce": 5,
       "Hospitality": 4,
       "Energy & Utilities": 4,
