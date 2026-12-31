@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T10:16:49.831364+00:00",
+  "last_updated_utc": "2026-12-31T18:27:11.229118+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -2274,6 +2274,69 @@
   ],
   "extracted_iocs": [
     {
+      "value": "5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d846898",
+      "type": "sha256",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": "fuscate endpoint string configurations.\n \n  SHA-256 hash:   5bfb25b8255b61e5ffdf6804451534bcfa9f1dfd225e6c8cdcefb5f50d84"
+    },
+    {
+      "value": "1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430ce505",
+      "type": "sha256",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": "ta over hard-coded Telegram bot tokens.\n \n  SHA-256 hash:   1505eda3da68e2ff9919b55a31018bd30a991236f041aee835f3bc4e430c"
+    },
+    {
+      "value": "CVE-2013-5948",
+      "type": "cve",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": " (DVR) edge vulnerabilities, including  CVE-2013-5948  (ASUS),  CVE-2020-8515  (DrayTek) and "
+    },
+    {
+      "value": "CVE-2020-8515",
+      "type": "cve",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": "ies, including  CVE-2013-5948  (ASUS),  CVE-2020-8515  (DrayTek) and  CVE-2021-41653 . \n  Hos"
+    },
+    {
+      "value": "CVE-2021-41653",
+      "type": "cve",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": " (ASUS),  CVE-2020-8515  (DrayTek) and  CVE-2021-41653 . \n  Host evasion and persistence:  It "
+    },
+    {
+      "value": "31.172.80.212",
+      "type": "ip",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": "rieved from Polygon contract storage  \n \n \n  IP Address  \n  31.172.80.212  \n  Resolved C2 IP address from contract stora"
+    },
+    {
+      "value": "176.46.158.52",
+      "type": "ip",
+      "source_name": "Unit 42",
+      "article_title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "article_url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "article_date": "Thu, 31 Dec 2026 15:00:31 +0000",
+      "context": " C2 IP address from contract storage  \n \n \n  IP Address  \n  176.46.158.52  \n  C2 IP address from contract write history "
+    },
+    {
       "value": "f0b332ed4ff4f4dde04cf7463b6aba23d8cd3198bd763a627c5c196c2d775760",
       "type": "sha256",
       "source_name": "Unit 42",
@@ -2814,57 +2877,12 @@
       "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     129.226.67.248  IP address  Listed in  Ivanti’s advisory    "
     },
     {
-      "value": "CVE-2025-53770",
-      "type": "cve",
-      "source_name": "SANS ISC",
-      "article_title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33658",
-      "article_date": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "context": "s DLLs set is X-Nuclei, with the value  CVE-2025-53770  in one payload and  CVE-2025-53771  in"
-    },
-    {
-      "value": "CVE-2025-53771",
-      "type": "cve",
-      "source_name": "SANS ISC",
-      "article_title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33658",
-      "article_date": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "context": "ue  CVE-2025-53770  in one payload and  CVE-2025-53771  in another \r\n\r\n That header is the str"
-    },
-    {
-      "value": "CVE-2017-9791",
-      "type": "cve",
-      "source_name": "SANS ISC",
-      "article_title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33658",
-      "article_date": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "context": "ther CVEs. \r\n\r\n • Apache Struts S2-048 (CVE-2017-9791). A POST with an OGNL expression that c"
-    },
-    {
-      "value": "CVE-2020-4429",
-      "type": "cve",
-      "source_name": "SANS ISC",
-      "article_title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33658",
-      "article_date": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "context": "ata Risk Manager's default SSH account (CVE-2020-4429). It logged in to my SSH honeypot as a3"
-    },
-    {
-      "value": "195.184.76.41",
-      "type": "ip",
-      "source_name": "SANS ISC",
-      "article_title": "Scan or Attack&#x3f; 51 ToolShell Requests Hit My Honeypot &#x5b;Guest Diary&#x5d;, (Tue, Dec 29th)",
-      "article_url": "https://isc.sans.edu/diary/rss/33658",
-      "article_date": "Tue, 29 Dec 2026 11:22:43 GMT",
-      "context": "/www.onyphe.io/about.html \r\n[9] https://isc.sans.edu/api/ip/195.184.76.41?json \r\n[10] https://www.netify.ai/resources/ap"
-    },
-    {
       "value": "dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acba3f5",
       "type": "sha256",
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
-      "article_date": "2026-12-31T10:16:46.848635+00:00",
+      "article_date": "2026-12-31T18:27:09.568042+00:00",
       "context": "al in the 44 versions that use it:\n\n- pyproject.toml sha256 dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acb"
     },
     {
@@ -2873,7 +2891,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
-      "article_date": "2026-12-31T10:16:46.848635+00:00",
+      "article_date": "2026-12-31T18:27:09.568042+00:00",
       "context": "h).\n\nsdist SHA-256 hashes (71 versions):\n\n- fixall211 1.0.0 0e9c96a998ee122f80abc98e14280a7f2496cfac6f6b4d6e6cf806eeba56"
     },
     {
@@ -2882,7 +2900,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T10:16:47.474158+00:00",
+      "article_date": "2026-12-31T18:27:10.139588+00:00",
       "context": "s and loader modules (Read: SHA-256 hash - description):\n\n- b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a533"
     },
     {
@@ -2891,7 +2909,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T10:16:47.474158+00:00",
+      "article_date": "2026-12-31T18:27:10.139588+00:00",
       "context": " downstream payloads (Read: SHA-256 hash - description):\n\n- 7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb914"
     },
     {
@@ -2900,7 +2918,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T10:16:47.474158+00:00",
+      "article_date": "2026-12-31T18:27:10.139588+00:00",
       "context": "2fe81 - Decrypted .NET loader (Okiyx.exe)\n\nIP Addresses:\n\n- 202.170.75.118 (port 56001 TCP/TLS C2 contacted by decrypted"
     },
     {
@@ -2909,7 +2927,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T10:16:47.474158+00:00",
+      "article_date": "2026-12-31T18:27:10.139588+00:00",
       "context": "8 (port 56001 TCP/TLS C2 contacted by decrypted .NET RAT)\n- 202.170.75.108 (hosting server for rojotoolss.lol and heistg"
     },
     {
@@ -2918,7 +2936,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T10:16:47.474158+00:00",
+      "article_date": "2026-12-31T18:27:10.139588+00:00",
       "context": "08 (hosting server for rojotoolss.lol and heistgames.org)\n- 216.107.137.77 (port 56001 prior C2 contacted by pxbbzofiaRd"
     },
     {
@@ -2927,7 +2945,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-31T10:16:48.061088+00:00",
+      "article_date": "2026-12-31T18:27:10.727442+00:00",
       "context": "ow.\n\nINDICATORS:\n\nSHA-256 hashes of SynkLoader droppers:\n\n- e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68"
     },
     {
@@ -2936,110 +2954,22 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-31T10:16:48.061088+00:00",
+      "article_date": "2026-12-31T18:27:10.727442+00:00",
       "context": "cloud IP addresses or parent domains):\n\n- servpackage.com - 216.245.184.11\n- updateng.southcentralus.cloudapp.azure.com\n"
-    },
-    {
-      "value": "a91391e3d642c590d07ad50818ef212fe30df5ac6769275baf415b39d219e202",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "e-1 HTA lures (Read: SHA-256 hash - role and file name):\n\n- a91391e3d642c590d07ad50818ef212fe30df5ac6769275baf415b39d219"
-    },
-    {
-      "value": "56ede3b8dc33aaa28a444bf45f52cdec7233f43a31f085dec8ab8a2336a95904",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "re: arq-cvt-pdf-xls0351-v62100-1634.hta (SysCore v2.0.19)\n- 56ede3b8dc33aaa28a444bf45f52cdec7233f43a31f085dec8ab8a2336a9"
-    },
-    {
-      "value": "a06b15f8ec4a5c38c201347a29d36749b9dd97ca607f3b7727fa410016d0158a",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": " - HTA lure: unnamed HTA sample (SysCore v2.0.18-v2.0.19)\n- a06b15f8ec4a5c38c201347a29d36749b9dd97ca607f3b7727fa410016d0"
-    },
-    {
-      "value": "a066c6dad3a1d679053b245984d5e1296e7e09d3be89aa9152f6b3dcd80e99d0",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "staging files (Read: SHA-256 hash - role and file name):\n\n- a066c6dad3a1d679053b245984d5e1296e7e09d3be89aa9152f6b3dcd80e"
-    },
-    {
-      "value": "96d5ab1bd49191a9b36fd1127af4eba0c287cd0e587781cbadbd3b4378c0418e",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "ap installers (Read: SHA-256 hash - role and file name):\n\n- 96d5ab1bd49191a9b36fd1127af4eba0c287cd0e587781cbadbd3b4378c0"
-    },
-    {
-      "value": "e88e0a1c6aaf3bf6a32a159b1038417e26a41d737eb981ea6250467601dd8415",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "d OTA updater (Read: SHA-256 hash - role and file name):\n\n- e88e0a1c6aaf3bf6a32a159b1038417e26a41d737eb981ea6250467601dd"
-    },
-    {
-      "value": "139.59.32.221",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "mand and control IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128"
-    },
-    {
-      "value": "142.93.132.27",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": " IPv4 addresses (ports 443, 9500, 9501):\n\n- 139.59.32.221\n- 142.93.132.27\n- 143.110.247.250\n- 152.42.128.178\n- 165.232.1"
-    },
-    {
-      "value": "168.144.127.212",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "247.250\n- 152.42.128.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and comman"
-    },
-    {
-      "value": "206.189.3.36",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-Document-Converter-HTA-Activity-Delivering-Custom-RMM-binaries.txt",
-      "article_date": "2026-12-31T10:16:48.701354+00:00",
-      "context": "28.178\n- 165.232.178.45\n- 167.71.70.111\n- 168.144.127.212\n- 206.189.3.36\n\nObserved delivery and command and control URLs"
-    },
-    {
-      "value": "0aa11cb39ceab525d460298752bc30db72f9f1d9fbd8701cca70e90bd5ed7243",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-28-Trojanized-gaming-console-emulators.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-28-Trojanized-gaming-console-emulators.txt",
-      "article_date": "2026-12-31T10:16:49.329573+00:00",
-      "context": "s.xyz\n- www.revictory.org.waterseas.xyz\n\nSHA-256 hashes:\n\n- 0aa11cb39ceab525d460298752bc30db72f9f1d9fbd8701cca70e90bd5ed"
     }
   ],
   "cisa_kev": [
+    {
+      "cve_id": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "description": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "date_added": "2026-12-31",
+      "due_date": "2027-01-03",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": "Unknown"
+    },
     {
       "cve_id": "CVE-2026-107105",
       "vendor": "Trellix",
@@ -3578,38 +3508,26 @@
       "due_date": "2026-12-19",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "known_ransomware": "Unknown"
-    },
-    {
-      "cve_id": "CVE-2024-25608",
-      "vendor": "Liferay",
-      "product": "Portal and DXP",
-      "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-      "description": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
-      "date_added": "2026-12-16",
-      "due_date": "2026-12-30",
-      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "known_ransomware": "Unknown"
     }
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 85,
-    "total": 290,
+    "total_extracted": 76,
+    "total": 281,
     "by_type": {
-      "ip": 243,
-      "sha256": 31,
-      "cve": 11,
+      "ip": 240,
+      "sha256": 26,
+      "cve": 10,
       "md5": 5
     },
     "by_source": {
       "Emerging Threats": 100,
       "Binary Defense": 100,
+      "Unit 42": 26,
       "Microsoft MSTIC": 25,
-      "Unit 42 (GitHub)": 20,
-      "Unit 42": 19,
       "Cisco Talos": 15,
+      "Unit 42 (GitHub)": 9,
       "Feodo Tracker": 5,
-      "SANS ISC": 5,
       "Kaspersky Securelist": 1
     }
   },

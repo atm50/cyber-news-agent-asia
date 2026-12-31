@@ -1,6 +1,42 @@
 {
-  "last_updated_utc": "2026-12-31T10:16:52.008901+00:00",
+  "last_updated_utc": "2026-12-31T18:27:12.643464+00:00",
   "victims": [
+    {
+      "victim": "WorkWell",
+      "group": "Spirals",
+      "country": "",
+      "sector": "Healthcare",
+      "discovered": "2026-12-31T13:03:16.513362+00:00",
+      "attack_date": "2026-12-31T13:03:15.026186+00:00",
+      "website": "",
+      "description": "WorkWell provides comprehensive occupational medicine solutions.",
+      "claim_url": "https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw==",
+      "monitored": false
+    },
+    {
+      "victim": "profileproducts.com.au",
+      "group": "m3rx",
+      "country": "Australia",
+      "sector": "Retail & E-Commerce",
+      "discovered": "2026-12-31T12:39:01.645962+00:00",
+      "attack_date": "2026-12-31T12:38:12.858650+00:00",
+      "website": "",
+      "description": "+61 294764568  , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and decorat",
+      "claim_url": "http://4k6plf4h2cm2nco6ae3inrsxnmqgl6lllmwefydhnlcq4tuhwbj4qpad.onion#profileproducts.com.au",
+      "monitored": true
+    },
+    {
+      "victim": "tdk.com",
+      "group": "BrainCipher",
+      "country": "Japan",
+      "sector": "Manufacturing",
+      "discovered": "2026-12-31T08:21:19.602610+00:00",
+      "attack_date": "2026-12-31T08:21:03.370438+00:00",
+      "website": "",
+      "description": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
+      "claim_url": "http://vkvsgl7lhipjirmz6j5ubp3w3bwvxgcdbpi3fsbqngfynetqtw4w5hyd.onion/n/tdk-com",
+      "monitored": true
+    },
     {
       "victim": "Mr.Hi Smart+",
       "group": "everest",
@@ -1164,42 +1200,6 @@
       "description": "Sector: Safety / Compliance",
       "claim_url": "http://redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion/claims/rj-007",
       "monitored": false
-    },
-    {
-      "victim": "Advanced Micro Devices",
-      "group": "thegentlemen",
-      "country": "United States",
-      "sector": "Technology",
-      "discovered": "2026-12-29T15:04:44.787759+00:00",
-      "attack_date": "2026-12-28T00:00:00+00:00",
-      "website": "",
-      "description": "amd.com Advanced Micro Devices (NASDAQ: AMD), founded in 1969 and based in Santa Clara, is led by chair and CEO Lisa Su with CFO Jean Hu; it employs about 31,000 people and closed 2025 with revenue of $34.6bn (+34%), non-GAAP EPS of $4.17 and $10.6bn of cash and investments. Q3 2026 revenue hit a re",
-      "claim_url": "http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#amd.com",
-      "monitored": true
-    },
-    {
-      "victim": "IBM",
-      "group": "thegentlemen",
-      "country": "United States",
-      "sector": "Technology",
-      "discovered": "2026-12-29T15:04:24.710290+00:00",
-      "attack_date": "2026-12-28T00:00:00+00:00",
-      "website": "",
-      "description": "ibm.com IBM (NYSE: IBM), founded in 1911 and based in Armonk, New York, is led by chairman and CEO Arvind Krishna with CFO James Kavanaugh and employs 264,300 people in over 175 countries. 2025 revenue was $67.5bn (+8%), with free cash flow of $14.7bn and operating EPS of $11.59; Software was 44% of",
-      "claim_url": "http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#ibm.com",
-      "monitored": true
-    },
-    {
-      "victim": "TSMC",
-      "group": "thegentlemen",
-      "country": "Taiwan",
-      "sector": "Manufacturing",
-      "discovered": "2026-12-29T15:03:50.481450+00:00",
-      "attack_date": "2026-12-28T00:00:00+00:00",
-      "website": "",
-      "description": "tsmc.com TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue was $122.4bn (+36%) with a 59.9% gross margin and $55.2bn net income; Q3 2026 revenue jumped 41% to $4",
-      "claim_url": "http://tezwsse5czllksjb7cwp65rvnk4oobmzti2znn42i43bjdfd2prqqkad.onion/#tsmc.com",
-      "monitored": false
     }
   ],
   "groups": [
@@ -1536,7 +1536,7 @@
     {
       "name": "HYFLOCK",
       "description": "Hyflock is a ransomware-as-a-service (RaaS) operation first advertised on 29 March 2026 on T1erOne, a Russian-language cybercrime forum. Affiliates keep 80% of each ransom by default, and only the core operator can release a decryptor. The group claims past work with LockBit and Qilin; this is not verified.",
-      "locations": 1,
+      "locations": 6,
       "meta": ""
     },
     {
@@ -2632,6 +2632,12 @@
       "meta": ""
     },
     {
+      "name": "egregor",
+      "description": "",
+      "locations": 1,
+      "meta": ""
+    },
+    {
       "name": "embargo",
       "description": "Embargo is a Rust-based ransomware-as-a-service group that emerged in April 2024, primarily targeting US healthcare, manufacturing, and business services organizations using double extortion, assessed as a potential successor to BlackCat/ALPHV with over $34 million in ransom proceeds.",
       "locations": 42,
@@ -2658,7 +2664,7 @@
     {
       "name": "everest",
       "description": "Everest ransom group collects and analyzes information about their victims. They specialize in customer privacy data, financial information, databases, credit card information, and more. The Everest ransom group leaks the victim's data to the darknet and they announced that any victim that will not contact them will suffer from a data leak and they will not delete hist files for future usage.",
-      "locations": 8,
+      "locations": 12,
       "meta": ""
     },
     {
@@ -4015,19 +4021,20 @@
   "stats": {
     "total_victims": 100,
     "monitored_victims": 67,
-    "unique_groups": 30,
+    "unique_groups": 31,
     "unique_countries": 30,
     "by_country": {
-      "United States": 44,
-      "Unknown": 11,
+      "United States": 42,
+      "Unknown": 12,
       "Germany": 5,
       "Italy": 4,
+      "Japan": 3,
       "France": 3,
       "Canada": 3,
-      "Taiwan": 3,
+      "Australia": 2,
       "Brazil": 2,
-      "Japan": 2,
       "Spain": 2,
+      "Taiwan": 2,
       "Cambodia": 2,
       "Switzerland": 1,
       "MM": 1,
@@ -4036,7 +4043,6 @@
       "China": 1,
       "Norway": 1,
       "CO": 1,
-      "Australia": 1,
       "India": 1,
       "CZ": 1,
       "GR": 1,
@@ -4053,24 +4059,25 @@
       "N0n": 18,
       "Red John": 10,
       "qilin": 8,
-      "thegentlemen": 8,
       "payload": 7,
       "Booba Project": 6,
       "Wasp": 5,
       "rhysida": 5,
       "play": 5,
+      "thegentlemen": 5,
+      "BrainCipher": 3,
       "Kodot": 3,
+      "m3rx": 2,
       "everest": 2,
-      "BrainCipher": 2,
       "2027 Dataleaks": 2,
       "Dark Project": 2,
       "Falcon": 2,
+      "Spirals": 1,
       "CuckLeaks": 1,
       "Nothing": 1,
       "Sub-Rosa": 1,
       "Exodus": 1,
       "lockbit5": 1,
-      "m3rx": 1,
       "OBSOFT": 1,
       "Shiba": 1,
       "Sanguis": 1,
@@ -4082,15 +4089,15 @@
       "incransom": 1
     },
     "by_sector": {
-      "Healthcare": 20,
+      "Healthcare": 21,
       "Manufacturing": 13,
       "Professional Services": 12,
-      "Technology": 9,
       "Financial Services": 9,
+      "Retail & E-Commerce": 7,
+      "Technology": 7,
       "Government & Defense": 7,
       "Other": 7,
       "Not Found": 6,
-      "Retail & E-Commerce": 6,
       "Hospitality": 4,
       "Transportation": 3,
       "Education": 2,
