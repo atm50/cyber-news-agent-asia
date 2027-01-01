@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-31T18:27:11.229118+00:00",
+  "last_updated_utc": "2027-01-01T00:01:56.707829+00:00",
   "structured_iocs": [
     {
       "value": "162.243.103.246",
@@ -589,17 +589,6 @@
       "first_seen": ""
     },
     {
-      "value": "103.154.158.60",
-      "type": "ip",
-      "threat": "Compromised/Malicious",
-      "source": "Emerging Threats",
-      "source_url": "https://rules.emergingthreats.net",
-      "tags": [
-        "compromised"
-      ],
-      "first_seen": ""
-    },
-    {
       "value": "103.154.241.42",
       "type": "ip",
       "threat": "Compromised/Malicious",
@@ -1172,6 +1161,17 @@
       "first_seen": ""
     },
     {
+      "value": "103.241.43.193",
+      "type": "ip",
+      "threat": "Compromised/Malicious",
+      "source": "Emerging Threats",
+      "source_url": "https://rules.emergingthreats.net",
+      "tags": [
+        "compromised"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "1.6.72.106",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -1239,6 +1239,17 @@
     },
     {
       "value": "1.83.125.174",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "1.95.2.152",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -1470,6 +1481,17 @@
     },
     {
       "value": "2.57.17.38",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
+      "value": "2.57.17.53",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2019,6 +2041,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.57.17.208",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.57.17.210",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -2151,6 +2184,17 @@
       "first_seen": ""
     },
     {
+      "value": "2.57.17.248",
+      "type": "ip",
+      "threat": "Artillery Banlist",
+      "source": "Binary Defense",
+      "source_url": "https://www.binarydefense.com",
+      "tags": [
+        "blocked"
+      ],
+      "first_seen": ""
+    },
+    {
       "value": "2.57.17.250",
       "type": "ip",
       "threat": "Artillery Banlist",
@@ -2218,50 +2262,6 @@
     },
     {
       "value": "2.57.122.113",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "2.57.122.150",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "2.57.122.164",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "2.57.122.165",
-      "type": "ip",
-      "threat": "Artillery Banlist",
-      "source": "Binary Defense",
-      "source_url": "https://www.binarydefense.com",
-      "tags": [
-        "blocked"
-      ],
-      "first_seen": ""
-    },
-    {
-      "value": "2.57.122.166",
       "type": "ip",
       "threat": "Artillery Banlist",
       "source": "Binary Defense",
@@ -2661,220 +2661,76 @@
       "context": "ember 17, the Node.js project disclosed CVE-2026-143945, which affects how Node.js 26 parses JS"
     },
     {
-      "value": "43.162.217.241",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "onfirm a compromise.   \n\n\n  \nlet ipIndicators = dynamic([ \n\"43.162.217.241\",\n   \"43.162.133.89\",\n   \"119.28.10.96\",\n   \""
+      "value": "4647823cbdfad98b2b16686edd6817c304bbe4c6f01c86f44a05e011858df90e",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_date": "2027-01-01T00:01:54.054807+00:00",
+      "context": "RS:\n\nSHA256 hashes of files from the observed infection:\n\n- 4647823cbdfad98b2b16686edd6817c304bbe4c6f01c86f44a05e011858d"
     },
     {
-      "value": "43.162.133.89",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "  \n\n\n  \nlet ipIndicators = dynamic([ \n\"43.162.217.241\",\n   \"43.162.133.89\",\n   \"119.28.10.96\",\n   \"101.32.76.2\",\n   \"43."
+      "value": "6c51ad931bac212ab5764eb10ecdaa1d752537ee035c0d0beb834d9d89f4e72c",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_date": "2027-01-01T00:01:54.054807+00:00",
+      "context": "fda717ecffc3fcc154d950ab300e1e (IS-Setup-2.0.21-5197.exe)\n- 6c51ad931bac212ab5764eb10ecdaa1d752537ee035c0d0beb834d9d89f4"
     },
     {
-      "value": "119.28.10.96",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    119.28.10.96  IP address  Service principal sign-ins and Mic"
+      "value": "16c0f1a45e8aab9b602356fa6ac89d26544c1f99cd8d5cebd97df2d86be971d2",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_date": "2027-01-01T00:01:54.054807+00:00",
+      "context": "ipt Base64 decoder)\n\nSHA256 hashes of related HTA files:\n\n- 16c0f1a45e8aab9b602356fa6ac89d26544c1f99cd8d5cebd97df2d86be9"
     },
     {
-      "value": "101.32.76.2",
+      "value": "168.144.127.212",
       "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    101.32.76.2  IP address  Service principal sign-ins and Micr"
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-unsigned-SysCore-agent-activity.txt",
+      "article_date": "2027-01-01T00:01:54.054807+00:00",
+      "context": "tecnologia.online (C2 domain for the installer and agent)\n- 168.144.127.212 (C2 server, TCP ports 443 and 9500)\n\nFile pa"
     },
     {
-      "value": "43.132.115.221",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.132.115.221  IP address  Service principal sign-ins and M"
+      "value": "134c5c2a557ca9a59377b9a64fe2e74a41d9a60ae6168c75a92c64a2e5b5d6e9",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_date": "2027-01-01T00:01:55.090463+00:00",
+      "context": "RS:\n\nSHA256 hashes of files from the observed infection:\n\n- 134c5c2a557ca9a59377b9a64fe2e74a41d9a60ae6168c75a92c64a2e5b5"
     },
     {
-      "value": "43.132.131.52",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.132.131.52  IP address  Service principal sign-ins and Mi"
+      "value": "e10dab4cf90f22525a0f5152a31df65b037609ea00f76b826dd9a44e0b9a6f7a",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_date": "2027-01-01T00:01:55.090463+00:00",
+      "context": "ae1c5f895b9d875b8fa34 (Qt5Network.dll, sideloaded loader)\n- e10dab4cf90f22525a0f5152a31df65b037609ea00f76b826dd9a44e0b9a"
     },
     {
-      "value": "43.162.132.81",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.162.132.81  IP address  Service principal sign-ins and Mi"
+      "value": "aa48bbdf71e194322d220bc6631964c2278a9c345785d9687a2ae59bdbe31642",
+      "type": "sha256",
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_date": "2027-01-01T00:01:55.090463+00:00",
+      "context": "C.exe, WebView2 client)\n\nSHA256 hashes of related files:\n\n- aa48bbdf71e194322d220bc6631964c2278a9c345785d9687a2ae59bdbe3"
     },
     {
-      "value": "101.32.72.225",
+      "value": "31.7.63.250",
       "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    101.32.72.225  IP address  Service principal sign-ins and Mi"
-    },
-    {
-      "value": "43.132.193.105",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.132.193.105  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "43.154.207.124",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.154.207.124  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "129.226.120.225",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    129.226.120.225  IP address  Service principal sign-ins and "
-    },
-    {
-      "value": "43.135.41.35",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "n-ins and Microsoft Graph activity observed by Microsoft    43.135.41.35  IP address  Service principal sign-ins and Mic"
-    },
-    {
-      "value": "43.135.19.148",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.135.19.148  IP address  Service principal sign-ins and Mi"
-    },
-    {
-      "value": "43.129.162.44",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.129.162.44  IP address  Service principal sign-ins and Mi"
-    },
-    {
-      "value": "43.135.87.132",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.135.87.132  IP address  Service principal sign-ins and Mi"
-    },
-    {
-      "value": "43.135.15.21",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.135.15.21  IP address  Service principal sign-ins and Mic"
-    },
-    {
-      "value": "43.132.198.185",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.132.198.185  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "43.132.192.10",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.132.192.10  IP address  Service principal sign-ins and Mi"
-    },
-    {
-      "value": "101.32.202.214",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     101.32.202.214  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "124.156.107.54",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     124.156.107.54  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "43.159.193.195",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     43.159.193.195  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "150.109.104.46",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     150.109.104.46  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "101.32.207.229",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     101.32.207.229  IP address  Service principal sign-ins and M"
-    },
-    {
-      "value": "129.226.67.248",
-      "type": "ip",
-      "source_name": "Microsoft MSTIC",
-      "article_title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-      "article_url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
-      "article_date": "Wed, 23 Dec 2026 03:35:12 +0000",
-      "context": "ivity observed by Microsoft; also in  Ivanti’s advisory     129.226.67.248  IP address  Listed in  Ivanti’s advisory    "
+      "source_name": "Unit 42 (GitHub)",
+      "article_title": "2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-31-HijackLoader-SnappyClient-activity.txt",
+      "article_date": "2027-01-01T00:01:55.090463+00:00",
+      "context": " traffic over TCP ports 3333 and 3334.\n- Track 1 C2 server (31.7.63.250) has previously been associated with SnappyClien"
     },
     {
       "value": "dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acba3f5",
@@ -2882,7 +2738,7 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
-      "article_date": "2026-12-31T18:27:09.568042+00:00",
+      "article_date": "2027-01-01T00:01:56.203757+00:00",
       "context": "al in the 44 versions that use it:\n\n- pyproject.toml sha256 dd3460c34608111ff3ee2eb7e7fe172a6c42850dec904e3d35ba70505acb"
     },
     {
@@ -2891,71 +2747,8 @@
       "source_name": "Unit 42 (GitHub)",
       "article_title": "2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
       "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-PyPI-Packages-for-Telegram-Bots.txt",
-      "article_date": "2026-12-31T18:27:09.568042+00:00",
+      "article_date": "2027-01-01T00:01:56.203757+00:00",
       "context": "h).\n\nsdist SHA-256 hashes (71 versions):\n\n- fixall211 1.0.0 0e9c96a998ee122f80abc98e14280a7f2496cfac6f6b4d6e6cf806eeba56"
-    },
-    {
-      "value": "b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a5332704",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T18:27:10.139588+00:00",
-      "context": "s and loader modules (Read: SHA-256 hash - description):\n\n- b4fa6e280a75dcb29f104770c165230b4cb8f3c23bd42e12b24a0439a533"
-    },
-    {
-      "value": "7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb9148c21",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T18:27:10.139588+00:00",
-      "context": " downstream payloads (Read: SHA-256 hash - description):\n\n- 7d50cb72bfee63c0b3d7b9f8f392b25e62b7072b8b6b22ab8e871c0fb914"
-    },
-    {
-      "value": "202.170.75.118",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T18:27:10.139588+00:00",
-      "context": "2fe81 - Decrypted .NET loader (Okiyx.exe)\n\nIP Addresses:\n\n- 202.170.75.118 (port 56001 TCP/TLS C2 contacted by decrypted"
-    },
-    {
-      "value": "202.170.75.108",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T18:27:10.139588+00:00",
-      "context": "8 (port 56001 TCP/TLS C2 contacted by decrypted .NET RAT)\n- 202.170.75.108 (hosting server for rojotoolss.lol and heistg"
-    },
-    {
-      "value": "216.107.137.77",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-30-Malicious-desktop-store-apps.txt",
-      "article_date": "2026-12-31T18:27:10.139588+00:00",
-      "context": "08 (hosting server for rojotoolss.lol and heistgames.org)\n- 216.107.137.77 (port 56001 prior C2 contacted by pxbbzofiaRd"
-    },
-    {
-      "value": "e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68244e",
-      "type": "sha256",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-31T18:27:10.727442+00:00",
-      "context": "ow.\n\nINDICATORS:\n\nSHA-256 hashes of SynkLoader droppers:\n\n- e448c68fe2f59aa63f398dfb2796e2b6e9b67a80e09e49cfec6e9a065b68"
-    },
-    {
-      "value": "216.245.184.11",
-      "type": "ip",
-      "source_name": "Unit 42 (GitHub)",
-      "article_title": "2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-29-Fake-IT-Support-Campaign-Delivers-SynkLoader-Variants-and-28-Extension-Cloud-Exfiltration.txt",
-      "article_date": "2026-12-31T18:27:10.727442+00:00",
-      "context": "cloud IP addresses or parent domains):\n\n- servpackage.com - 216.245.184.11\n- updateng.southcentralus.cloudapp.azure.com\n"
     }
   ],
   "cisa_kev": [
@@ -3512,11 +3305,11 @@
   ],
   "stats": {
     "total_structured": 205,
-    "total_extracted": 76,
-    "total": 281,
+    "total_extracted": 53,
+    "total": 258,
     "by_type": {
-      "ip": 240,
-      "sha256": 26,
+      "ip": 214,
+      "sha256": 29,
       "cve": 10,
       "md5": 5
     },
@@ -3524,11 +3317,11 @@
       "Emerging Threats": 100,
       "Binary Defense": 100,
       "Unit 42": 26,
-      "Microsoft MSTIC": 25,
       "Cisco Talos": 15,
-      "Unit 42 (GitHub)": 9,
+      "Unit 42 (GitHub)": 10,
       "Feodo Tracker": 5,
-      "Kaspersky Securelist": 1
+      "Kaspersky Securelist": 1,
+      "Microsoft MSTIC": 1
     }
   },
   "errors": [

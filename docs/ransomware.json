@@ -1,6 +1,18 @@
 {
-  "last_updated_utc": "2026-12-31T18:27:12.643464+00:00",
+  "last_updated_utc": "2027-01-01T00:01:58.250402+00:00",
   "victims": [
+    {
+      "victim": "medsimple.com",
+      "group": "Kodot",
+      "country": "Brazil",
+      "sector": "Education",
+      "discovered": "2026-12-31T16:53:41.490085+00:00",
+      "attack_date": "2026-12-31T16:53:40.507529+00:00",
+      "website": "",
+      "description": "MedSimple.com is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.\n\nThis database c",
+      "claim_url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA==",
+      "monitored": true
+    },
     {
       "victim": "WorkWell",
       "group": "Spirals",
@@ -1188,18 +1200,6 @@
       "description": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public works.\n\nThere are about 2.4 million people in here, with their names in both Khmer and English, the",
       "claim_url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q=",
       "monitored": true
-    },
-    {
-      "victim": "RJ-007 Redacted",
-      "group": "Red John",
-      "country": "",
-      "sector": "Other",
-      "discovered": "2026-12-30T10:03:17.382910+00:00",
-      "attack_date": "2026-12-28T00:00:00+00:00",
-      "website": "",
-      "description": "Sector: Safety / Compliance",
-      "claim_url": "http://redjohndh7ggxwlmkclascdjoqpzkmsbmju2nf3wxb3bgvstyzv5nfyd.onion/claims/rj-007",
-      "monitored": false
     }
   ],
   "groups": [
@@ -4020,19 +4020,19 @@
   ],
   "stats": {
     "total_victims": 100,
-    "monitored_victims": 67,
+    "monitored_victims": 68,
     "unique_groups": 31,
     "unique_countries": 30,
     "by_country": {
       "United States": 42,
-      "Unknown": 12,
+      "Unknown": 11,
       "Germany": 5,
       "Italy": 4,
+      "Brazil": 3,
       "Japan": 3,
       "France": 3,
       "Canada": 3,
       "Australia": 2,
-      "Brazil": 2,
       "Spain": 2,
       "Taiwan": 2,
       "Cambodia": 2,
@@ -4057,7 +4057,7 @@
     },
     "by_group": {
       "N0n": 18,
-      "Red John": 10,
+      "Red John": 9,
       "qilin": 8,
       "payload": 7,
       "Booba Project": 6,
@@ -4065,8 +4065,8 @@
       "rhysida": 5,
       "play": 5,
       "thegentlemen": 5,
+      "Kodot": 4,
       "BrainCipher": 3,
-      "Kodot": 3,
       "m3rx": 2,
       "everest": 2,
       "2027 Dataleaks": 2,
@@ -4096,11 +4096,11 @@
       "Retail & E-Commerce": 7,
       "Technology": 7,
       "Government & Defense": 7,
-      "Other": 7,
       "Not Found": 6,
+      "Other": 6,
       "Hospitality": 4,
+      "Education": 3,
       "Transportation": 3,
-      "Education": 2,
       "Energy & Utilities": 2
     }
   },
